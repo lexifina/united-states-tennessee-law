@@ -1,0 +1,3 @@
+# 6.26.330 Preferential or discriminatory practices prohibited.
+
+Pursuant and subject to applicable federal, state and local laws, grantee shall not make or grant any unreasonable preference or advantage to any person, nor subject any person to any unreasonable prejudice or disadvantage in its exercise of the rights and privileges granted by its franchise; provided, however, that nothing in its franchise shall be deemed to prohibit the establishment of a graduated scale of charges and classified rate schedules, consistent with applicable law, to which any customer coming within such classification would be entitled. (Amdt. 1(33) to Ord. 94-1103, 7/19/94; Ord. 94-1103 § 33, 1994)
