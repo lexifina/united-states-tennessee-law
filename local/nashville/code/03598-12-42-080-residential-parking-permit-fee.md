@@ -1,0 +1,3 @@
+# 12.42.080 Residential parking permit fee.
+
+The traffic and parking commission is authorized to establish by order an annual residential permit parking fee for each residential parking area to cover the administrative costs for the residential parking permit issued pursuant to this article. The permit fee must be approved by ordinance duly adopted by the metropolitan county council. An annual fee of ten dollars is approved. Upon presentation of adequate proof, persons sixty-five years of age or older who otherwise qualify for the permit shall be exempt from paying the permit fee. (Ord. 99-1590 § 8, 1999; Amdt. 1 to Ord. 93-562, 3/16/93; Ord. 93-562 § 9, 1993)
