@@ -1,0 +1,4 @@
+# Sec. 6-80-6. Duty of vehicle for hire inspectors to enforce chapter.
+
+The director of police services and/or his or her designees of the city are authorized and are instructed to monitor conduct of holders of certificates of public convenience and necessity and drivers operating under this chapter. Upon discovering violation of the provisions
+of this chapter, the designees shall take appropriate action. Any vehicle for hire may be inspected at the discretion of the director of police services and/or his or her designee at any time or location. Vehicles may be inspected for cosmetics, safety requirements, meter seals, and to include permits and licenses required to be held by the driver or any other inspection deemed necessary by the director of police services and/or his or her designee. (Code 1985, § 39-6; Ord. No. 4227, § 1, 11-2-1993)
