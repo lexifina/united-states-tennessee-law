@@ -1,0 +1,3 @@
+# 3.29.040 Eligibility for pension—Disabled in line of duty.
+
+A member who is covered for a disability pension, who becomes disabled, as defined in Section 3.29.010, in the line of duty, shall be eligible to receive a disability pension, provided his disability is a direct result of an act occurring or thing done or risk taken which, as determined in the discretion of the board, was required of him in the performance of his duty as a metropolitan employee. Any metropolitan employee hired after April 1, 1963, who is an eligible employee shall be deemed to be a member from his date of employment in the metropolitan government for purposes of this section. (Ord. 95-1452 § 49(d), 1995)
