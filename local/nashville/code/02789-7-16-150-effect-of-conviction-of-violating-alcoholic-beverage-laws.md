@@ -1,0 +1,3 @@
+# 7.16.150 Effect of conviction of violating alcoholic beverage laws.
+
+No certificate of compliance required by this chapter, or which may be issued hereunder, shall under any condition be issued to any person who, within ten years preceding application for such license or permit, shall have been convicted of any offense under the laws of the state, or of any state of the United States, prohibiting or regulating the sale, possession, transportation, storing or otherwise handling alcoholic beverages or who has during such period been engaged in business, alone or with others, in violation of any of such laws or rules and regulations promulgated pursuant thereto, as they exist on March 2, 1939, or may exist hereafter. (Ord. 90-1339 § 1 (5-21), 1990; prior code § 5-2-45)
