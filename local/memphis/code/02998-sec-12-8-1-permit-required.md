@@ -1,0 +1,5 @@
+# Sec. 12-8-1. Permit required.
+
+It is unlawful for any public or private utility, individual, or city or county department to cut or dig into or open any pit or trench, or to grade or excavate any pavement, gutter, sidewalk, lawn strip, neutral strip or any other portion of any city rights-of-way or easement, or for any railroad company having tracks upon, along or across any city rights-of-way or easement to repair such tracks or any of the appurtenances thereto, or for any pole company having pole lines upon the rights-of-way or easement or any company having conduits, mains or pipes under the surface of the rights-of-way or easement, to do any work in connection therewith by which any parts of any surface of a city right-of-way or easement is to be cut or disturbed, without having first obtained from the city engineer a permit to do such work. A copy of the permit shall be posted as the site of the work and be maintained until the work has been inspected and approved by the city engineer or his or her representative.
+
+(Code 1967, $\S$ 36-38; Code 1985, $\S$ 34-51; Ord. No. 3047, $\S$ 1(3), 8-12-1980; Ord. No. 4196, $\S$ 1, 8-24-1993)
