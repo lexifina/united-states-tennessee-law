@@ -1,0 +1,5 @@
+# Sec. 6-44-12. Increase in number of vehicles after issuance; enlargement of authority.
+
+A certificate holder shall not increase the number of vehicles operated pursuant to the certificate without receiving the approval of the director of police services or the director's designee. The director of police services or the director's designee shall approve or disapprove such request on the basis of economic need of the certificate holder, need of public for additional service, and other factors listed in section 6-44-5. If the request is denied, the director or the director's designee shall advise the certificate holder in writing of the reasons for such action. If the certificate holder requests a hearing with ten days of receipt of notification of denial, a public hearing shall be held as provided in section 6-44-24(B).
+
+(Code 1985, § 39-203J; Ord. No. 4941, 5-7-2002)
