@@ -1,0 +1,3 @@
+# 11.12.070 Excessive noise.
+
+Excessive noise is governed by the provisions of Chapter 9.20 of this Code. (Amdt. 1 to Ord. BL2019-1631 § 3, 2019; Ord. BL2019-1631 §§ 1, 3, 2019; Amdt. 1 to Ord. BL2019-1473 § 1, 2019; Ord. BL2019-1473 § 1, 2019; Ord. BL2013-604 § 1, 2014; Ord. BL2011-65 § 1, 2012; Ord. BL2009-587 § 2, 2010; Ord. BL2008-306 § 2, 2009; Amdt. 1 to Ord. BL2008-259 § 2, 2008; Ord. BL2008-259 §§ 1, 2, 2008; Amdt. 1 to Ord. BL2006-1138 § 1, 2006; Ord. BL2006-1138 § 1, 2006; Ord. 2002-1061 § 1, 2002; Ord. 2001-772 § 1, 2001; Amdts. 1, 2 to Ord. BL2000-378 §§ 1, 2, 2000; Amdt. 1 to Ord. 93-724, 8/3/93; Ord. 93-724 § 1, 1993; Ord. 88-508 § 1, 1988; prior code § 29-1-54)
