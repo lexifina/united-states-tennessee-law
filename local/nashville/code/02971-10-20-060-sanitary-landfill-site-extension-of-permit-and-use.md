@@ -1,0 +1,3 @@
+# 10.20.060 Sanitary landfill site—Extension of permit and use.
+
+No public sanitary landfill site within the area of the metropolitan government that was used for such purposes as of October 21, 1988 may be used for such purpose beyond the time permitted by its permit authorizing such use by the Tennessee Department of Environment and Conservation, except by resolution adopted by the metropolitan council authorizing the extension of such permit and use. Such resolution of the metropolitan council shall not be effective unless adopted by twenty-one affirmative votes. (Ord. BL2010-718 § 1, 2010)
