@@ -1,0 +1,5 @@
+# 6.68.110 Permit—Refusal to grant—Revocation.
+
+A. The sealer of weights and measures may refuse to grant a solid fuel permit and he may revoke the permit of any permittee who, after April 7, 1943, shall have been convicted of violating any ordinances of the former City of Nashville, Davidson County or the metropolitan government concerning the use or consumption of solid fuel, the inspection and regulation of the handling of solid fuel or the inspection of the sale of solid fuel, or shall have been convicted of misrepresenting the size, grade, quality, weight or method of preparation of solid fuel, or when any requirement of Chapters 6.68 and 6.76 is not complied with, or when the sealer of weights and measures shall have found the issuance or continuation of any such permit will not be consistent with the public welfare.
+
+B. The sealer of weights and measures, with the approval of the division of purchases, may revoke any permit for any of the reasons for which they may refuse to issue a permit. (Prior code § 42-1-42)
