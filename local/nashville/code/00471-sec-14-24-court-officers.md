@@ -1,0 +1,3 @@
+# Sec. 14.24. Court officers.
+
+Each judge of the court is hereby authorized to appoint two (2) court officers who shall serve at the pleasure of said judge and whose compensation shall be the same as that paid to the officers of the criminal court and shall be paid from the general funds of the metropolitan government. It shall be the duty of said court officers to maintain order during sessions of the court, to serve process as ordered and to perform such other duties as may be prescribed by the judge. Said court officer shall, while acting in the performance of their duties, possess and exercise police powers to the same extent as that granted members of the metropolitan police department. (Added by Res. No. 71-1222, § 1, 8-5-71)
