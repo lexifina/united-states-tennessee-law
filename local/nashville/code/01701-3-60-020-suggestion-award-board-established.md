@@ -1,0 +1,3 @@
+# 3.60.020 Suggestion award board—Established.
+
+There is established an employee suggestion award board which shall be composed of the following members: the director of finance or his representative; the director of personnel or his representative; four members of council, two of whom must be members of the personnel committee and elected by such committee, one of whom must be a member of the budget and finance committee and elected by such committee, and one member to be appointed by the vice-mayor; and one member to be appointed by the vice-mayor upon recommendation of the Nashville Chamber of Commerce. (Amdt. 1 to Ord. 90-1416, 11/20/90; Ord. 90-1416 § 1, 1990; prior code § 2-1-3.8 (b))
