@@ -1,0 +1,3 @@
+# Sec. 9-12-5. Good engineering practice stack height regulations.
+
+For purposes of enforcement of the "Good Engineering Practice Stack Height Regulations," chapter 1200-3-24 of the Tennessee Air Pollution Control Regulations, as effective December 31, 2000, is adopted by reference as a portion of this code. Such regulations and/or all such additions, deletions, changes and amendments as may subsequently be made shall become a part of this code and shall have the same effect as if set out in full herein. (Code 1985, § 16-52; Ord. No. 3784, § 1, 8-2-1988; Ord. No. 4320, § 5, 5-2-1995; Ord. No. 4636, § 7, 12-15-1998; Ord. No. 4867, § 1, 6-19-2001; Ord. No. 4981, § 12, 12-17-2002)
