@@ -1,0 +1,5 @@
+# Sec. 3.04. Regular meetings; adjourned meetings; special meetings.
+
+The council shall hold regular meetings only on the first and third Tuesday of each month and may hold an adjourned meeting of a regular meeting on any week day or hour it may fix. At such adjourned meeting the council may transact any business which it might transact at a regular meeting. Special meetings of the council may be held when called by the mayor or vice mayor and shall be called by either official when the public welfare requires it or when requested in writing by a majority (21) of the members of the council. At least forty-eight (48) hours’ written notice shall be given for any special meeting, stating the object or objects thereof, and the business of such meeting shall be restricted to the objects so stated. All meetings of the council shall be open to the public and shall be held in a metropolitan building unless by reasons of casualty a different meeting place shall be selected, with public announcement thereof.
+
+*Editor’s note—The amendment to § 3.04 was approved at an election held Aug. 4, 1983.*
