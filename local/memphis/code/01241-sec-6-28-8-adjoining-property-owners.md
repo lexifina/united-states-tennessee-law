@@ -1,0 +1,3 @@
+# Sec. 6-28-8. Adjoining property owners.
+
+All of grantee’s system shall be so installed and located so as to cause minimum interference with the rights and appearance and reasonable convenience of adjoining property owners and all times shall be kept and maintained in a safe, adequate and substantial condition, and in good order and repair. Grantee shall at all times employ reasonable care, and shall install and maintain in use commonly accepted methods and devices for preventing failures and accidents which are likely to cause damage, injuries or nuisances to the public. (Code 1985, § 10-144; Ord. No. 4398, § 9, 11-19-1996)
