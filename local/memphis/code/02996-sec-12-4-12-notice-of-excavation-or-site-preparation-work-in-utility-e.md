@@ -1,0 +1,5 @@
+# Sec. 12-4-12. Notice of excavation or site preparation work in utility easements.
+
+All persons, including all public and private utilities, doing land site preparations within recorded utility easements where such site preparation involves dirt moving and grading for residential, commercial or industrial developments, shall file with the city engineer and the city light, gas and water division right-of-way department a notice of the proposed excavation or site preparation, including the exact location thereof, and a general description of the work proposed, which notice shall be given at least 20 days prior to the commencement of work. Street work done in accordance with engineering plans submitted to and reviewed by the city engineer shall be excepted from this notification requirement. Such notice shall be registered and records kept in the city engineer’s office showing information concerning the exact location of such excavation or site preparation and the general purpose for which it is made.
+
+(Code 1967, $\S$ 36-12; Code 1985, $\S$ 34-12; Ord. No. 2413, $\S$ 1, 4-27-1976; Ord. No. 3047, $\S$ 1(1), 8-12-1980)
