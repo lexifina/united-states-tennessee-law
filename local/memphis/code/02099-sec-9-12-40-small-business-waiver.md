@@ -1,0 +1,5 @@
+# Sec. 9-12-40. Small business waiver.
+
+The director of the department, on his or her discretion but consistent with section 507(f) of the Clean Air Act Amendments of 1990, may, upon written petition setting forth in detail the justification therefor, reduce or waive for up to three years, any emissions fee required under this chapter to take into account the financial resources of small business stationary air pollution sources as defined under the federal act or regulations promulgated pursuant thereto. A decision to deny the waiver may be appealed to the local air pollution control board by the party requesting the waiver and will be heard under the same procedures as any other decision that is appealed to this board. If a waiver is granted, it will be reviewed by the board in its annual review process and is then subject to revocation or modification by the board if found to be unwarranted or granted in an arbitrary fashion. Such action will have no effect on prior years emissions fees and will only apply to the collection of future emissions fees.
+
+(Code 1985, § 16-99; Ord. No. 4105, § 1, 5-26-1992)
