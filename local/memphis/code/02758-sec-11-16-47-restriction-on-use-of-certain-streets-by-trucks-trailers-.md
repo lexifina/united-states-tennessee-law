@@ -1,0 +1,5 @@
+# Sec. 11-16-47. Restriction on use of certain streets by trucks, trailers and heavy-duty vehicles.
+
+Trucks, trailers or heavy-duty vehicles shall not be allowed on any street which the city engineer may designate by appropriate official sign indicating that such street is so restricted, except that such vehicles may be operated thereon for the purpose of delivering or picking up materials or merchandise and then only by entering such street at the intersection nearest the destination of the vehicle and proceeding thereon further than the nearest intersection thereafter; provided further, however, that the city engineer is authorized to grant a permit to the operator of the vehicle to be driven on such street for a greater distance where urgent necessity requires it. This section shall apply only to vehicles of weight capacity of over one ton, excluding recreational vehicles, emergency vehicles, city school buses and Memphis Area Transit Authority vehicles on designated routes.
+
+(Code 1967, § 23-184; Code 1985, § 21-131; Ord. No. 2345, § 1, 12-16-1975; Ord. No. 2439, § 1, 6-1-1976; Ord. No. 2996, § 1(1), 4-1-1980; Ord. No. 3586, § 14, 9-2-1986)
