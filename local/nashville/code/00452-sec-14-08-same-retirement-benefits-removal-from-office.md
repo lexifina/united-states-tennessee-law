@@ -1,0 +1,3 @@
+# Sec. 14.08. Same—Retirement benefits; removal from office.
+
+The judges of said court shall be eligible to all retirement benefits as provided by general law for county paid judges. The now existing metropolitan judges, who will be the judges of divisions VII, VIII and IX of the court, shall have the right to elect as to whether or not they shall remain under the same retirement system as set forth in article 13 of the Charter of the Metropolitan Government of Nashville and Davidson County or participate in the state pension system for county paid judges as provided by general law. The judges of said court shall be subject to removal from office as prescribed by law for circuit judges and chancellors. (Amended by Res. No. 71-1222, § 1, 8-5-71)
