@@ -1,0 +1,3 @@
+# 6.80.190 Payment of fee.
+
+The licensee shall provide a vehicle owner the option of paying the fee for vehicle tow service by cash, debit card or major credit card, except the fee to drop vehicles before departing which fee may be paid by cash or major credit card. In addition to the aforesaid payment options, a licensee may accept payment by check. For purposes of this subsection, the term "major credit card" means a Visa, MasterCard, American Express, Discover and Diner’s Club card. The director shall transmit a copy of this subsection to each wrecker service provider. (§ (3) of Amdt. 1 to Ord. BL2000-247, 4/18/00; Ord. BL2000-247 § 10, 2000)
