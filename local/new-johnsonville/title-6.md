@@ -1,0 +1,62 @@
+# New Johnsonville Municipal Code - Title 6.
+
+6-1
+        1Municipal code reference
+Traffic citations, etc.:  See title 15 of this code.
+        2State law reference
+See section 40-7-102 to 40-7-103, Tennessee Code Annotated.
+TITLE 6
+LAW ENFORCEMENT
+CHAPTER
+1. POLICE AND ARREST.
+CHAPTER 1
+POLICE AND ARREST1
+SECTION
+6-101. Policemen subject to chief's orders.
+6-102. Policemen to preserve law and order, etc.
+6-103. Policemen to wear uniforms and be armed.
+6-104. When policemen to make arrests.
+6-105. Policemen may require assistance in making arrests.
+6-106. Disposition of persons arrested.
+6-107. Police department records.
+6-101. Policemen subject to chief's orders.  All policemen shall obey and
+comply with such orders and administrative rules and regulations as the police
+chief may officially issue.  (1973 Code, sec. 1-401)
+6-102. Policemen to preserve law and order, etc .  Policemen shall
+preserve law and order within the municipality.  They shall patrol the
+municipality and shall assist the city court during the trial of cases.  Policemen
+shall also promptly serve any legal process issued by the city court.  (1973 Code,
+sec. 1-402)
+6-103. Policemen to wear uniforms and be armed .  All policemen shall
+wear such uniforms and badge as the governing body shall authorize and shall
+carry a service pistol and billy club at all times while on duty unless otherwise
+expressly directed by the chief for a special assignment.  (1973 Code, sec. (1-403)
+6-104. When policemen to make arrests.2  Unless otherwise authorized
+or directed in this code or other applicable law, an arrest of the person shall be
+made by a policeman in the following cases:
+
+6-2
+(1) Whenever he is in possession of a warrant for the arrest of the
+person.
+(2) Whenever an offense is committed or a breach of the peace is
+threatened in the officer's presence by the person.
+(3) Whenever a felony has in fact been committed and the officer has
+reasonable cause to believe the person has committed it.  (1973 Code, sec. 1-404)
+6-105. Policemen may require assistance in making arrests.  It shall be
+unlawful for any male person to willfully refuse to aid a policeman in making
+a lawful arrest when such person's assistance is requested by the policeman and
+is reasonably necessary to effect the arrest.  (1973 Code, sec. 1-405)
+6-106. Disposition of persons arrested.  Unless otherwise authorized by
+law, when any person is arrested for any offense other than one involving
+drunkenness he shall be brought before the city court for immediate trial or
+allowed to post bond.  When the arrested person is drunk or when the city judge
+is not immediately available and the alleged offender is not able to post the
+required bond, he shall be confined.  (1973 Code, sec. 1-406)
+6-107. Police department records.  The police department shall keep a
+comprehensive and detailed daily record in permanent form, showing:
+(1) All known or reported offenses and/or crimes committed within the
+corporate limits.
+(2) All arrests made by policemen.
+(3) All police investigations made, funerals convoyed, fire calls
+answered, and other miscellaneous activities of the police department.  (1973
+Code, sec. 1-407)
