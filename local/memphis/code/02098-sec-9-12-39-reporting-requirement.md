@@ -1,0 +1,7 @@
+# Sec. 9-12-39. Reporting requirement.
+
+A. Except as provided below, each permitted stationary air pollution source must submit to the department, with the emissions fee, an annual report that establishes the amount of actual emissions of each regulated pollutant, including carbon monoxide, for that source. This report will be for the emissions of that source that occurred during the calendar year starting in 1991 and continuing for succeeding years thereafter. The department may request, and the air pollution source shall provide, additional information on the emissions data submitted when the department determines the data previously provided is inadequate to establish the actual type or amount of emissions from the source subject to fees.
+
+B. Not including air toxics as they are defined in the Clean Air Act Amendments of 1990 and the amendments thereto, if the source emits fewer than 25 tons of actual emissions of pollutant during a year, it may at its option, use as the actual emissions figure, its permitted pollutant levels where available and known. If the source is a major source under the Air Toxics provisions of the Clean Air Act Amendments of 1990, it, too, must calculate its actual emission of regulated pollutants. Failure to provide, on a timely basis, any additional information requested shall be considered failure to pay the fees.
+
+(Code 1985, § 16-98; Ord. No. 4105, § 1, 5-26-1992; Ord. No. 4320, § 25, 5-2-1995)
