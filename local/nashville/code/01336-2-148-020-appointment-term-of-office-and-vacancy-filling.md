@@ -1,0 +1,5 @@
+# 2.148.020 Appointment, term of office and vacancy filling.
+
+Members of the commission shall be appointed by the mayor and confirmed by a majority of the whole membership of the council. They shall serve terms of three years each, except that of the members appointed July 1, 1994, one member from the local hotel and motel association and two members from a tourist-related industry appointed by the mayor shall serve a term of three years from the date of appointment; one member from the local hotel and motel association, one member from the Nashville Area Chamber of Commerce, and one member from a tourist-related industry appointed by the mayor shall serve a term of two years from the date of appointment; and two members from the local hotel and motel association and one member from a tourist-related industry appointed by the mayor shall serve a term of one year from the date of appointment. Any vacancy other than by expiration of term shall be filled for the unexpired term. (Ord. 94-968 § 2, 1994)
+
+---
