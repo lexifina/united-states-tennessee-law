@@ -1,0 +1,5 @@
+# Sec. 6-80-30. Notification of company change of driver.
+
+At the time a permit is issued, the driver must register with the division of police services the name of the taxicab company, certificate holder, with which the driver intends to be affiliated, and the division of police services will have stamped on the permit the name of the taxicab company, certificate holder, specified by the driver. If at any time a driver wishes to change affiliations the driver must register the change with the city treasurer, and a fee of $3.00 will be charged to defray administrative cost. Failure to advise the city treasurer of any such changes may result in suspension or revocation of the permit. It shall be the responsibility of the holder of the certificate of public convenience and necessity to notify the city treasurer when affiliation with a driver is discontinued and any holder which allows a driver to operate a vehicle for hire without a proper and complete permit may have its certificate suspended or revoked.
+
+(Code 1985, § 39-29; Ord. No. 4227, § 1, 11-2-1993; Ord. No. 4352, § 8, 8-15-1995)
