@@ -1,0 +1,6 @@
+# Gibson Municipal Code - Title 3.
+
+3-1
+TITLE 3
+ANIMALS AND FOWLS
+(RESERVED FOR FUTURE USE)
