@@ -1,0 +1,68 @@
+# 3.08.040 Benefit board—Administration authority—Powers and duties.
+
+A. The metropolitan employee benefit board shall administer, manage and coordinate the metropolitan employee benefit system in accordance with the provisions of the system, subject to and not inconsistent with Article 13 of the Metropolitan Charter. The board shall, as soon as practicable after adoption of the system by the metropolitan council, act as follows:
+
+1. Meet with the legal counsel and actuarial consultants, as provided in Section 13.05(b) of the Metropolitan Charter, to coordinate and establish administrative details, forms and procedures to be followed in enrolling persons who are eligible to become members in the system in accordance with Chapter 3.12;
+
+2. Select, in accordance with Section 3.08.110, an insurer or insurers to underwrite and administer the life insurance benefits and medical care benefits provided in Chapters 3.20 and 3.24, respectively, and execute any contract required;
+
+3. Direct the preparation of and approve a booklet explaining the metropolitan employee benefit system in full detail, and make available in the pension office to metropolitan employees full information concerning a metropolitan employee’s status and his rights concerning the system;
+
+4. Act promptly to secure social security coverage for all eligible employees, in accordance with Section 3.08.150;
+
+5. Adopt, from time to time, as it sees fit, actuarial and other tables necessary for the administration of the system.
+
+B. The board shall be empowered to employ the services of investment consultants, and the services of others which, in the sole discretion of the board, may be necessary to maintain a soundly designed, administered and financed system.
+
+C. The board shall be entitled to rely upon all tables, valuations, certificates and reports as furnished by any consultant or actuary, all opinions given by legal counsel of the board, and any advice of a qualified investment consultant. The board shall be fully protected with respect to any action taken or suffered by the board in good faith and reliance upon the advice or opinion of any such consultant, actuary, legal counsel or investment consultant, and all actions so taken or suffered shall be conclusive upon each of them and upon all members and other persons interested in the system.
+
+D. The expenses incurred in the installation, administration and revision of the system, expenses of investment consultants, investment analysis, actuarial consultants, expenses incurred by the treasurer in the performance of his duties and all other proper charges and disbursements for the administration, design and financing of the system shall be paid from the trust fund, subject to the approval of the board, unless otherwise paid by metropolitan government.
+E. 1. The board shall have jurisdiction over all voluntary benefit plans for employees of the metropolitan government who are subject to the jurisdiction of the board. "Voluntary benefit programs" means and is defined as any program to be offered to the employees of the metropolitan government, either through direct payment or payroll deduction, which provides a service, product or benefit that is made available to the employee by the employee paying one hundred percent of the cost of the service, product or benefit. Such services, products or benefits may include, but shall not be limited to, life, medical, dental, vision, disability and other forms of insurance, prepaid legal services, prepaid burial services, deferred compensation plans and other similar benefits.
+
+2. Voluntary benefit programs shall be available to current employees and those persons receiving benefits under any pension system administered by the board.
+
+3. All voluntary benefit programs shall be subject to the rules and regulations adopted by the board for the administration of such programs. The rules and regulations adopted by the board shall be filed with the metropolitan clerk as a public record. No voluntary benefit program shall be offered to metropolitan employees without the prior approval of the board. All current voluntary benefit programs shall be reviewed by the board, after the passage of the ordinance codified in this subsection, and shall be subject to recertification by the board.
+
+4. Contributions by employees for any voluntary benefit programs approved by the board may be made by payroll deduction, if approved by the board, or be made by a direct payment to the provider. Contributions of individual employees shall not be collected on the premises of the metropolitan government. Any contributions collected by payroll deduction shall be remitted to the provider of the voluntary benefit program, as directed by the board, but remittances to any specific provider shall not be more frequent than twice a month unless agreed to by the supervisor of payroll, in writing.
+
+5. No part of the cost of administration shall be borne by the board or by the metropolitan government, except the cost of administering payroll deductions. The board, with the assistance of the data processing division, or such other metropolitan departments as the board deems appropriate, shall establish startup costs or other administrative charges that may be incurred in adding any voluntary benefit program provider to the system. No provider may be added to the system until such startup costs or other administrative charges are paid in advance. Any additional charges incurred by the board or the metropolitan government shall be billed to the provider and paid within sixty days. Failure of the provider to pay the additional charges within sixty days shall be cause for the provider to be suspended from payroll deduction privileges until the additional charges are paid.
+
+6. The board's rules and regulations shall provide for an annual accounting of contributions collected from employees or pensioners. The annual accounting shall include both payroll deduction and direct payment collections. Any provider failing to render such accounting shall have its payroll deduction privileges suspended until the accounting is made to the board. The annual accounting period shall be established by the board and shall be uniform in its application to all voluntary benefit program providers.
+
+7. The board shall review each approved program on an annual basis and shall approve or disapprove the continued participation of each provider as of October of each year.
+
+8. No voluntary benefit program shall be established by the board unless it provides that all metropolitan employees or pensioners who are eligible may participate therein.
+
+9. In the event that the board determines that any such voluntary benefit program fails to meet any of the conditions set out herein, or fails to meet any conditions set out in the board's rules and regulations as approved by the board from time to time, the board shall withdraw its approval of such program, and thereafter contributions from metropolitan employees or pensioners shall no longer be collected by payroll deduction and such provider shall no longer be authorized to solicit participation of metropolitan employees or pensioners.
+
+10. Voluntary benefit programs as defined in this subsection shall specifically exclude charitable organizations seeking approval for payroll deduction privileges. Jurisdiction over such charitable organizations, for payroll dedication purposes, shall be vested in the director of finance.
+
+F. 1. Jurisdiction over flexible benefit plans under Section 125 of the Internal Revenue Code is placed under the board. The board shall have authority to develop such plans as are consistent with the Internal Revenue Code as it exists from time to time. The board shall have the authority to execute all necessary documents to qualify and administer such plans.
+
+2. Upon the establishment of any flexible benefit plans by the board, the department of finance shall establish a separate account to be known as the "flexible benefit plan reserve savings account." To this account shall be transferred all funds that would otherwise have been paid as employer FICA contributions on that portion of the employees' earnings now subject to the flexible benefit deduction provided under Section 125 of the Internal Revenue Code for those employees participating in the flexible benefit plan. Transfers to the flexible benefit plan reserve savings account shall be on at least a quarterly basis.
+
+3. The funds in the flexible benefit plan savings account shall be used for the following purposes:
+
+a. To offset the expenses incurred in the installation, administration and maintenance of the flexible benefit plan or plans and all other charges and disbursements for the administration and design of the flexible benefit plans;
+
+b. The balance of the flexible benefit plan reserve savings account, at the end of each fiscal year, shall be transferred to the self-insured portion of the employee medical benefit trust fund account.
+
+G. 1. The board shall establish a "medical case management" program (hereinafter referred to as case management) to encourage and assist in the rehabilitation and retraining of disabled members, whether on disability pensions due to in-line-of-duty injuries or because of nonjob-related medical problems. The case management program may be operated by the board or by an organization not related to Metro but experienced in the operation of similar programs. The case manager shall be selected by the board.
+
+2. The board shall have the authority to require participation in the rehabilitation program by a member or disabled member who, in the opinion of the board, and as documented by competent medical evidence either from (1) the member or disabled member’s own medical physician or (2) through an independent medical examination authorized and paid for by the board, is physically and mentally able to participate in the program. The board shall have the authority to pay for such services. The board may terminate the disability pension of a disabled member who refuses to participate in the program, or who fails to complete the program and who has not provided proper medical justification to the board for failing to participate in or complete the rehabilitation or retraining program.
+
+3. The program may, to the extent feasible, include the identification and case management of members who are not disabled but who, due to their utilization of in-line-of-duty "injury leave" benefits appear likely to qualify for disability benefits in the near future in the absence of early intervention of the case management concept. The board shall be responsible for developing the criteria to determine the identification of such persons and shall approve all such intervention or shall establish policies and procedures authorizing the board office to direct such intervention. Case management shall also be available to those members utilizing sick leave and likely to qualify for disability benefits but such use shall be on a voluntary basis.
+
+4. All injuries to members participating in the system of benefits administered by the metropolitan employee benefit board shall be reported to the board under policies and procedures adopted by the board. The board shall set out its own form for reporting such injuries or may adopt the form used by the insurance and safety division for reporting injuries.
+
+5. The board shall identify specific catastrophic type injuries that must be reported immediately to the board, by the department, upon notification to the department that such an injury has occurred.
+
+6. The board shall have authority to enter into a contract with a "case manager" to work with the board in overseeing medical treatment plans, rehabilitation programs, and retraining programs for such injuries so that the member or disabled member shall receive continuity of treatment, rehabilitative services, retraining programs, and such other services as may be needed to decrease the likelihood that such individual will ultimately end up on or continue on a disability pension.
+
+7. It is specifically the intent of this subsection that such services may be provided from funds provided directly by the general fund or the metropolitan government, or that the board in its discretion is authorized to use funds allocated to it under the employer contribution rate for pension purposes for disability benefits.
+
+8. The board shall have authority to use the services of General Hospital, or such other service providers that it shall contract with to provide such services. It is hereby specifically authorized that the board shall have the authority to seek out services of other service providers and enter into contracts with them, provided that such services can be rendered at competitive prices.
+
+H. The board is authorized to administer to police and fire employees wellness testing and education programs, to be conducted on-site, addressing weight control, blood pressure, smoking cessation, exercise programs and other health-related subjects, including health risk appraisal programs. The board shall be authorized to implement programs to provide early intervention into areas that are causing, or having the potential of causing, disability pensions, either medical or in-line-of-duty. The wellness and preventative care program shall be conducted in accordance with uniform policies and procedures adopted by the board.
+
+I. Reserved. (Ord. BL2006-1232 § 1, 2006; Ord. 95-1452 §§ 20, 46, 1995; Ord. 95-1446 § 4, 1995; Amdt. 1 to Ord. 90-1165, 4/3/90; Ord. 90-1165 §§ 1—3, 1990; prior code § 32-1-4)
