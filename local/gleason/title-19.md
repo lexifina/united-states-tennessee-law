@@ -1,0 +1,7 @@
+# Gleason Municipal Code - Title 19.
+
+19-1
+2/22/ 05
+TITLE 19
+ELECTRICITY AND GAS
+[RESERVED FOR FUTU RE USE]
