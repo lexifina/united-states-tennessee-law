@@ -1,0 +1,6 @@
+# Cross Plains Municipal Code - Title 2.
+
+2-1
+TITLE 2
+BOARDS AND COMMISSIONS, ETC.
+[RESERVED FOR FUTURE USE]
