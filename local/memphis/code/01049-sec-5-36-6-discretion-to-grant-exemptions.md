@@ -1,0 +1,3 @@
+# Sec. 5-36-6. Discretion to grant exemptions.
+
+Subject to further proceedings of the council and the board pursuant to the requirements of section 21(b)(4) of the Act, the city and the county reserve the discretion to grant an exemption to any special district that levies taxes within the community redevelopment area from the funding requirements of section 5-36-5; provided such grant of an exemption shall not violate article 1, section 20 of the Tennessee Constitution or article 1, section 10 of the United States Constitution, relating to impairment of contracts. (Code 1985, § 2-240.15; Ord. No. 4869, § 6, 6-5-2001)
