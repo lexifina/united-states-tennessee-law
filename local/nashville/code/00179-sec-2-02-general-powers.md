@@ -1,0 +1,5 @@
+# Sec. 2.02. General powers.
+
+In addition to other powers herein granted, the metropolitan government shall be vested with (1) any and all powers which cities are, or may hereafter be, authorized or required to exercise under the Constitution and general laws of the State of Tennessee, as fully and completely as though the powers were specifically enumerated herein, except only for such limitations and restrictions as are provided in Tennessee Code Annotated, section 7-1-101 et seq., as amended, or in this Charter; and (2) any and all powers which counties are, or may hereafter be, authorized or required to exercise under the Constitution and general laws of the State of Tennessee, as fully and completely as though the powers were specifically enumerated herein, except only for such limitations and restrictions as are provided in Tennessee Code Annotated, section 7-1-101 et seq., as amended, or in this Charter; and (3) any and all powers possessed by the County of Davidson or the City of Nashville
+immediately prior to the effective date of this Charter.
+(Res. No. 88-526, § 5, 10-4-88)
