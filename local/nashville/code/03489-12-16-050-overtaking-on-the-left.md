@@ -1,0 +1,5 @@
+# 12.16.050 Overtaking on the left.
+
+A. No vehicle shall be driven to the left side of the center of the roadway in overtaking and passing another vehicle proceeding in the same direction unless authorized by provisions of this chapter and unless such left side is clearly visible and is free of oncoming traffic for a sufficient distance ahead to permit such overtaking and passing to be completely made without interfering with the operation of any vehicle approaching from the opposite direction or any vehicle overtaken. In every event, the overtaking vehicle must return to an authorized lane of travel as soon as practicable and in the event the passing movement involves the use of a lane authorized for vehicles approaching from the opposite direction, before coming within one hundred feet of any approaching vehicle.
+
+B. Section 12.84.020 sets out the penalty for violation of this section. (Ord. 90-1339 § 1 (27-4), 1990; § 1 (part) of Amdt. 2 to Ord. 90-1255, 7/17/90; Ord. 90-1255 § 1 (35), 1990; prior code § 27-1-100)
