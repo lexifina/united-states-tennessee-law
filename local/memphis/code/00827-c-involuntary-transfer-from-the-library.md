@@ -1,0 +1,11 @@
+# C. Involuntary transfer from the library.
+
+1. A library transfer employee to the city or county shall become a member of the city or county retirement system, as applicable, subject to the provisions of such plan, as of his or her date of employment with the city or county. Upon proper notification by city or county government, the board shall issue a certificate stating the amount of the transferred participant’s transfer service. The board shall present to the city or county such transfer service certificate for review and acceptance and shall approve such transfer service, provided such person transferred reports for employment with the city or county on the date required by an authorized designee of the city or county.
+
+2. A library transfer employee shall receive a benefit under this plan, if he or she would be entitled to one other than under sections 4-32-8 or 4-32-19(A), based on the sum of his or her years of creditable service with the library retirement system. The amount of such benefit shall be determined under this plan based on his or her average compensation (defined to take into account any compensation received by him or her from the city or county prior to his or her retirement, death or disability not incurred in line-of-duty, or other termination of employment) and his or her credited service as of the date of his or her transfer from the library.
+
+3. No benefit under section 4-32-8 or section 4-32-19(A) shall be paid any library transfer employee. Instead, upon payment to the employee of any benefits due to death or disability attributable to hazardous duty in accordance with the terms of the city or county retirement system, the participant’s employee contributions then in the trust fund shall be transferred to the city or county retirement plan. Such transfer shall be a full and unconditional release of any and all obligations of the library under this plan. Under no other circumstances shall any assets of the trust fund be transferred to the city or county retirement system on behalf of a library transfer employee, and the actuarial funding and payment of any other benefit shall be the responsibility of the city or county.
+
+(Code 1985, § 18-43; Ord. No. 4173, § 1, 4-16-1993)
+
+---
