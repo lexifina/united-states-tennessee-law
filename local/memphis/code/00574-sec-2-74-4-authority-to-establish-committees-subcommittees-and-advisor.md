@@ -1,0 +1,5 @@
+# Sec. 2-74-4. Authority to establish committees, subcommittees and advisory council.
+
+The commission is authorized to establish such committees and subcommittees as it may consider necessary to its operation in conducting inquiries, studies and research into all areas related to the delivery of services to the elderly. Such committees or subcommittees may include persons who are not members of such commission. The commission is further authorized to establish an advisory council appointed by the aforesaid Aging Commission of the Mid-South in accordance with by-laws established by the commission, provided that 51 percent of such appointees are over the age of 60 and include representatives of consumers and others knowledgeable and concerned in the needs of and the delivery of services for seniors and as set out in the guidelines regarding area agencies on aging.
+
+(Code 1967, § 2-314; Code 1985, § 2-174; Ord. No. 2891, § 1(f), 7-3-1979; Ord. No. 3085, § 2, 11-25-1980; Ord. No. 4330, 6-6-1995; Ord. No. 5150, § 4, 2006)
