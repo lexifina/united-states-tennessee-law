@@ -1,0 +1,5 @@
+# 12.16.070 Driving on divided highways.
+
+A. Whenever any highway has been divided into two or more roadways by leaving an intervening space or by a physical barrier or clearly indicated dividing section so constructed as to impede vehicular traffic, every vehicle shall be driven only upon the right-hand roadway unless directed or permitted to use another roadway by official traffic-control devices or police officers. No vehicle shall be driven over, across or within any such dividing space, barrier or section, except through an opening in such physical barrier or dividing section or space, or at a cross-over or intersection as established, unless specifically prohibited by traffic and parking commission.
+
+B. Section 12.84.020 sets out the penalty for violation of this section. (§ 1 (part) of Amdt. 2 to Ord. 90-1255, 7/17/90; Ord. 90-1255 § 1 (39), 1990; prior code § 27-1-104)
