@@ -1,0 +1,6 @@
+# Calhoun Municipal Code - Title 12.
+
+12-1
+TITLE 12
+BUILDING, UTILITY, ETC. CODES
+[RESERVED FOR FUTURE USE]
