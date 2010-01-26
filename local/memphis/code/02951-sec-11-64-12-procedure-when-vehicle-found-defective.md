@@ -1,0 +1,12 @@
+# Sec. 11-64-12. Procedure when vehicle found defective.
+
+A. If any motor vehicle fails to pass the windshield safety inspection provided for in this chapter, the registered owner of such motor vehicle shall be allowed 14 days from the date the motor vehicle registration expires to make repairs or corrections in order that such vehicle shall pass such inspection. The owner of such motor vehicle shall be required to resubmit the motor vehicle for inspection within 14 days to pass the required inspection.
+
+B. If any motor vehicle fails to pass the emissions test provided for in this chapter, the registered owner of such motor vehicle shall be provided an inspection certificate stating the date the emissions test was administered and failed and shall be allowed 30 days from the date the vehicle registration expires, in accordance with T.C.A. § 55-4-128(a), to make repairs or corrections in order that such motor vehicle shall pass such test. The owner of such motor vehicle shall be required to resubmit the motor vehicle for inspection until such motor vehicle successfully passes the emissions test requirements.
+
+C. If any motor vehicle fails inspection, excluding the emissions testing, the owner of such motor vehicle shall resubmit the motor vehicle for re-inspection of the failed items within 30 days from the date of failure. Should the owner fail to comply with this provision, the motor vehicle shall be subject to all inspection requirements as specified in section 11-64-2.
+
+D. If, in the opinion of the police director, or his or her designated agent, the director of the division of public services and neighborhoods or his or her designated agent, any motor vehicle is so defective as to make it dangerous to the public to allow such motor vehicle to be operated on the public streets and highways, the time period, as specified in subsections A and B of this section, allowed for repair may be denied and the owner or driver of such motor vehicle shall take same immediately to a place of repair and, until same passes inspection, shall not operate same except to the place where it is to be repaired and to return same to the municipal testing station.
+
+(Code 1967, § 23-90; Code 1985, § 21-303; Ord. No. 390, §§ 3, 4, 1-28-1969; Ord. No. 3306, § 1, 7-5-1983;
+Ord. No. 3497, § 1(1), 10-1-1985; Ord. No. 3591, § 1, 8-5-1986; Ord. No. 5317, § 21-312, 7-21-2009; Ord. No. 5343, 1-26-2010)
