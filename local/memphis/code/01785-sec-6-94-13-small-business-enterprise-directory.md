@@ -1,0 +1,5 @@
+# Sec. 6-94-13. Small business enterprise directory.
+
+The city will create an SBE directory that lists SBEs categorized by types of firms to facilitate identifying businesses with capabilities relevant to a particular specification. Each business listing will contain the business name, contact person, address, phone number, legal structure of the business, and details concerning the company’s business specialties. North American Industrial Classification System (NAICS) codes will be identified for each company. The office of contract compliance will continuously update and maintain the directory on the computer and on hard copy. In compiling this directory, the office of contract compliance will identify and certify as many SBEs as possible that perform the types of work or provide the types of supplies needed by the city. The city will maintain and have available an updated SBE directory and source lists for each bid/proposal solicitation to facilitate identifying SBEs working in areas relevant to general contracting requirements and to particular solicitations.
+
+(Ord. No. 5366, § 1(M), 7-20-2010)
