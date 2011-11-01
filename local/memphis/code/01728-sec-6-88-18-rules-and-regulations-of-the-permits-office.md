@@ -1,0 +1,4 @@
+# Sec. 6-88-18. Rules and regulations of the permits office.
+
+The permits office shall promulgate a complete set of rules and regulations describing in detail the procedures to be observed by licensed wrecker owners and operators. After a period of advise and comment, such rules and regulations shall be submitted to the city council for approval. The permits office shall have authority to change such rules and regulations when the interest of the city requires such change or revision, and after a period of advise and comment, such changes or revisions shall be submitted to and approved by the city council before becoming effective. The violation of such rules and regulations may be grounds for fines, suspension or revocation of the wrecker or towing license or permit as provided in section 6-88-50.
+(Ord. No. 5133, § 1(part), 4-18-2006; Ord. No. 5414, § 1(41-18), 11-1-2011)
