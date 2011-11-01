@@ -1,0 +1,3 @@
+# Sec. 6-88-1. Purpose and intent of provisions.
+
+It is declared to be the purpose and intent of this chapter that all wreckers, towing and wrecker services doing business within the corporate limits of the city are hereby permitted to engage in such business, provided that such wrecker and towing services obtain the requisite permit, license, and insurance coverage as set forth in the governing provisions of this chapter. This chapter is also intended to ensure consumers are charged reasonable and customary fees for wrecker services as limited by this chapter and based upon the time, labor and skill required to properly perform wrecker service. (Ord. No. 5133, § 1(part), 4-18-2006; Ord. No. 5414, § 1(41-1), 11-1-2011)
