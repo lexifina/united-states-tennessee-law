@@ -1,0 +1,11 @@
+# Sec. 6-88-51. Penalties—Fines, suspensions, revocations.
+
+A. Hearing before permits administrator. If it appears that a wrecker service or wrecker service license holder has violated any of the aforementioned requirements or rules and regulations the permits administrator shall have the authority to conduct a hearing with the wrecker service representatives and/or wrecker service license holder upon 48 hours’ notice. If violations are found to have occurred, the permits administrator may suspend the wrecker service license and/or wrecker driver’s permit up to a period not to exceed ten days. Upon expiration of the suspension, the wrecker service license holder license and/or permit will not be reinstated until such time that the requirement, rule or regulation violation is corrected and the wrecker operator meets all provisions of this chapter. Any decision by the permits administrator may be appealed within five days by the transportation commission.
+
+B. Hearing before transportation commission. If any wrecker service or wrecker operator has been charged by the permits office with any of the aforementioned violations that if found guilty the penalty may require suspension or revocation of the wrecker service or wrecker operator upon the streets of the city for a period of more than ten days, the permits administrator shall notify the wrecker operator in writing of the nature of the offense and each shall appear before the transportation commission. At such hearing before the transportation commission the wrecker service or operator shall be allowed to answer such charges. Penalties levied against the wrecker service or wrecker operator include, but are not limited to fines, suspensions, and revocations. Penalties are not subject to appeal, the decision of the transportation commission being final.
+
+C. Revocation. Unless good cause is shown, any wrecker operator whose wrecker service license and/or wrecker driver’s permit has been revoked shall not be eligible to reapply for a license for a period of one year from the date of such revocation.
+
+(Ord. No. 5133, § 1(part), 4-18-2006; Ord. No. 5414, § 1(41-51), 11-1-2011)
+
+Charter reference—Authority to regulate tow-cars, § 745.
