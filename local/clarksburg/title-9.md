@@ -1,0 +1,6 @@
+# Clarksburg Municipal Code - Title 9.
+
+9-1
+TITLE 9
+BUSINESS, PEDDLERS, SOLICITORS, ETC.
+[RESERVED FOR FUTURE USE]
