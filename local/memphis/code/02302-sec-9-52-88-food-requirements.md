@@ -1,0 +1,16 @@
+# Sec. 9-52-88. Food requirements.
+
+A. All food shall be protected from contamination and the elements while being stored, prepared, displayed or sold at a mobile food preparation vehicle and during transportation to or between such establishments or vending machine locations, and so shall all food equipment, containers, utensils, food-contact surfaces and devices and vehicles, in accordance with the provisions of this chapter and the rules and regulations of the health department.
+
+B. All foods to be used, prepared, cooked, displayed, sold, served, offered for sale or stored in a food establishment, or during transportation to or between locations shall be from sources approved by the health authorities of the point of origin and must be clean, wholesome, free from spoilage, adulteration, contamination or misbranding and safe for human consumption. The standards for judging wholesomeness for human food shall be those promulgated and amended from time to time by the United States Food and Drug Administration, United States Department of Agriculture, the state department of health and the state department of agriculture and published in the United States Code of Federal Regulations and the Tennessee Code Annotated or the Tennessee Rules and Regulations. Such laws will be adopted by reference when approved and deemed effective as of the date designated by the above government agencies or the appropriate legislative body approving such changes.
+
+C. The only milk or milk products which may be used as food ingredients shall be pasteurized Grade A milk or milk products from sources approved by the health department. All pasteurized milk and fluid milk products shall be sold in the individual original containers in which they were received from distributor and shall be stored at a temperature of 41 degrees Fahrenheit or less until sold.
+
+D. Raw shellfish, including oysters, clams and mussels, with the exception of properly prepared fish for sushi, shall not be sold or distributed, unless such item has received specific authorization from the state department of agriculture and the county health department.
+
+E. All meats, meat food products, poultry and poultry products used in cooking, offered for sale, sold or prepared shall be from sources inspected and approved by the United States Department of Agriculture, the state department of agriculture or the state or local department of health and shall be plainly marked, tagged or stamped to indicate the source, and the inspection and approval.
+
+F. All hermetically sealed foods shall have been processed in approved food-processing establishments. The use, preparation, display, sale or storage of home-canned foods is prohibited and no other foods which have been processed in a private home or other than in an approved food-processing establishment shall be stored, used, kept for sale or served in a food establishment or automatic food-vending machine.
+G. The use of newspaper or any unclean paper for the purpose of wrapping food is forbidden.
+
+H. The health officer may augment such requirements when needed to assure the service of safe food and may prohibit the sale of certain potentially hazardous food. (Ord. No. 5542, § 1, 12-17-2013)
