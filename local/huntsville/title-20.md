@@ -1,0 +1,7 @@
+# Huntsville Municipal Code - Title 20.
+
+20-1
+3/24/ 03
+TITLE 20
+MISCELLANEOUS
+[RESERVED FOR FUTURE USE]
