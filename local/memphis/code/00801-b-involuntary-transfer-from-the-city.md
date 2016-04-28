@@ -1,0 +1,12 @@
+# B. Involuntary transfer from the city.
+
+1. An involuntary transfer city employee to the county shall become a member of the county retirement plan A subject to the provisions of such plan, as of his or her date of employment with the county. Upon proper notification by city or county government, the board shall issue a certificate stating the amount of the transferred participant’s city transfer service. The board shall present to the county such city transfer service certificate for review and acceptance and shall approve such city transfer service; provided such service has been calculated in accordance with this 1978 plan,
+$\S$ 4-28-4
+
+the conditions regarding transfer by the participant as specified within this 1978 plan are fulfilled and the person transferred reports for employment with the county on the date required by an authorized designee of the county.
+
+2. An involuntary transfer city employee shall receive a benefit under this 1978 plan, if he or she would be entitled to one (other than under section 4-28-12(A) or 4-28-16(A)) based on the sum of his or her years of service and years of creditable service with plan A of the county retirement system. The amount of such benefit shall be determined under this 1978 plan based on his or her average monthly compensation (defined to take into account any compensation received by him or her from the county prior to his or her retirement, death or disability not incurred in line-of-duty, or other termination of employment) and his or her years of service as of the date of his or her transfer from the city.
+
+3. No benefit under section 4-28-12(A) or 4-28-16(A) shall be paid to any involuntary transfer city employee. Instead, upon payment to the employee of any benefits due to death or disability attributable to hazardous duty in accordance with the terms of article V of plan A of the county retirement system, the participant’s employee contributions then in the trust fund shall be transferred to the county retirement plan A. Such transfer shall be a full and unconditional release of any and all obligations of the city under this 1978 plan. Under no other circumstances shall any assets of the trust fund be transferred to the county retirement system on behalf of an involuntary transfer city employee and the actuarial funding and payment of any other benefit, as described in subsection (B)(2) of this section, shall be the responsibility of the city.
+
+(Code 1985, § 25-163; Ord. No. 3907, § 1, 12-5-1989)
