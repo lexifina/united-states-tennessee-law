@@ -1,0 +1,4 @@
+# 16.04.150 Work on Sunday—Special permit required.
+
+No contractor, builder, workman, laborer, or person other than a homeowner/resident working on his or her own residence shall do or perform any work or labor on any building or structure or part thereof or perform any work pursuant to a grading permit issued pursuant to Chapter 15.64 between the hours of twelve midnight Saturday night and twelve midnight Sunday night, except by special permission of the director of codes administration. Special permits may be issued only in
+cases of emergency and shall be valid only for the date stamped thereon and shall be posted in a conspicuous place on the premises during the performance of such emergency work. The director shall notify the department of metropolitan police of all emergency permits issued. (Ord. BL2020-236 § 1, 2020; Ord. BL2012-261 § 20, 2012; prior code § 11-1-16)
