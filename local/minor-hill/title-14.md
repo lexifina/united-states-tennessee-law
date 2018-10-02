@@ -1,0 +1,6 @@
+# Minor Hill Municipal Code - Title 14.
+
+14-1
+TITLE 14
+ZONING AND LAND USE CONTROL
+[RESERVED FOR FUTURE USE]
