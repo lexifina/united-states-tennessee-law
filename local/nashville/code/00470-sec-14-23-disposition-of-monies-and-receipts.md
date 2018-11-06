@@ -1,0 +1,3 @@
+# Sec. 14.23. Disposition of monies and receipts.
+
+The clerk shall deposit to his or her respective account, all funds and receipts accruing to the court under section 14.22 herein and any and all other monies and receipts accruing to said court. Any and all disbursements from such account shall be made upon orders of the court and as required by law or in his or her absence, inability or incapacity, by such person as the judges shall designate. The judges may authorize the establishment of such bank account or accounts as may be necessary for the management of funds held as judgments in civil cases. (Added by Res. No. 71-1222, § 1, 8-5-71; amended by referendum election of November 6, 2018, Amdt. 6)
