@@ -1,0 +1,5 @@
+# Sec. 8.604. Deputy director of law.
+
+There shall be a deputy director of law, designated as the deputy metropolitan attorney, who shall be appointed by the director of law, subject to the approval of the mayor. The qualifications of the deputy director of law shall be those hereinabove specified for the director of law and his or her compensation shall be twelve thousand ($12,000) dollars per annum, payable semimonthly. The deputy director of law shall be under the supervision and direction of the metropolitan attorney and shall assist him or her in the organization, administration and control of the department of law. In the absence of the director of law or in the event of a vacancy in his or her office, the deputy director of law shall perform the duties thereof until the director returns or the vacancy is filled. (Amended by referendum election of November 6, 2018, Amdt. 6)
+
+*Editor’s note—See Metropolitan Charter § 18.05 for changes in salary and compensation through the general pay plan.*
