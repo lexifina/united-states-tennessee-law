@@ -1,0 +1,3 @@
+# Sec. 10.205. Same—Powers and duties.
+
+The director shall be the chief administrative officer of the board of hospitals. He or she shall be responsible to the board for the administration and execution of its program and policies. Within the policies set forth by the board, he or she shall have general management and control of all hospitals and institutions administered by the board. With the approval of the board, pursuant to established personnel policies, and subject to the provisions of this article, he or she shall appoint and remove the other officers and employees of the board. He or she shall have such other powers and duties as may be authorized by general law, by this Charter or by ordinance. (Amended by referendum election of November 6, 2018, Amdt. 6)
