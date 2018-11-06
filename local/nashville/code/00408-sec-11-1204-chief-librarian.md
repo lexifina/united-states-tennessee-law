@@ -1,0 +1,3 @@
+# Sec. 11.1204. Chief librarian.
+
+For the proper administration of the public library, the board shall employ a chief librarian and fix his or her compensation. He or she shall be a person with experience in an executive or major administrative position in public library operations. The board may enter into an employment contract with such person for a period not exceeding five (5) years and for a compensation determined therein. The board is authorized to assign to the chief librarian such duties and responsibilities as are customary or usual, including immediate control and management of the public library under the regulations prescribed by the board. (Amended by referendum election of November 6, 2018, Amdt. 6)
