@@ -1,0 +1,3 @@
+# Sec. 14.14. Service of process.
+
+The sheriff of the metropolitan government or his or her duly appointed deputy or any person appointed by a judge of the court for such purpose, shall be empowered to serve regular process, writs and papers issued by said court with the same authority and power provided for such service in the inferior courts of this state. Any person specifically appointed for such purpose under this section shall serve without compensation. (Added by Res. No. 65-671, § 1, 7-20-65; amended by Res. No. 71-1222, § 1, 8-5-71; amended by referendum election of November 6, 2018, Amdt. 6)
