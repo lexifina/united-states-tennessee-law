@@ -1,0 +1,7 @@
+# Sec. 4-34-65. Prohibition on assignment.
+
+Except as otherwise provided by law, no benefit payable under this plan shall be subject to anticipation, alienation, sale, transfer, assignment, pledge, encumbrance, charge, attachment, garnishment, execution, or levy of any kind or any other process of law, voluntary or involuntary. Any attempt to so dispose of any rights to benefits payable hereunder shall be void, unless otherwise authorized by applicable law. Neither the plan nor trust shall be liable for or subject to the debts, contracts, liabilities, engagements or torts of any person entitled to benefits hereunder.
+
+Unless otherwise provided by applicable law, effective July 1, 2015, the restrictions on transfers of benefits as described in this section shall not apply to the creation, assignment, or recognition of a right to any benefit payable with respect to a participant pursuant to a "qualified domestic relations order" defined in Internal Revenue Code Section 414(p) and as provided in T.C.A. § 26-2-105, as amended. The board shall establish a written procedure to determine the qualified status of domestic relations orders and to administer distributions under such qualified orders. For the purposes of this section "qualified domestic relations order" shall have the meaning set forth under Code Section 414(p).
+
+(Ord. No. 5573, § III, 12-16-2014; Ord. No. 5763, § 1(25-273), 12-15-2020)
