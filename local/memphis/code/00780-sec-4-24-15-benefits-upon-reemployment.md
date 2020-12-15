@@ -1,0 +1,5 @@
+# Sec. 4-24-15. Benefits upon reemployment.
+
+If a participant receiving benefits pursuant to this 1948 plan is reemployed after his or her annuity commencement date, and becomes a participant in the plan as provided in section 4-24-2 or any other section of the plan, no further benefit payments shall be made to that participant during his or her period of reemployment. Subsequent benefits and an appropriate annuity compensation date for that participant shall be determined based on his or her years of service determined under section 4-4-1(45), and in accordance with this 1948 plan or the 1978 and 2016 plan, as applicable; provided, however, subsequent benefits shall be reduced by the actuarial equivalent of any amounts distributed between his or her first annuity commencement date and his or her most recent reemployment commencement date, but not to an amount less than the annual plan benefit he or she was receiving immediately before his or her most recent reemployment commencement date.
+
+(Code 1985, § 25-85; Ord. No. 3907, § 1, 12-5-1989; Ord. No. 5763, § 1(25-85), 12-15-2020)
