@@ -1,0 +1,3 @@
+# 12.61.020 Personal delivery devices prohibited.
+
+Personal delivery devices shall be prohibited within the metropolitan government public rights-of-way. The initial expiration date of this prohibition shall be December 31, 2020; provided however that the expiration date shall be automatically extended until April 30, 2021, unless the metropolitan council shall terminate this prohibition by a resolution receiving twenty-one affirmative votes before the initial expiration date. The prohibition shall not be extended past April 30, 2021, except by the metropolitan council by resolution. (Amdt. 1 to Ord. BL2020-333 § 1, 2020; Ord. BL2020-333 § 1, 2020)
