@@ -1,0 +1,5 @@
+# Sec. 13-24-100. Reservation of rights.
+
+Nothing contained in chapters 13-4, 13-8, 13-12, 13-16, 13-24, 13-28 and 13-32, or otherwise contained in a city ordinance shall be construed to interfere with any additional requirements that may be imposed by the control authority subject to its sole discretion. Notwithstanding any other pretreatment program provision to the contrary, nothing in this chapter, any other city ordinance, or in the city’s pretreatment program shall be deemed a legally binding commitment under the Clean Water Act, 33 U.S.C. §§ 1251 et seq., the Tennessee Water Quality Control Act of 1977, T.C.A. §§ 69-3-101 et seq., and applicable regulations (e.g., 40 C.F.R. Part 403, Rule 1400-40-14) for the city to undertake pretreatment implementation or enforcement activities beyond the minimum otherwise required by these Federal/state laws and regulations. Nevertheless, the city maintains its discretionary authority to undertake pretreatment activities beyond the minimum required.
+
+(Ord. No. 5793, §§ 3, 5, 8-17-2021)
