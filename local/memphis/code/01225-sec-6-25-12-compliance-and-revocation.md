@@ -1,0 +1,17 @@
+# Sec. 6-25-12. Compliance and revocation.
+
+A. In the event that the city engineer determines that the utility company is in violation of any provision of this chapter or any right-of-way agreement, the city engineer may order the utility owner or utility company to comply.
+
+B. In any case not presenting any imminent threat to public safety, as determined by the city engineer, the utility owner or utility company shall be given 30 days, or such other reasonable time as the city engineer may provide, within which to correct the noncompliance.
+
+C. In any case presenting an imminent threat to public safety, as determined by the city engineer, the utility owner or utility company shall correct the noncompliance promptly as directed by the city engineer.
+
+D. If a utility owner or utility company fails to comply with any order or directive given by the city engineer or otherwise violates any provision of this chapter, after the above-stated notice and opportunity to cure, then the city may take any action authorized by law, including revocation, withholding of all other licenses and permits until the violation is cured, or repeal of any permit or authorization previously granted or filing a suit in court to compel compliance. If, in any such proceeding, default is finally established, the utility owner or utility company shall be required to pay to the city the reasonable expenses incurred in the prosecution of such suit and all the city's damages and costs (including attorneys' fees). A utility owner or utility company that in good faith disputes a finding that it is in default, and that promptly files a court proceeding challenging the determination may continue to provide service pursuant to the terms of any permit or authorization unless otherwise ordered by the court.
+
+E. A violation of the provisions of this article after the above-stated notice and opportunity to cure shall subject the offending utility owner or utility company to an initial fine of $50.00. Each day of continued violation of this chapter constitutes a separate offense and will subject the offending utility owner or utility company to continuing fines, above the initial fine, of $50.00 per day for each day that the a utility owner or utility company fails to comply with any order or directive given by the city engineer to comply with any provision of this chapter.
+
+F. A utility owner or utility company shall not be entitled to any compensation, lost profits, consequential damages or reimbursement of suit expenses or attorney’s fees in the event of a revocation of a right-of-way agreement or enforcement action taken by the city to enforce this chapter.
+
+G. Upon the revocation of a right-of-way agreement, the utility owner or utility company shall promptly remove any utility systems located on, over or under the city’s right-of-way, in such manner and within such time as the city engineer may direct. If the utility company fails to remove the utility systems within the time directed, the utility systems may be deemed to be abandoned by the utility company, and the city shall be deemed the owner thereof; provided, however, that the city engineer, in its sole discretion, may refuse ownership of the abandoned utility systems at any time within one year after the abandonment and thereupon hold the utility company liable for the costs of removing such facilities from the city’s right-of-way.
+
+(Ord. No. 5807, 11-16-2021)
