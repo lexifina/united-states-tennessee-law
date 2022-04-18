@@ -1,0 +1,6 @@
+# Unicoi Municipal Code - Title 7.
+
+7-1
+TITLE 7
+FIRE PROTECTION AND FIREWORKS
+[RESERVED FOR FUTURE USE]
