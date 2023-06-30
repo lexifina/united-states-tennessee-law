@@ -1,0 +1,3 @@
+# 5.11.060 Sunset provision.
+
+The provisions of this chapter shall expire and be null and void on June 30, 2023 ("sunset date") unless extended by resolution of the metropolitan council. This provision is included to ensure that the effectiveness and necessity of this chapter is reviewed by the metropolitan council after its adoption. If the provisions of this chapter are not extended by resolution of the metropolitan council before the sunset date, no funding allocations shall be deposited, set aside, or made available to fund tree canopy restoration and maintenance after the sunset date. This sunset provision shall not operate to terminate any existing grant agreement in effect as of the sunset date. (Ord. BL2021-972 § 1, 2021, eff. 7-1-2022)
