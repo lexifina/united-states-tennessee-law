@@ -1,0 +1,7 @@
+# 2.155.040 Powers and duties.
+
+The committee shall guide the metropolitan government's efforts to reduce greenhouse gas emissions and detrimental environmental impacts, such as negative impacts to air quality, water quality, and land resources, and increase economic competitiveness, sustainability, and resilience. Activities may include but are not limited to: identifying opportunities, issuing recommendations, and advising on implementation plans regarding climate mitigation and adaptation actions for the mayor's office, the metropolitan council, departments, offices and agencies of the metropolitan government; identifying funding and financing resources that the metropolitan government can leverage in executing environmental, sustainability and resilience projects; advising the metropolitan government where there may be opportunities to collaborate across departments, across levels of local, state, and federal government, and with non-governmental organizations on environmental, sustainability, and resilience topics; and identifying opportunities to further equity and reduce disparate impacts resulting from the effects of climate change. (Ord. BL2024-582 § 2, 2024; Ord. BL2023-2004 § 1, 2023)
+
+---
+
+*Editor’s note—Ord. BL2023-2004, § 1, adopted August 1, 2023, set out provisions intended for use as Ch. 2.153, §§ 2.153.010—2.153.040. At the editor’s discretion, to prevent duplication of section numbers, these provisions have been included as Ch. 2.155, §§ 2.155.010—2.155.040.
