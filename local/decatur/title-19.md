@@ -1,0 +1,6 @@
+# Decatur Municipal Code - Title 19.
+
+19-1
+TITLE 19
+ELECTRICITY AND GAS
+[RESERVED FOR FUTU RE USE]
