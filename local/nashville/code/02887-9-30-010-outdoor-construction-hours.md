@@ -1,0 +1,11 @@
+# 9.30.010 Outdoor construction hours.
+
+A. Except as provided in subsection B, it is unlawful for any person to engage in the outdoor construction, repair or demolition of buildings, structures, land, driveways, or appurtenances thereto, on any parcel, excluding parcels zoned IWD, IR, and IG, between the hours of 7:00 p.m. and 7:00 a.m., except that during the months of June, July, and August, the foregoing restriction shall be between the hours of 8:00 p.m. and 6:00 a.m.
+
+B. In the Gulch South, Gulch North, and Hope Gardens DTC subdistricts, as defined by the Downtown Code, it is unlawful for any person to engage in the outdoor construction, repair or demolition of buildings, structures, land, driveways, or appurtenances thereto on any parcel during the hours of 8:00 p.m. and 6:00 a.m. year-round. In the James Robertson, Sulphur Dell, Core, Core Historic, Upper Broadway, 2nd and Broadway, River, SoBro, Lafayette, Rutledge Hill, Rolling Mill Hill, Rutledge River DTC subdistricts and any subdistricts not mentioned here, as defined by the Downtown Code, this section shall not apply.
+
+C. For the purposes of this section, "outdoor construction" means any construction activities occurring outside of an enclosed building. As used in subsection A, "outdoor construction" does not mean activities necessary to mitigate safety or significant traffic concerns during the stated restriction hours such as concrete activities, utility and road work, hauling and hoisting of large loads, and similar activities as determined by the director of codes administration. As used in subsection B, "outdoor construction" does not mean activities necessary to mitigate safety or significant traffic concerns during the stated restriction hours such as concrete activities, utility and road work, hauling and hoisting of large loads, delivery of construction materials, and similar activities as determined by the director of codes administration. (Ord. BL2024-180 § 1, 2024; Ord. BL2022-1164 § 1, 2022; Ord. BL2020-300 § 1, 2020; Ord. BL2020-196 § 1, 2020)
+
+*Editor’s note—Ord. BL2024-180 § 2, states: This ordinance shall take effect on May 1, 2024, the welfare of the Metropolitan Government requiring it.*
+
+---
