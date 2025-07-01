@@ -1,0 +1,5 @@
+# 2.130.020 Historic zoning commission staff.
+
+A. All staff of the historic zoning commission shall be employees of the department of planning and report to the executive director of the department of planning. The existing staff of the historic zoning commission as of July 1, 2025, shall become members of the department of planning and shall retain their civil service status, ensuring employment protections and benefits consistent with other metropolitan civil service employees. Future employees of the department of planning assigned to perform duties related to historic zoning or support of the historic zoning commission shall have the same employment status as do other employees of the department of planning as of the effective date of this ordinance.
+
+B. All future employees of the department of planning assigned to perform duties related to historic zoning or support of the historic zoning commission should have experience in historic preservation. (Amdt. A to Ord. BL2025-742 § 2, 2025; Ord. BL2025-742 § 2, 2025)
