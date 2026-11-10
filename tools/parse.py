@@ -194,7 +194,7 @@ def main():
                'licence_note': 'Statute text is not copyrightable (Georgia v. Public.Resource.Org, 2020). Source of the bytes: Internet Archive item gov.tn.tca (Public.Resource.Org); the releases are those the State issued.'}
     sources = [{'name': 'Official Code of Tennessee Annotated, bulk releases 72-76 (Public.Resource.Org on the Internet Archive)',
                 'url': 'https://archive.org/details/gov.tn.tca', 'retrieved': '2026-10-30',
-                'licence': 'Statute text carries no copyright (Georgia v. Public.Resource.Org, 2020). The item states the Code "is an Edict of Government and thus is in the Public Domain" and carries a public domain mark; each file says "This document is not subject to copyright and is in the public domain". archive.org/robots.txt disallows only /control/ and /report/.',
+                'licence': 'Statute text carries no copyright (Georgia v. Public.Resource.Org, 2020). The item states the Code "is an Edict of Government and thus is in the Public Domain" and carries a public domain mark; each file says "This document is not subject to copyright and is in the public domain".',
                 'notes': 'Constitution of Tennessee and Titles 39, 48 and 66, five releases from 2020-09-01 to 2021-05-21. The annotations in these files are not taken.'}]
     decisions = [
         'Source: the five bulk releases of the Official Code of Tennessee Annotated (releases 72 to 76, 2020-09-01 to 2021-05-21), as posted on the Internet Archive by Public.Resource.Org, which is the source of the bytes. The Archive holds no later release. The current Code is on the Lexis free-access site behind a click-through agreement, which is not used.',
