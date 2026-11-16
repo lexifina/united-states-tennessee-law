@@ -1,0 +1,3 @@
+# 6.76.230 Licensed weigher—Oath.
+
+No person shall act as a licensed weigher until he shall have taken an oath before the sealer of weights and measures that he understands the act and business of weighing coal, ice, sand, gravel or commodities of like character, that he will faithfully and impartially discharge all the duties that may be required of him as a licensed weigher of such commodities by the metropolitan government and that he will comply with all the laws in force with regard to the weighing of such commodities and all laws that may be hereafter enacted with reference to such. (Prior code § 42-1-21)
