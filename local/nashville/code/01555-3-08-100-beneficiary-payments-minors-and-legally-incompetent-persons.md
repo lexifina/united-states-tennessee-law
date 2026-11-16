@@ -1,0 +1,3 @@
+# 3.08.100 Beneficiary payments—Minors and legally incompetent persons.
+
+If any member or beneficiary is a minor or is, in the judgment of the board, otherwise legally incapable of personally receiving and giving a valid receipt for any payment due him hereunder, the board may, unless and until claim shall have been made by a guardian or conservator of such person duly appointed by a court of competent jurisdiction, direct that such payment or any part thereof be made to such person’s spouse, child, parent, brother or sister, deemed by the board to have incurred expense for or assumed responsibility for the expenses of such person. Any payments so made shall be a complete discharge of any liability under the system for such payment. (Prior code § 32-1-17)
