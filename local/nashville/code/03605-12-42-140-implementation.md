@@ -1,0 +1,8 @@
+# 12.42.140 Implementation.
+
+A. A permit shall be issued for the downtown area residential permit parking upon application and payment of the applicable fee by a person eligible for such permit. A person is eligible to apply for the downtown area residential parking permit if he owns or operates a
+motor vehicle and resides on property located in the downtown area. Proof of residency in the downtown area must be presented at the time application is made.
+
+B. The application for a permit shall contain the name of the owner or operator of the motor vehicle; residential address; the make, model, color, registration and license plate numbers of the motor vehicle; and the number of the driver's license of the applicant. The motor vehicle registration and the driver's license of the applicant must be presented at the time of making said application in order to verify the contents thereof. The owner or operator of any motor vehicle applying for a downtown area residential parking permit shall have a valid Tennessee motor vehicle license plate; provided, if said applicant is enrolled as full-time student in college or university within the area of the metropolitan government, then said applicant shall have a valid motor vehicle license plate issued by any state and proof of enrollment at such college or university. The motor vehicle registration must show the applicant's present address; provided, if the applicant is a full-time student, then said applicant must provide satisfactory proof of residence in the downtown area.
+
+C. The permit shall be renewed annually upon such conditions and procedures as the traffic and parking commission shall specify. The permit shall display the motor vehicle license plate number. (Ord. 93-584 § 3 (part), 1993)
