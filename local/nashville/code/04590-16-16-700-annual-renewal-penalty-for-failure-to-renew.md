@@ -1,0 +1,4 @@
+# 16.16.700 Annual renewal—Penalty for failure to renew.
+
+Each certificate issued by the board of gas/mechanical examiners and appeals shall expire on the first day of October following issuance and shall become invalid unless renewed. Such certificate shall be renewed annually and recorded in the offices of the department of codes administration, on or before the last day of September of each year. Such records shall be open to public inspection during the normal working hours of the department. There shall be, in addition to the
+renewal fee set out above, a penalty of ten dollars per month for certificate holder for each month in arrears past the expiration date of said certificate, up to a maximum of twelve months. Thereafter, on the first day of the second year past expiration, the certificate shall be considered invalid and the holder shall then be considered a new applicant under Section 16.16.620. (Ord. 90-1253 § 1 (part), 1990; prior code § 19-1-100)
