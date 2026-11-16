@@ -1,0 +1,5 @@
+# Sec. 6-76-18. Preparation of area to be tattooed.
+
+When it is necessary to shave the area to be tattooed, a new blade for each patron shall be used when a safety razor is employed, and the permanent part of the razor shall be treated as hereinafter set forth for the care of the straight razor. If a straight razor is used, it shall be cleaned with soap and water, rinsed in clean water and then sterilized for 15 minutes, at 15 pounds pressure at 121 degrees Celsius or 250 degrees Fahrenheit in an autoclave, sterilizer or other equipment providing equal viricidal conditions as approved by the health officer. After shaving the area to be tattooed, or if the area does not need to be shaved, the site of the tattoo shall be cleaned with soap and water, rinsed with clean water, and germicidal solution applied in a sanitary manner before the design is placed on the skin. Other sterile, individual towels or gauze shall be used in preparing the site to be tattooed, and properly disposed of after use on each patron.
+
+(Code 1985, § 35-26)
