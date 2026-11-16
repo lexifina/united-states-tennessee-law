@@ -1,0 +1,5 @@
+# 11.04.130 Police radio—Application—Annual fee.
+
+A. Any person desiring a permit from the mayor to operate a high frequency police radio receiving set in a motor vehicle shall file the application with the mayor in writing, stating the name of the applicant, the license number, engine number, model and make of the motor vehicle in which it is desired to install such set and shall furnish a photograph of the applicant and his fingerprints. The application shall also state the reason why it is desired to install such set.
+
+B. If the mayor finds that the application shows a need for the set, that the set will be used for a lawful purpose and that the public interest will be served by a granting of the application, he shall issue a permit for installation and use of the set upon payment by the applicant for a license fee of one hundred dollars per year. An application shall be filed and a new permit shall be secured for each year a high frequency police radio receiving set is used. (Ord. 90-1339 § 1 (34-2), 1990; prior code § 34-2-3)
