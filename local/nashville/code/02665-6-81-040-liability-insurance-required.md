@@ -1,0 +1,3 @@
+# 6.81.040 Liability insurance required.
+
+No license to operate a booting service shall be issued, become effective or continue in force and effect unless there is in full force and effect a liability insurance policy covering the licensee and his/her booting operation with not less than a one million dollar single limit, one million dollar umbrella, naming the metropolitan government as an additional insured. Such liability insurance policy shall be with an insurance company authorized to do business in Tennessee and approved by the commission and shall be filed with the secretary of the commission. (Ord. BL2013-476 § 3, 2013; Ord. BL2009-525 § 2, 2009)
