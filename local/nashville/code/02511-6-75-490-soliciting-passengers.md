@@ -1,0 +1,3 @@
+# 6.75.490 Soliciting passengers.
+
+No driver shall solicit passengers for a pedicab, except when on the vehicle or while standing immediately adjacent to the curb. Street hails for pedal carriages are not permitted. The driver of any pedal carriage or pedicab shall remain on the vehicle or immediately adjacent to the vehicle at all times when such vehicle is upon the public streets; except that, when reasonably necessary, a driver may be absent from the vehicle for not more than ten consecutive minutes; provided further, that nothing herein contained shall be held to prohibit any driver from alighting to the street or sidewalk for the purpose of assisting passengers into or out of such vehicle. (Ord. BL2014-925 § 1, 2014)
