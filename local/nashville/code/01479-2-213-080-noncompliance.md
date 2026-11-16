@@ -1,0 +1,3 @@
+# 2.213.080 Noncompliance.
+
+In the event a grantee fails to provide the number of affordable and/or workforce units required for the specified grant term pursuant to the grant agreement, the director of finance shall have the authority to require the grantee to repay the metropolitan government for all grant funds disbursed for affordable and/or workforce housing units in accordance with the provisions of the grant agreement. The director of finance shall have the authority to pursue all other remedies at law or in equity to ensure the availability of the affordable and/or workforce housing units required under the grant agreement. (Amdt. 2 to Ord. BL2016-342 § 1, 2016; Amdt. 1 to Ord. BL2016-342 § 1, 2016; Ord. BL2016-342 § 1, 2016)
