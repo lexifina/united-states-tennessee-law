@@ -1,0 +1,3 @@
+# 12.54.220 Return of passengers' property
+
+A driver of a horse-drawn carriage shall immediately attempt to return to a passenger any property left by the passenger in the carriage. If unable to locate the passenger, the driver shall notify the certificate holder of the service, who shall notify the commission director within twenty-four hours of a description of the property and the location where the property is being stored. For property found on weekends and public holidays, the certificate holder shall notify the commission director during the next regular business day. (Amdt. 1 and 2 with Ord. 2002-1075 § 1 (part), 2002)
