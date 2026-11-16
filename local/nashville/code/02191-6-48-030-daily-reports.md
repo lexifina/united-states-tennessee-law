@@ -1,0 +1,5 @@
+# 6.48.030 Daily reports.
+
+A. All persons engaging in business as described in Section 6.48.010 shall furnish to the chief of police daily reports at his office, showing fully the name, age, sex, color, residence, driver’s license number and general description of each person who shall have sold or exchanged any article during the preceding day, together with a full description of the articles sold or exchanged by such person, including the number of each article bearing a number, and the day and hour of the transaction.
+
+B. Every person engaging in such business shall keep duplicates of such reports in a well-bound book or register, which book or register shall at all times be subject to the inspection of members of the police department. Any person intending to engage in business as described in Section 6.48.010 who will not operate that business at an established and permanent location shall give the chief of police at least seventy-two hours’ prior notice of the location and date and hours of the operation of such business. (Prior code § 31-1-1 (c))
