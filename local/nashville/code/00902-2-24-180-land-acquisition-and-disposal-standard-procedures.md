@@ -1,0 +1,3 @@
+# 2.24.180 Land acquisition and disposal—Standard procedures.
+
+The director of public property administration shall, with the assistance and approval of the department of law, the director of finance and the metropolitan planning commission, establish standard procedures for acquiring and disposing of land for metropolitan departments, boards and commissions, exclusive of land acquisition for the Nashville Electric Service and the Nashville Housing Authority, and the rules and regulations by which such standard procedures are established shall be approved by resolution of the metropolitan council. (Prior code § 15-1-12)
