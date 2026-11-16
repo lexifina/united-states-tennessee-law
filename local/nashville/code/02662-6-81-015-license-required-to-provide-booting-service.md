@@ -1,0 +1,3 @@
+# 6.81.015 License required to provide booting service.
+
+No person shall engage in the business of providing booting services within the area of the metropolitan government without first obtaining and keeping in force a license from the commission to operate a booting service pursuant to Section 6.81.005. The license granted by the commission allows booting services to operate on private property only. It shall be unlawful for a booting service to boot any vehicle located on any portion of a public street within the area of the metropolitan government. (Ord. BL2022-1213 § 2, 2022; Ord. BL2010-749 § 2, 2010; Ord. BL2009-525 § 2, 2009)
