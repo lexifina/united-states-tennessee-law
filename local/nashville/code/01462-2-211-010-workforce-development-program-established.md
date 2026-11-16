@@ -1,0 +1,3 @@
+# 2.211.010 Workforce development program established.
+
+There is hereby established as part of the mayor's office of economic and community development (ECD) a workforce development program for the purpose of providing job training and recruitment to Nashville residents for construction projects for which any publicly financed economic development incentives have been provided by the metropolitan government. This includes, but is not limited to, incentives in the form of tax increment financing (TIF), payments-in-lieu-of-tax (PILOT) agreements, participation agreements, and economic and community development incentives authorized by Metro Code Chapter 2.210. (Ord. BL2019-1560 § 1, 2019; Ord. BL2013-517 § 1, 2013)
