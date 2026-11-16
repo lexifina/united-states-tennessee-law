@@ -1,0 +1,3 @@
+# 16.16.140 Hazardous installations—Abatement.
+
+All gas/mechanical installations or gas/mechanical systems which are unsafe, or which are dangerous to human life, or which, in relation to existing or contemplated use, constitute a hazard to the health, safety or general welfare of the community, by the reason of improper installation, inadequate maintenance or abandonment, are declared to be illegal and shall be abated by repair, replacement or removal. Any person making unsafe, hazardous, etc. installation shall be brought before the board for possible disciplinary action. (Ord. 90-1253 § 1 (part), 1990; prior code § 19-1-13)
