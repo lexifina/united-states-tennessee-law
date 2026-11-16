@@ -1,0 +1,5 @@
+# 2.148.030 Budgetary and fiscal matters—Rules for purchase of service agreements.
+
+A. As relating to budgetary and fiscal matters and expenditures, the commission shall be subject to the same provisions of the local organic law as the other boards and commissions established by the Charter of the metropolitan government, and the commission shall be responsible for preparing and submitting a program budget for all funds to be expendable pursuant to subsections (A)(1) and (2) of Section 5.12.060 of this code for appropriate action by the metropolitan government.
+
+B. Administrative rules and procedures for establishing and implementing the purchase of service agreements under subsections (A)(1) and (2) of Section 5.12.060 of this code shall be promulgated and approved by the metropolitan mayor. These rules shall be filed with the metropolitan clerk within six months after passage of the ordinance codified in this chapter and Chapter 5.12 of this code. The commission shall operate pursuant to these rules. (Prior code § 15-1-53(c))
