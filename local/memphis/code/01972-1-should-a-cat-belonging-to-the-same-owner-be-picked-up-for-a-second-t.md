@@ -1,0 +1,5 @@
+# 1. Should a cat belonging to the same owner be picked up for a second time within two years of the date of the first offense, the owner may redeem and repossess the cat upon payment of $150.00, plus $7.00 for each day of confinement to defray the cost of the capture of such animal and the protection of the public.
+
+2. The second impoundment fee is reduced to $110.00 if the owner provides proof within 30 days that the animal is altered or if the owner agrees and provides proof thereof within 30 days that the unaltered animal has been sterilized.
+1. Should a cat belonging to the same owner be picked up for a third time within three years of the date of the first offense, the administrator of the animal shelter, or his or her agent, will serve a summons upon the owner of the animal. The owner shall also be liable for a penalty of not less than $225.00 to defray the cost of capture of the animal and protection of the public, with a boarding fee of $7.00 per day being charged.
+2. The third impoundment fee is reduced to $185.00 if the owner provides proof within 30 days that the unaltered animal has been sterilized.
