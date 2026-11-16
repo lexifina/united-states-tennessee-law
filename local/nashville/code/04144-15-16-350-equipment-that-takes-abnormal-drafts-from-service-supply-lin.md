@@ -1,0 +1,3 @@
+# 15.16.350 Equipment that takes abnormal drafts from service supply line prohibited.
+
+The owner of any premises or the consumer or customer occupying same shall not install any apparatus or any equipment directly to the service supply line from the metropolitan government’s main which might take an abnormal draft therefrom. The existence of such apparatus or piece of equipment shall be sufficient reason for the department to discontinue service to the premises in question upon failure of the consumer, customer, owner or occupant to discontinue the use of such apparatus or equipment after five days’ written notice has been given by the department. (Prior code § 40-1-53)
