@@ -1,0 +1,3 @@
+# 17.36.710 Permitted land uses.
+
+The range of land uses permitted within a DADU overlay district shall be those permitted by the underlying zoning district(s) as established by the zoning district land use table of Section 17.08.030 and detached accessory dwelling unit. On any lot where a new detached accessory dwelling unit is built, or on any lot where a new detached accessory dwelling unit is established via conversion of an existing accessory structure, short term rental property—owner occupied, is not a permitted use in the accessory dwelling unit. (Ord. BL2024-184 § 7, 2024; Amdt. 1 to Ord. BL2021-620 § 1, 2021; Ord. BL2021-620 § 1, 2021)
