@@ -1,0 +1,3 @@
+# 6.72.185 Revocation of Tennessee driver’s license.
+
+A taxicab driver permit issued under this chapter shall be coterminous with the permittee’s valid driver’s license issued by one of the fifty states in the United States of America. Any time that a permittee’s driver’s license is suspended, revoked, or cancelled, the permittee shall immediately self-report said action to the metropolitan transportation licensing commission and their taxicab drivers permit shall likewise be immediately suspended, revoked, or cancelled. The taxicab drivers permit shall immediately be surrendered to the metropolitan transportation licensing commission until such time as their driver’s license is reinstated. (Ord. BL2016-329 § 40, 2016; Ord. BL2000-325 § 1 (part), 2000)
