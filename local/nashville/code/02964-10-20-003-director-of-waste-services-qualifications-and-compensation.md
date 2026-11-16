@@ -1,0 +1,3 @@
+# 10.20.003 Director of waste services—Qualifications and compensation.
+
+The head of waste services shall be the director. A permanent vacancy in the office of director shall be filled by appointment made by the mayor, subject to the civil service provisions of this Charter. He or she shall have had at least five years’ experience in industry or in municipal or metropolitan departments of waste or related field. In the event of temporary vacancy in the office of director due to sickness, absence or other disability, a temporary appointment may be made by the mayor, subject to the civil service provisions of this Charter. (Ord. BL2025-819 § 1, 2025)
