@@ -1,0 +1,5 @@
+# 6.74.310 Daily manifests.
+
+A. Either the passenger vehicle for hire driver or the certificate holder shall maintain a daily manifest upon which is recorded all trips made by the driver each day, showing the time and place of origin of each trip and the name of the passenger requesting the ride. The forms for each manifest shall be furnished to the driver by the certificate holder (unless the certificate holder maintains the manifests) and shall be of a character approved by the MTLC director. All such completed manifests shall be returned to the certificate holder by the driver at the conclusion of his tour of duty unless the certificate holder maintains them itself in hardcopy or electronic format, i.e., in a .pdf or other format that cannot be electronically manipulated or altered.
+
+B. Every certificate holder shall retain and preserve all drivers’ manifests in a safe place or in a .pdf format or other format that cannot be electronically manipulated or altered for a period of twelve months, and such manifests shall be available to the MTLC, the MTLC director, or any designated representative at any time. (Ord. BL2014-952 § 1, 2014)
