@@ -1,0 +1,3 @@
+# 16.16.040 Alteration or repair to existing system—Compliance required—Exception.
+
+Alterations, repairs or replacement work may be made to any existing gas system or mechanical systems without requiring the system to comply with all the requirements of this Code provided that the alteration, repair or replacement work conforms to the requirements of this code for new construction. The gas/mechanical official shall determine the extent to which the existing system shall be made to conform to the requirements of this code for new construction. (Ord. 90-1253 § 1 (part), 1990; prior code § 19-1-4)
