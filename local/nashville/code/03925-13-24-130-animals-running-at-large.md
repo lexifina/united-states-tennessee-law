@@ -1,0 +1,5 @@
+# 13.24.130 Animals—Running at large.
+
+A. 1. No person owning or being custodian or having control of any animal shall cause or permit such animal to go at large in the park. A dog may be brought into a park; provided, that such dog shall be continuously restrained by a leash not exceeding six feet in length; except, that no dog or other animal shall be permitted in buildings or in zoos, playgrounds, bathing and other areas designated by signs as prohibited areas. In areas clearly identified by signage approved by the Board of Parks and Recreation as leash-free areas, dogs are allowed off-leash and will not be considered at large if under the control of the owner or custodian.
+
+2. Prior to constructing a dog park or designating an off-leash area on park property, the board of parks and recreation shall notify the district councilmember for the district where the dog park and/or off-leash area is to be located. The district councilmember shall have ten days in which to provide written comments to the board regarding possible community issues or concerns associated with the location of the proposed dog park and/or off-leash area.
