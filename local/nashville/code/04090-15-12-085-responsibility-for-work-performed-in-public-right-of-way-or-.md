@@ -1,0 +1,3 @@
+# 15.12.085 Responsibility for work performed in public right-of-way or other easement.
+
+In the event that the department undertakes work on a water line, sewer line, or other infrastructure owned by the metropolitan government and located within the public right-of-way or other public or utility easement, the department shall upon the completion of such work restore the approximate surface grade of any excavated area. The department shall not be responsible for the repair of any privately-owned material or infrastructure also located in the public right-of-way or other public or utility easement and damaged in the course of such work despite the exercise of reasonable care. (Ord. BL2012-333 § 1, 2013)
