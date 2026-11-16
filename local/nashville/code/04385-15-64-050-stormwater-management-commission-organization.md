@@ -1,0 +1,3 @@
+# 15.64.050 Stormwater management commission—Organization.
+
+Within ten days after its appointment, the stormwater management commission shall organize itself by election of one of its members as chairman and another as vice-chairman, who shall serve for a period of one year or until their successor shall have been chosen. The director of the department of water and sewerage services shall appoint the secretary to the commission who shall be the custodian of the minutes and records of the proceeding of the commission. The director of law shall appoint a legal advisor to the commission. (Ord. BL2025-771 § 2, 2025; Ord. BL2023-1888 §§ 9, 10, 2023; Ord. BL2012-127 § 2, 2012; Ord. BL2007-1440 § 7, 2007; prior code § 40-1-229(b))
