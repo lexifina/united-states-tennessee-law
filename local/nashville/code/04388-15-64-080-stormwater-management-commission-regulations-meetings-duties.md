@@ -1,0 +1,3 @@
+# 15.64.080 Stormwater management commission—Regulations—Meetings—Duties.
+
+The stormwater management commission shall adopt such rules and regulations as it may deem necessary to conduct its business. The commission, in open meeting, shall hear all appeals, variance requests, and other relevant issues under the provisions of this chapter. The commission shall meet at regular monthly intervals with the day and time to be determined by the chairman. In the event no appeals have been filed and there is no business pending, the chairman may cancel the meeting ten days before its scheduled date. (Ord. BL2025-771 § 5, 2025; Ord. BL2023-1888 §§ 13, 14, 2023; Ord. BL2016-513 § 12, 2017; prior code § 40-1-229(e))
