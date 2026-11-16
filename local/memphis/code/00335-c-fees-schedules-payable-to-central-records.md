@@ -1,0 +1,3 @@
+# C. Fees schedules—Payable to central records.
+
+Fees and charges are set out as follows, and shall apply to any record maintained by central records. An additional processing fee will be charged for requests that require more than one hour of labor to produce. The rate of the processing fee shall be equivalent to the processing employee’s hourly salary, and the fee shall accumulate for every minute beyond one hour that it takes to fully process the request. Shipping or other production fees may also apply. When available, an electronic version of the record may be produced at no charge; labor processing fees may still apply.
