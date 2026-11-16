@@ -1,0 +1,3 @@
+# A. Determination of optional benefit.
+
+The amount of any benefit payable in accordance with options provided in this article shall be determined as of the date payment thereof is made or commenced as the actuarial equivalent of the normal form of payment. Under any option elected which provides for payments to a beneficiary after the death of a participant, except under option 1 if the participant’s spouse is the beneficiary, the actuarial present value of all payments to the participant must be more than 50 percent of the actuarial present value of payments to the participant and his or her beneficiary.
