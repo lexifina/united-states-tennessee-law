@@ -1,0 +1,7 @@
+# Sec. 13-26-8. Grease pretreatment required.
+
+Permittee shall make wastewater acceptable under the limitations established herein before discharging to any public sewer. All permittees shall be required to install an approved type grease pretreatment device in the waste line leading from the food preparation area, or from sinks, drains, appliances, and other fixtures or equipment used in food preparation or cleanup where grease may be introduced into the sewerage system. Such grease pretreatment devices shall be installed to remove grease from wastewater and shall be maintained in efficient operating conditions by periodic removal of the accumulated grease. No such collected grease shall be introduced into any drainage piping or public sewer.
+
+Each permittee shall also be required to provide a collection drum or container for the purpose of physically segregating oils, greases, and greasy solids. Permittees shall establish procedures for personnel to practice maximum segregation of oils, greases, and greasy solids to the collection drum or container prior to washing and other water cleaning, which goes into sewers. The permittee shall be responsible for the proper removal and disposal by appropriate means of the material captured from either grease pretreatment devices on wastewater lines or the collection drum for segregating oils, grease, and greasy solids.
+
+(Ord. No. 5099, § 5(part), 2005)
