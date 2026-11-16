@@ -1,0 +1,6 @@
+# 3.12.060 Change in eligibility status—Effect on participation.
+
+A. If a member ceases to be an eligible employee but continues to be a metropolitan employee, he shall leave his employee contributions for pensions in the appropriate trust fund and continue to be a member, but shall not thereafter be entitled to participate in benefits provided in Chapters 3.20, 3.24 and Sections 3.28.010
+through 3.28.080 and Sections 3.29.010 through 3.29.080, and he shall, during such time that he is not an eligible employee, make no contributions to the system whatsoever.
+
+B. If any metropolitan employee who is not an eligible employee becomes an eligible employee, he shall thereupon contribute to the system and participate in all benefits provided by the system if he then has six months of service under the system; or he shall enter the system as provided in Section 3.12.020. Provided, any member who becomes eligible to participate in the state retirement for county paid judges pension plan and elects to transfer to the state retirement for county paid judges pension plan shall be allowed to withdraw his contributions or pension from the fund; further, such employee shall remain entitled to participate in the benefits provided in Chapters 3.20, 3.24 and Section 3.28.090. (Ord. 95-1452 § 36, 1995; prior code § 32-1-26)
