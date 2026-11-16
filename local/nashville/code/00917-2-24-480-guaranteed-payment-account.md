@@ -1,0 +1,3 @@
+# 2.24.480 Guaranteed payment account.
+
+All funds appropriated by the metropolitan council for funding the obligation of the superseded systems shall be directly transferred to a guaranteed payment account by the chief accountant of the metropolitan government. The chief accountant shall transfer such amounts as may be necessary to pay the current pension obligations of the superseded systems to each respective system and shall transfer all remaining balances to the credit of the trust funds of the respective superseded systems in such amounts as are required to ensure that all liabilities are fully amortized as required in Section 2.24.470 of this code. (BL2000-337 § 1 (part), 2000)
