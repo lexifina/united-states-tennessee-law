@@ -1,0 +1,3 @@
+# 16.28.100 General liability insurance required when.
+
+Nothing in this chapter shall be construed as prohibiting the director of codes administration, as conditions may seem to warrant, from requiring a certificate of general liability insurance for such amount as he may deem necessary, with an insurance company licensed in the State of Tennessee, as a condition precedent to the issuance of any permit required by this chapter. Such insurance as may be required shall not be canceled without at least thirty days' prior notice, in writing, to the director of codes administration. (Ord. 94-1226 § 10, 1994)
