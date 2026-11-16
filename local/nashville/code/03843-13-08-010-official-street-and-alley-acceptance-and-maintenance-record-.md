@@ -1,0 +1,7 @@
+# 13.08.010 Official street and alley acceptance and maintenance record—Adoption.
+
+A. There is created and established an official street and alley acceptance and maintenance record for the metropolitan government, which record is composed of a series of maps showing thereon, by words, lines or symbols, the dedicated streets and alleys which are accepted and maintained or abandoned for public maintenance by the metropolitan government. The official street and alley acceptance record herein established may be amended from time to time by ordinance of the metropolitan council setting out additions, deletions or any other amendments to such record.
+
+B. The official street and alley acceptance and maintenance record shall be maintained in the office of the department of public works. The director of public works is authorized to note thereon any amendatory ordinance enacted by the metropolitan council.
+
+C. Any person, other than an official or employee of the metropolitan government acting in their official capacity, making an application or request for an amendment to the official street and alley acceptance and maintenance record shall, in addition to filing the appropriate application or request with the department of public works, pay to the metropolitan government a fee to cover the cost of processing such application or request as established by the metropolitan council. (Ord. BL2014-996 §§ 2—5, 2015; Ord. 93-505 § 1, 1993; prior code § 38-1-1)
