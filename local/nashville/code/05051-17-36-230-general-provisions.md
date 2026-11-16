@@ -1,0 +1,3 @@
+# 17.36.230 General provisions.
+
+The maximum height of all structures within the airport overlay district shall be regulated in order to prevent obstructions to aircraft navigation associated with the Nashville International Airport, thus protecting the health, safety and general welfare of the traveling public and this community. The provisions of this title are a supplement to the provisions of the Federal Aviation Act of 1958, 49 U.S.C. 1101 et seq., and Title 14, Code of Federal Regulations, Part 77 (as amended), all of which are incorporated into this code by reference. (Ord. 96-555 § 9.6(A), 1997)
