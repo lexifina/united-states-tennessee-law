@@ -1,0 +1,9 @@
+# 17.40.670 Nonconforming lot area.
+
+The following provisions shall apply to legally created lots less than the required minimum lot area.
+
+A. Single Family Structures in Residential and Agricultural Districts. Within the R and R-A, RS and RS-A, RM, RM-NS, RM-A, RM-A-NS, AR2a and AG districts, a single-family structure may be constructed on a legally created lot that contains less than the minimum lot area required by Tables 17.12.020A, 17.12.020B, 17.12.020C or 17.12.020D, provided the lot contains a minimum area of three thousand seven hundred fifty square feet and existed prior to the effective date of the ordinance codified in this title. Single Family Structures in R and R-A, RS and RS-A, RM, RM-A districts shall comply with the bulk standards of the district within the same classification of zoning district (R/R-A and RS/RS-A, RM or RM-A) in which the lot area would be conforming. If the application of these bulk standards results in a change in the minimum side setback, then the height of the single family structure shall be limited to 35 feet, including foundation height. Lots less than 5,000 square feet shall build to the 3’ side setback for at least 25% of the depth of the structure beginning at the street setback.
+
+B. Two Family Structures in Agricultural Districts. A two-acre or larger lot (or parcel) in the AG district legally created prior to the effective date of the ordinance codified in this title shall be permitted a two-family structure.
+
+C. Industrial Districts. A nonconforming lot in a IWD, IR or IG district that was legally created prior to the effective date of the ordinance codified in this title shall have all development and use opportunities otherwise afforded by this title. (Ord. BL2019-111 § 1(Exh. A, § 52), 2020; Ord. BL2015-1153 § 16, 2015; Ord. BL2013-419 § 1, 2013; Ord. BL2011-898 § 14, 2011; § 1(13) of Amdt. 1 with Ord. 96-555 § 10.14(D), 1997)
