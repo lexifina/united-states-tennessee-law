@@ -1,0 +1,5 @@
+# Sec. 3-8-7. Disciplinary actions.
+
+The city shall have the right to discipline any employee for misconduct, incompetency, inefficiency, insubordination, failure to perform duties, falsifying an oath, failure to observe the personnel rules or the rules of the individual department, or a related serious offense. The city may terminate, suspend or demote an employee for just cause, and the employee shall be given a written notice of the reasons for the action. Terminations, suspensions and demotions shall be appealable to the civil service commission as provided for in this chapter. Just cause shall exist when the employer had a reasonable basis for the action taken. Enumeration of the above-stated disciplinary actions, which are reviewable by the commission, shall not be construed as a limitation on powers of the city to impose other less stringent disciplinary measures which shall not be appealable to the commission. Services of any employee may be terminated when the necessity for his or her job or position no longer exists or when funding is no longer available, and such action shall not be reviewable by the commission.
+
+(Code 1985, § 9-41)
