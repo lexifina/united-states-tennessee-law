@@ -1,0 +1,3 @@
+# 12.41.030 Valet location permit required.
+
+In addition to the licensing requirements of Section 12.41.020 of this chapter, the department shall issue parking permits to valet parking operators to conduct their operations on public streets as a commercial enterprise or in furtherance of a commercial enterprise. A separate permit is required for each location where valet parking services are provided. Permits will be issued only for locations where valet parking would not be detrimental to the public safety, health and welfare of the inhabitants of Nashville and Davidson County and only after approval of the commission. (Ord. BL2011-916 § 1, 2011)
