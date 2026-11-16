@@ -1,0 +1,5 @@
+# 2.178.020 Purposes and mission.
+
+A. The metropolitan council hereby finds and declares that the establishment of a SONA CBID will promote the successful revitalization and modernization of the business district within South Nashville, thereby furthering the health, safety, and general economic welfare of Metropolitan Nashville and Davidson County.
+
+B. The purpose and mission of this SONA CBID is hereby declared to be: To undertake and provide an enhanced level of programs and services not provided by the metropolitan government which will help maintain the central business district of South Nashville as a clean, safe, and vibrant place to work, live, shop and play. This should include but not be limited to funding the necessary roadway improvements and maintenance as well as any appurtenances designed to improve access and overall traffic flow, and funding and maintaining other public improvements and appurtenances within the district related to water and sewer infrastructure as well as the development of a public greenway. (Ord. BL2018-1140 § 1, 2018)
