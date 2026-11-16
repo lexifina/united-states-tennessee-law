@@ -1,0 +1,3 @@
+# 2.24.110 Created—Transfer of functions.
+
+That the metropolitan department of information systems is established in place of the division of data processing. All functions hereto performed by the division of data processing shall be performed by the department of information systems. All positions currently within the division of data processing shall be transferred to the department of information systems. All functions relating to computer information systems or data processing conducted by the metropolitan government shall be reviewed and evaluated by the department of information systems to determine whether the functions are feasible and the availability of alternatives. (Ord. 93-687 § 2, 1993)
