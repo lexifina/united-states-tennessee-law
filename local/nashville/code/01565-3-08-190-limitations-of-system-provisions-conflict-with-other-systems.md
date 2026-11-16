@@ -1,0 +1,3 @@
+# 3.08.190 Limitations of system provisions—Conflict with other systems.
+
+Nothing contained in the system shall be deemed to give any member or metropolitan employee the right to be retained in the employment of the metropolitan government or to interfere with any established process by which the metropolitan government may at any time hire, supervise or discharge any metropolitan employee, regardless of the effect on him as a member. Nothing in the system shall be in conflict with the metropolitan government’s system of personnel administration; and the powers and duties of the civil service commission shall not be affected in any way by this system. (Prior § 32-1-13)
