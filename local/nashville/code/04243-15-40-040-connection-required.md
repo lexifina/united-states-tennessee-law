@@ -1,0 +1,3 @@
+# 15.40.040 Connection required.
+
+Any persons owning improved parcels contiguous to public rights-of-way and/or public utility easements containing public sanitary sewers shall make connection to the public infrastructure in accordance with the department’s current specifications and sewer acceptability policy. This must be accomplished within sixty days of being notified by the department to do so unless otherwise notified by the director. Any required fees and service charges will be billed on the next billing cycle. This schedule may be shortened if an existing condition is a threat to public health and safety. (Ord. BL2006-1239 § 14, 2006; prior code § 40-1-176)
