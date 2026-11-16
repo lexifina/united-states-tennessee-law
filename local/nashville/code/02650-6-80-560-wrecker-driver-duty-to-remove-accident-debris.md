@@ -1,0 +1,3 @@
+# 6.80.560 Wrecker driver—Duty to remove accident debris.
+
+Whenever any driver of a wrecker removes a vehicle from the scene of an accident on the streets, alleys, roads, highways or thoroughfares within the area of the metropolitan government, it shall be the duty of such driver and driver helper to simultaneously remove and carry away from the streets, alleys, roads, highways and thoroughfares at or about the scene of each accident or collision, all glass, metal and debris which may have been cast upon the streets, alleys, roads, highways and thoroughfares as a result of the accident or collision. (Ord. 96-612 § 1 (part), 1996)
