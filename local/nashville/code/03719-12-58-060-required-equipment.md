@@ -1,0 +1,3 @@
+# 12.58.060 Required equipment.
+
+Whenever an operator of a scooter, in-line skates, or roller skates utilizes the sidewalk or permitted public roadway areas at nighttime, the operator shall be equipped with either (1) a lamp which shall emit a white light visible from a distance of at least five hundred feet to the front, and with a red reflector of a type which shall be visible from all distances from fifty feet to three hundred feet to the rear when directly in front of lawful upper beams of head lamps on a motor vehicle; or (2) a lamp emitting a red light visible from the distance of five hundred feet to the rear together with clearly visible reflectorized clothing. (Ord. BL2018-1203 § 6, 2018; Ord. BL2001-696 § 1 (part), 2001; Ord. 98-1352 § 6 (part), 1998)
