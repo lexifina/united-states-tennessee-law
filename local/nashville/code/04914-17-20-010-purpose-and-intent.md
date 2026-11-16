@@ -1,0 +1,3 @@
+# 17.20.010 Purpose and intent.
+
+The purpose of this chapter is to establish standards for vehicular parking, loading and access in a manner which provides for reasonable utilization of land without adversely impacting abutting properties or the community as a whole. The requirements and standards of this chapter are intended to ensure the provision of adequate and functional loading facilities for all land uses, to allow full utilization of land commensurate with sufficient levels of roadway service, and to provide reasonable vehicular access to property while at the same time protecting the operational integrity and safety of public streets. (Ord. 96-555 § 5.1, 1997)
