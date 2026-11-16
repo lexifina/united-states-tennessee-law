@@ -1,0 +1,3 @@
+# 2.212.040 Grants subject to funding availability.
+
+All agreements for small business economic development incentive grants and blighted property grants to be funded by the metropolitan government shall expressly provide that the metropolitan government’s financial obligations thereunder are conditioned upon the appropriation of funds by the metropolitan council. The board shall have no obligation to make a small business economic development incentive grant, and the metropolitan government shall have no obligation to make a blighted property grant, if adequate funds are not available. (Ord. BL2013-420 § 1, 2013)
