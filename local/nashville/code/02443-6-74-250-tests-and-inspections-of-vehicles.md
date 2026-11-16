@@ -1,0 +1,5 @@
+# 6.74.250 Tests and inspections of vehicles.
+
+In addition to the review of submitted annual reports, all vehicles permitted under this chapter are subject to random inspection and testing by MTLC staff pursuant to rules and regulations adopted by the MTLC to assure that they are in compliance with the terms of this chapter and the rules and regulations of the MTLC.
+
+If, as a result of the inspection or test, any vehicle is found not in compliance, the holder shall be notified of the defects observed, and he shall correct same to the satisfaction of thematic staff, in compliance with rules and regulations adopted by the MTLC. Any vehicle that is the subject of the notification shall not be operated on any street of the city until it has been re-inspected and determined to be in compliance with the requirements of inspection. The MTLC director and any employee to whom he may designate the duty of inspection of vehicles shall be given ready access to the vehicles at all reasonable times. (Ord. BL2014-952 § 1, 2014)
