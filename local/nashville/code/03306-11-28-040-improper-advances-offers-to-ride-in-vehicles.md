@@ -1,0 +1,3 @@
+# 11.28.040 Improper advances—Offers to ride in vehicles.
+
+It is unlawful for any person with intent to make indecent, repulsive or improper advances or proposals to any child under eighteen years of age, to take such child for a ride in a vehicle or to otherwise accompany such child, or attempt to do any of the foregoing. Where any such person, not being related to or known to such child, takes such child for a ride or invites such child for a ride in a vehicle or attempts to accompany such child, there shall be a presumption of an intent to make indecent, repulsive or improper advances or proposals to such child. (Prior code § 29-1-39.1)
