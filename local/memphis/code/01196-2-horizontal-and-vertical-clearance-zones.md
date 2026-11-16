@@ -1,0 +1,3 @@
+# 2. Horizontal and vertical clearance zones.
+
+As a general rule, subsequent installations of underground telecommunications systems and facilities outside the traveled way shall be located not less than two feet from any previously installed telecommunications system or other utility installation, if any, within the city’s right-of-way or such greater clearance zones required by utility codes as they relate to electrical, water, gas or sewer systems. Exceptions may be considered on a case-by-case basis and as may be reasonably necessary to manage the city’s right-of-way and where the city engineer determines that it is not reasonably practical to locate the telecommunications systems as herein provided.
