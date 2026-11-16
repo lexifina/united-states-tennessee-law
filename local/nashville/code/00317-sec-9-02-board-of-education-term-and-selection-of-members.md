@@ -1,0 +1,5 @@
+# Sec. 9.02. Board of education—Term and selection of members.
+
+The metropolitan county board of education shall be abolished and there is established in its place the metropolitan board of public education, to succeed to all powers, duties, prerogatives, and functions of the present metropolitan county board of education. This abolition shall take place ten (10) days following the certification of the election of members of the metropolitan board of public education.
+
+The metropolitan board of public education shall be composed of nine (9) members whose terms of office shall be six (6) years each and shall be so staggered that the terms of three (3) members expire every two (2) years. The election of board member shall take place at the first general election following the adoption of this referendum. One (1) member of the board shall be elected from each of the school districts herein defined, and no member shall be elected from a school district wherein another incumbent member resides. Any member who shall change his or her place of residence from one
