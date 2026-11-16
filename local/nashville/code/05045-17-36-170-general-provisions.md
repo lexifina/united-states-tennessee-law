@@ -1,0 +1,3 @@
+# 17.36.170 General provisions.
+
+In addition to the floodplain and floodway protection provisions of Chapter 17.28, the alteration or development of land subject to flooding shall be regulated by Chapter 15.64 of the Metropolitan Code of Laws ("An Ordinance for Storm Water Management"), the purposes being to prevent the obstruction of watercourses and the protection of lives and property from the hazards of flooding. Regulation of flood-prone properties further allows for the reasonable protection of this community's natural ecosystems and wetlands areas, and qualifies Metropolitan Nashville and Davidson County for flood insurance under Public Law 1016, 84th Congress (as amended or superseded). (Ord. 96-555 § 9.5(A), 1997)
