@@ -1,0 +1,3 @@
+# 10.04.050 Board of health—Authority.
+
+There is imposed upon the board of health the authority and power to adopt and promulgate such rules and regulations which it deems necessary to carry out the provisions of this chapter. The board of health is further empowered to promulgate rules and regulations governing the collection, compilation, tabulation and reporting of vital statistics which may include, but shall not be limited to, the providing of forms to be used in reporting such statistics to the board of health and to provide forms whereby a person may make application for a certified copy of such statistics. (Prior code § 20-1-221)
