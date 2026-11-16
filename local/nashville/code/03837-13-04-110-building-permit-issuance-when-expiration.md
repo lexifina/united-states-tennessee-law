@@ -1,0 +1,3 @@
+# 13.04.110 Building permit—Issuance when—Expiration.
+
+If the relief granted by the board of adjustment allows the department of codes administration to issue a building permit, a notification of such action shall be transmitted to the department of codes administration and the permit shall immediately be issued. However, unless the applicant proceeds to obtain a permit from the department of codes administration within thirty days from the date of the decision of the board, and begins construction within twelve months from the date of the issuance of the permit, the applicant shall not be entitled to proceed under the permit without filing a new application with the board as hereinafter provided. (Prior code § 38-1-27)
