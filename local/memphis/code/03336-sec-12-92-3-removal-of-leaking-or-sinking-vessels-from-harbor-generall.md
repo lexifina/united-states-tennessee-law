@@ -1,0 +1,5 @@
+# Sec. 12-92-3. Removal of leaking or sinking vessels from harbor—Generally.
+
+The agents of the port commission are vested with full power and authority to direct and compel the owner, master or agent or other person in charge of each and every boat or vessel, of whatsoever character or kind, lying and being within the harbor limits, or port of the city, that may be found, considered and adjudged to be in a leaking or sinking condition, to have the same forthwith removed beyond the limits of the harbor, or to such point or place within the limits of the city as they may deem best. It shall be the duty of such agents to give to the owner, master, agent or person in charge of such leaking or sinking boat or vessel immediate notice thereof, if found within or about the city, as well as to notify him or her of their determination in relation thereto. Should such master or person in charge fail, neglect or refuse to remove, or have the same promptly removed, he or she shall be guilty of a misdemeanor. (Code 1967, § 35-3; Code 1985, § 32-3)
+
+---
