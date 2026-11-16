@@ -1,0 +1,3 @@
+# Sec. 18. Quarters and facilities for children in court custody.
+
+The Quarterly Court of Davidson County shall provide adequate quarters to meet the needs for care of children in custody of the court pending an investigation or hearing and disposition of their case. Such facilities, together with any and all other facilities that may be provided or afforded for the detention, care or custody of children, shall be under the supervision of the court. The court may also arrange with any licensed institution, agency or the State Department of Public Welfare to receive for temporary care and custody children within the jurisdiction of the court.
