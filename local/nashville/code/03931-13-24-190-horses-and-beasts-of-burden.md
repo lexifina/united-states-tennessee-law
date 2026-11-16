@@ -1,0 +1,3 @@
+# 13.24.190 Horses and beasts of burden.
+
+No person shall use, lead, ride or drive a horse or other beast of burden in any park, except on designated bridle paths or along routes customarily used for access to and from bridle paths, unless otherwise authorized by the board. Driving or riding on a bridle path in a reckless manner is prohibited. Horses shall be well broken and constantly held in such control that they may easily or quickly be turned or stopped. No person shall permit any horse owned by him, or in his care or custody, to be unbridled or left unattended in any unclosed space, without being securely fastened. (Prior code § 30A-1-27)
