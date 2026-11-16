@@ -1,0 +1,3 @@
+# 6.68.170 Inspection authority—Right of entry.
+
+In the general performance of their duties or for the purpose of obtaining facts with respect to the compliance with this chapter, the sealer of weights and measures and his inspectors are authorized to enter at all reasonable hours upon and into any buildings, establishments, premises and enclosures in or from which they have reason to believe that the provisions of this chapter are being violated, and to inspect or examine such buildings, establishments, premises or enclosures, and shall be permitted to examine all books, papers and records pertaining to solid fuel. (Prior code § 42-1-47)
