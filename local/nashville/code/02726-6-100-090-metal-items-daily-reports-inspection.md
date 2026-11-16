@@ -1,0 +1,5 @@
+# 6.100.090 Metal items—Daily reports—Inspection.
+
+A. All junk dealers or dealers in secondhand lead pipe, fixtures, grates, grate fronts, fenders, boilers, old iron, copper and other metal house furnishing and plumbing material, doing business in the urban services district, shall furnish to the chief of police daily reports at his office, showing fully the name, age, sex, color, residence and other description of each person who shall have sold, pawned or pledged any secondhand metal, lead pipe, fixtures, grates, grate fronts, fenders, boilers, old iron, copper and other metal house furnishings and plumbing material during the preceding day, together with a full description of the article so sold, pawned or pledged, and the day and hour of the purchase, so as to enable the chief of police to identify the articles as well as the person dealing with such junk shop dealer.
+
+B. In addition to furnishing the chief of police such daily reports, such junk shop dealer shall keep a duplicate of such reports in a well-bound book, which book shall be subject to the inspection of any member of the police department. (Prior code § 31-2-2)
