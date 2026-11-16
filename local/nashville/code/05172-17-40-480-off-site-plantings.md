@@ -1,0 +1,5 @@
+# 17.40.480 Off-site plantings.
+
+In the event that the urban forester determines that: (a) the site is located in the MUI, MUI-NS, CF, CF-NS district, or in any other district that may not provide for adequate required yard space to accommodate the total number of required replacement trees; or (b) the unique soil types, topography and/or unusual nature of the site would not assure growth of trees, the applicant may contribute to the tree bank an amount of money equal to the costs of providing the required density, according to a schedule promulgated by the urban forester and approved by resolution of the council.
+
+The tree bank shall be a fund set up to receive monies from owners or developers who, for various reasons, remain unable to successfully plant and maintain trees on the site under development, with such monies to be used for the planting and maintaining of public trees. This article shall not apply to sites containing surface parking lots in the CF, CF-NS, MUI, MUI-NS districts. (Ord. BL2019-111 § 1(Exh. A, § 51), 2020; Ord. 96-555 § 10.10(E), 1997)
