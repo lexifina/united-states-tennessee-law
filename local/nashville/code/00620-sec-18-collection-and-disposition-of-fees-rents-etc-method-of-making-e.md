@@ -1,0 +1,3 @@
+# Sec. 18. Collection and disposition of fees, rents, etc.; method of making expenditures.
+
+It shall be the duty of the general manager of said marketing facilities to collect, report and pay into the county trustee's office of Davidson County all monies received as rents, rates, fees and charges, monthly, and within ten days from the end of each month, said payments to be placed to the credit of a special fund to be designated "Farmers' Market Operating Fund." All expenditures of said commission authorized by this Act shall be on vouchers signed by the chairman or vice chairman of the commission and countersigned by the secretary.
