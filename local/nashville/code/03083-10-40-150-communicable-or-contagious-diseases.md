@@ -1,0 +1,3 @@
+# 10.40.150 Communicable or contagious diseases.
+
+Every owner, operator, attendant or other person operating a trailer court shall notify the chief medical director immediately of any suspected communicable or contagious disease within the trailer court. In the case of diseases diagnosed by a healthcare provider as quarantinable, such owner, operator, attendant or other person operating the trailer court shall not permit the departure of a trailer coach or its occupants or the removal therefrom of clothing or other articles which have been exposed to infection, without approval of the chief medical director. (Ord. BL2023-2125 § 4, 2023; prior code § 20-1-158)
