@@ -1,0 +1,3 @@
+# ANIMALS
+
+violation of this title shall be apprehended and incarcerated in the city animal shelter, and the owner notified, if known. Such dog shall be held for at least three business days during which time the owner may redeem or repossess the same upon payment for, or presentation of, a current license therefor, and payment of $80.00, plus $15.00 for each day of confinement to defray the cost of the capture of such animal and the protection of the public. If not reclaimed or redeemed by the owner within such time, the animal will become the property of the shelter and the animal may be designated for adoption, as provided for in section 8-16-8, or humanely put to death as soon as practicable thereafter.
