@@ -1,0 +1,3 @@
+# 16.20.200 Homeowner permits—Prerequisites.
+
+As a prerequisite to issuance of an electrical permit to an owner, the resident homeowner shall submit satisfactory evidence to the board of electrical examiners and appeals, either by written or oral examination, as to his knowledge and ability to make such installations. The type of work the resident homeowner is engaged in or has been engaged in that is related to electrical systems should be used as a guide as to the resident homeowner’s ability and knowledge and ability to make such installations. The resident homeowner shall have the right of appeal. (Prior code § 14-1-33)
