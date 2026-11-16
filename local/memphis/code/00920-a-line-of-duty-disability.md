@@ -1,0 +1,5 @@
+# A. Line-of-duty disability.
+
+1. Upon application by or on behalf of the participant or by the director of the city division for which the participant works, any participant who is not a police officer or firefighter determined to have incurred an in-line-of-duty disability shall receive during the period such participant suffers from such disability a retirement benefit equal to the greater of 60 percent of his/her average monthly compensation or his/her accrued benefit as of the date of such disability based on the disability mortality table.
+
+2. Upon application by or on behalf of the participant or by the director of the city division for which the participant works, any participant who is a police officer or firefighter determined to have incurred an in-line-of-duty disability shall receive during the period such participant suffers from such disability a retirement benefit equal to the greater of 60 percent of his/her average monthly compensation or his/her accrued benefit as of the date of such disability based on the disability mortality table.
