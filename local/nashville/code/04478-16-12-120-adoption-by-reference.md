@@ -1,0 +1,7 @@
+# 16.12.120 Adoption by reference.
+
+The following sections and appendices are adopted and incorporated into this chapter as the technical section of plumbing code of the metropolitan government, by reference, as fully as though copied into this code, except as have been or may be hereafter amended herein.
+
+A. 2024 Edition of the International Plumbing Code published by the International Code Council, as amended in this chapter, and Appendices B, C, D, E, and F of the 2024 Edition of the International Plumbing Code.
+
+B. The following sections of the Subsurface Sewage Disposal system laws and regulations as published by the Tennessee Department of Environment and Conservation, Ground Water Protection division, as amended October 1993, are adopted and incorporated into this chapter as the Plumbing Code of the Metropolitan Government, by reference, as fully as though copied in this chapter, except as such sections and appendices have been or may be hereafter revised or amended by the Metropolitan Council: Section 201.1 through Chapter 14 and Appendices A and B. See Chapter 15.72 of the Metropolitan of the Metropolitan Code of Laws for additional requirements. (Ord. BL2025-898 § 2, 2025; Ord. BL2020-458 § 2, 2020; Ord. BL2015-1145 § 11, 2015; Ord. BL2007-1390 § 13, 2007; Ord. BL2007-1373 § 5, 2007; Ord. BL2002-1142 § 16, 2002; Ord. BL2001-703 § 6, 2001; Ord. 96-562 § 34, 1996; Ord. 95-1487 § 29, 1995)
