@@ -1,0 +1,3 @@
+# 6.76.150 Commodities sold by weight only—Exceptions.
+
+It is unlawful to sell at retail, except by weight, the following items: Beef, pork, mutton and all other meats, fowl, fish, flour, sugar, meal, lard, vegetable compounds and all other substitutes for lard, butter and butter substitutes and any and all types and kinds of fruits and vegetables, except the following items, which may be sold by the bunch, weight or piece: Lettuce, celery, cauliflower, fresh pineapple, radishes, carrots, fresh onions with tops, fresh turnips with green tops, fresh corn, broccoli, eggplant, avocado pears, cantaloupes, watermelons, honeydew melons, honeyball melons, collards, artichokes, lemons, oranges, grapefruit and tangerines. (Prior code § 42-1-15)
