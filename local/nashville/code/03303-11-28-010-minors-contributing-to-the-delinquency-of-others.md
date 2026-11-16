@@ -1,0 +1,3 @@
+# 11.28.010 Minors contributing to the delinquency of others.
+
+No child who has reached his fourteenth birthday shall contribute to or encourage any other child, who is at least two years his junior, whether by aiding or abetting or encouraging the younger child or by participating as a principal with the younger child, in running away from his parents, guardian or other custodian, or in loitering during school hours in violation of the Metropolitan Code, Section 11.28.080 or in committing any lewd or indecent act, or engaging in an act of sexual intercourse in a place of public resort. (Prior code § 29-1-41.4)
