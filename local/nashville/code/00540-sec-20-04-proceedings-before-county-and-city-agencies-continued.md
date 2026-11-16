@@ -1,0 +1,3 @@
+# Sec. 20.04. Proceedings before county and city agencies continued.
+
+All petitions, hearings and other proceedings pending before any agency of the City of Nashville or of the County of Davidson shall continue and remain in full force and effect, notwithstanding that such agency may have been abolished or consolidated by this Charter; and the petition, hearing or proceeding may be completed by the agency of the metropolitan government which succeeds to the rights, powers, duties and obligations of such abolished or consolidated agency. The word "agency," as used herein and in sections 20.05, 20.06 and 20.07 of this article, is hereby defined to mean and to include officer, office, department, board or commission.
