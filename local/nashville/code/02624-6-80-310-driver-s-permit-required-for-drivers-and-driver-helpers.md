@@ -1,0 +1,3 @@
+# 6.80.310 Driver’s permit required for drivers and driver helpers.
+
+Each wrecker shall be driven by a competent driver holding a current license required by the State of Tennessee to drive the wrecker. Each driver helper shall also be a competent driver holding a current license required by the State of Tennessee to drive the wrecker. Each driver and driver helper shall possess a driver’s permit issued by the commission and meet such requirements, qualifications and training as the commission deems necessary for the proper and safe operation of a wrecker on the streets, alleys, roads, highways and thoroughfares within the area of the metropolitan government. (Ord. 96-612 § 1 (part), 1996)
