@@ -1,0 +1,7 @@
+# 4.48.080 Prohibition against contingent fees.
+
+A. Contingent Fees. It shall be a breach of ethical standards for a person to be retained, or to retain a person, to solicit or secure a metropolitan government contract upon an agreement or understanding for a contingent commission, percentage, or brokerage fee. Notwithstanding the foregoing, it is not a breach of ethical standards to retain bona fide employees or bona fide established commercial selling agencies for the purpose of securing business. In addition, upon approval of the director of finance and the director of law, the purchasing agent is authorized to procure the services of licensed real estate brokers to assist the metropolitan government in real property lease transactions. Such real estate brokers may be compensated on a commercially reasonable commission basis, including options for payment of brokerage fees by the metropolitan government or the lessor of the property.
+
+B. Representation of Contractor. Every person, before being awarded a metropolitan government contract, shall represent in writing, that such person has not retained anyone in violation of subsection a of this section. Failure to do so constitutes a breach of ethical standards.
+
+C. Contract Clause. The representation prescribed in subsection B of this section shall be conspicuously set forth in every contract and solicitation therefor. (Ord. BL2020-407 § 1, 2020; Ord. 92-210 § 1 (12-207), 1992)
