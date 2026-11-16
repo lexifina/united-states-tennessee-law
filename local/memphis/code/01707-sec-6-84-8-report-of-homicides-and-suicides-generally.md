@@ -1,0 +1,5 @@
+# Sec. 6-84-8. Report of homicides and suicides—Generally.
+
+A. In every case of homicide or suicide, a report, which shall be in the form provided by subsection B of this section and signed by the undertaker handling the body of the deceased, at least two police officers and any medical doctor attending the deceased, or who may be summoned by any police officer, shall be filed with the division of police services within 24 hours after the body of the deceased is received by such undertaker. Such report shall contain front, rear and profile views of the human body, and the location of the wound inflicted thereon shall be plainly indicated. If the wound was inflicted by gunshot, the course of the bullet shall be indicated on the diagram by line from point of entrance to exit, or if the bullet remains in the body, by line on diagram determined by a probe of the wound.
+
+B. The director of police services is directed to have prepared and to distribute, without cost, to every undertaker in the city, a sufficient quantity of printed blanks containing the diagrams aforesaid, which report shall be substantially in the following form:
