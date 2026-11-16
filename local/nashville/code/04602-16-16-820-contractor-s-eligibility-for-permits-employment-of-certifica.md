@@ -1,0 +1,5 @@
+# 16.16.820 Contractor’s eligibility for permits—Employment of certificate holder required.
+
+A. In the event a metropolitan gas/mechanical contractor, as defined in Sections 16.16.740 through 16.16.760, should for any reason dispense with or otherwise fail to retain the services of a metropolitan certificate holder, then such metropolitan gas/mechanical contractor shall no longer be eligible to obtain gas/mechanical permits until such time as such gas/mechanical contractor shall employ the services of a certified certificate holder to supervise its work.
+
+B. In all such instances, it shall be the duty of such metropolitan contractor to immediately notify the director of codes administration, in writing, of any change in the status or relationship of any certificate holder employed. It shall be the duty also of each metropolitan certificate holder employed by a metropolitan gas/mechanical contractor to immediately notify the director of codes administration, in writing, of any change in employment or in his relationship with a metropolitan gas/mechanical contractor. (Ord. 90-1253 § 1 (part), 1990; prior code § 19-1-121)
