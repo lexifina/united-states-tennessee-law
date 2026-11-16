@@ -1,0 +1,4 @@
+# 15.44.030 Other water supplies—Approved meters required.
+
+In the event that any person discharging sanitary sewage, industrial waste, water or other liquids into the public sanitary sewerage system, either directly or indirectly, obtains part or all of the water used by him from a water supply other than that of the department, he shall register such supply with the department; and if the water from such supply is not measured by a water meter or is measured by a water meter not acceptable to
+the department, then the user of such water supply, at his own expense, shall install and maintain water meters satisfactory to the department on all such supplies, and shall pay for the privilege of using the public sanitary sewerage system a charge based upon the schedule of rates for sewerage service set out in Section 15.44.020. (Prior code § 40-1-157)
