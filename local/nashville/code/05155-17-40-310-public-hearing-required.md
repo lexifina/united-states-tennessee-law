@@ -1,0 +1,3 @@
+# 17.40.310 Public hearing required.
+
+Within sixty days following the filing of a complete application, the board of zoning appeals shall hold a public hearing pursuant to the procedures of Article XV of this chapter (Public Notification). For special exception uses requiring review and a report from the planning department, the public hearing shall be held after receipt of the planning department report. If desired, the board may request an official interpretation of the general plan from the planning commission. Testimony and evidence material to the general and specific standards of Chapter 17.16, Article III may be considered by the board in its deliberations. (§ 4(5) of Amdt. 1 with Ord. 96-555 § 10.7(D), 1997)
