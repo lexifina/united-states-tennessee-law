@@ -1,0 +1,3 @@
+# 4.08.100 Collection of data concerning public procurement.
+
+The purchasing agent shall cooperate with the director of finance and the standards board in the preparation of statistical data concerning the procurement, use and disposition of all supplies, services and construction and shall employ such trained personnel as may be necessary to carry out this function. All using agencies of the metropolitan government shall furnish such reports as the purchasing agent may require concerning usage, needs and stocks on hand. The purchasing agent shall have authority to prescribe forms to be used by the using agencies in the requisitioning, ordering and reporting of supplies, services and construction. (Ord. 92-210 § 1 (2-501), 1992)
