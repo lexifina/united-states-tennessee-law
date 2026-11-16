@@ -1,0 +1,7 @@
+# 6.06.070 Prohibited acts, conduct and persons.
+
+A. It is unlawful for any person to whom an after hours establishment permit has been issued to allow in such after hours establishment any indecent act to be committed or any disorder or conduct of a gross, violent or vulgar character. It is further unlawful for any after hours establishment permit holder, or any employee of the establishment, to knowingly or recklessly allow any patrons to enter the premises with a fake identification card or to bring any illegal drug onto the premises.
+
+B. It is unlawful for any person to whom an after hours establishment permit has been issued or their agent, employee or subcontractor to knowingly allow or through due diligence permit any person to bring alcoholic beverages upon the premises or to allow any person to consume alcoholic beverages upon the premises. Failure by a permit holder to abide by this provision shall make such permit holder strictly liable for any property damage or personal injuries caused by any person that has consumed alcoholic beverages on the premises of the establishment. The director shall revoke the permit for any permit holder found to be in violation of the provisions of this subsection B.
+
+C. It is unlawful for any person to whom an after hours establishment permit has been issued to allow or permit any person, other than security personnel or off-duty police officers, to bring any firearm or knife onto the premises of the establishment. (Ord. BL2008-344 § 3, 2008; Ord. BL2008-116 § 5, 2008; Ord. BL2007-1546 § 1, 2007)
