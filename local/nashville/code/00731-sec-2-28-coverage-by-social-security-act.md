@@ -1,0 +1,3 @@
+# Sec. 2.28. Coverage by Social Security Act.
+
+All members of Division A shall be covered by the Social Security Act. Any member of Division B who desires to transfer his coverage from Division B to Division A must do so by written notice of his election delivered to the pension commission prior to September 15, 1961. Each member of Division B who elects to transfer his coverage from Division B to Division A shall, as a condition of such transfer, contribute retroactive Social Security taxes as provided in Section 1.07 of this Act, contribute Social Security taxes from the effective date, and make contributions to the fund as provided in Section 2.09.
