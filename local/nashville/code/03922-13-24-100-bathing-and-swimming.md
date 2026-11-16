@@ -1,0 +1,3 @@
+# 13.24.100 Bathing and swimming.
+
+No person shall bathe, wade or swim in any waters under the supervision and control of the board except at such times and in such places as the board may designate or maintain as bathing areas. No person shall bathe, wade or swim, or appear in any such area unless covered with a bathing suit which must be kept in place at all times, and appropriate public park attire must be worn outside of such areas. No person shall dress or undress in any park except in such bathhouses as may be designated or maintained for that purpose. (Ord. BL2012-261 § 16, 2012; prior code § 30A-1-22)
