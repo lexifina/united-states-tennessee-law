@@ -1,0 +1,3 @@
+# 12.76.040 Flashing signals—Location.
+
+The lighting fixtures at each of the grade crossings shall be located not farther than fifteen feet away from the nearest railroad track. However, if, in the opinion of the director of public works and the chief engineer of the railroad affected, a different location or different specifications would more effectively serve the crossing which is to be protected, they shall certify in writing the agreed location and the agreed specifications, and it shall be lawful to erect the lights as designated in the certificate, a copy of which shall be filed with the metropolitan clerk. (Prior code § 35-1-7)
