@@ -1,0 +1,11 @@
+# 10.16.030 Notification of authorities—By healthcare providers.
+
+Whenever any healthcare provider examines or treats any person known or suspected by him to be affected with any of the diseases declared to be notifiable by this chapter, he shall give notice of such disease as follows:
+
+A. For diseases listed in Class I, notification shall be made as soon as possible, and within twelve hours by telephone, in person or by writing to the chief medical director or department of health, giving the name, age, sex, race and address of the patient and the name of the known or suspected disease;
+
+B. For all of the diseases listed in Classes I and II, notification shall be made each week to the chief medical director or department of health of all cases or suspected cases of the disease which have come under his care or observation during the preceding week, such reports to be made on forms supplied by the state department of health for that purpose, and giving the name, age, sex, race and address of the patient and the name of the known or suspected disease;
+
+C. For the diseases listed in Class III, notification shall be made each week to the chief medical director or department of health of the number of such cases which have come under his care or observation during the preceding week, such reports to be made on forms supplied by the state department of public health for that purpose;
+
+D. For the diseases listed in Class IV, every healthcare provider or other person who makes a diagnosis of or treats or prescribes for a person with any of these diseases, and every superintendent or manager of a clinic, dispensary or charitable or penal institution in which there is a case of such disease, shall make a confidential report of such case immediately in writing to the chief medical director or department of health on a form supplied by the state department of public health, stating the name, address, age, sex, race and stage of the disease, as prescribed in Section 68-10-101, Tennessee Code Annotated. When a person with an infectious case fails or refuses to take treatment, the case shall be reported to the chief medical director or department of health by special report. (Ord. BL2023-2125 § 1, 2023; Ord. 90-1339 § 1 (20-1), 1990; prior code § 20-1-20)
