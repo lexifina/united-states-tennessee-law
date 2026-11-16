@@ -1,0 +1,3 @@
+# Sec. 11.1005. Police protection for parks.
+
+The board may employ custodial personnel who shall be designated as special police by the chief of police, without obligation to give a public officer’s liability bond as provided for by section 8.205 of this Charter, and whose jurisdiction as special police shall be limited to the area of parks, playgrounds and other recreational areas. This section shall not be deemed to interfere with the right of the department of police to exercise police jurisdiction within said areas, nor with the duty to provide such police personnel as may be reasonably requested by the director of parks and recreation for the maintenance of law and order therein.
