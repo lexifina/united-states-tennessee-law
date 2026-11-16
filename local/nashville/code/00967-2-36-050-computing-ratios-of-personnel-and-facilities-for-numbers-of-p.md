@@ -1,0 +1,3 @@
+# 2.36.050 Computing ratios of personnel and facilities for numbers of persons.
+
+When, in this chapter or Chapters 6.16, 6.60, 10.04, 10.08, 10.12, 10.16, 10.20, 10.32 through 10.52 and 15.72 a requirement for personnel or facilities is expressed in terms of a ratio of at least so many personnel or so many facilities required for so many persons, places or things, and when the actual number of persons, places or things affected by the requirements is less than or is a fractional part of the number specified in the ratio, then the requirements shall apply also to such lesser number or fractional part of the number specified of such persons, places or things. (Prior code § 20-1-16)
