@@ -1,0 +1,3 @@
+# 15.36.100 Intermediate connections—Financed by developer—Reimbursement.
+
+When property is isolated or remotely located from the nearest accessible sewer, the director may require the developer or applicant for sewerage service to finance the necessary run of intermediate or connecting sewer; however, the person financing such a section of sewer shall be reimbursed annually from proceeds from the sale of tapping privileges by the department in accordance with the schedule of fees established in this chapter to subsequent subscribers on such connecting sewer until such developer or applicant has been reimbursed the actual established cost of such connecting sewer, or for a period of fifteen years, whichever should occur sooner. (Prior code § 40-1-107)
