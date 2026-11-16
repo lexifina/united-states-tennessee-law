@@ -1,0 +1,5 @@
+# 2.100.010 Created—Membership.
+
+There is created a metropolitan transportation licensing commission. Such board shall consist of nine public members. Five members are to be appointed by the mayor and confirmed by a majority vote of the whole membership of the metropolitan council. Four members are to be elected by a majority vote of the whole membership of the metropolitan council. The members shall serve without compensation for a term of two years or until their successors are appointed. Of the mayor’s appointees, at least one member shall be a resident within the area of the Downtown or Gulch Central Business Improvement District; and one member shall be a representative of the hospitality sector, to be appointed by the mayor from a list of three persons recommended jointly by the board of directors Nashville Area Chamber of Commerce, the board of directors of the Nashville Convention and Visitors Corporation, and the board of directors of the Nashville Downtown Partnership. (Ord. BL2022-1528 § 2, 2023; Ord. BL2021-911 § 1, 2021; Ord. BL2000-324 § 1 (part), 2000; prior code § 39-1-1)
+
+---
