@@ -1,0 +1,3 @@
+# 16.16.450 Expiration—Extension.
+
+Any gas/mechanical permit issued shall become invalid unless the work authorized by such permit shall have been commenced within six months after the date of issuance, or if the work so authorized is suspended or abandoned for a period of one year after the time the work is commenced. In no case shall a permit be valid for more than two years after its issuance; provided that for cause, if the work authorized by it is sufficiently under way and is diligently pursued, the director of codes administration may, for justifiable cause, grant one or more extensions of time for periods not exceeding ninety days each. (Ord. 90-1253 § 1 (part), 1990; prior code § 19-1-66)
