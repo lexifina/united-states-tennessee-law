@@ -1,0 +1,3 @@
+# 6.80.540 Licensees to provide service.
+
+Only those persons licensed to provide emergency wrecker service shall transport, tow or convey any vehicle constituting an emergency situation as defined in this chapter and only upon the explicit instructions of a metropolitan police officer, state highway patrolman, employee of the Metropolitan Department of Codes Administration or employee of the Nashville Department of Transportation and Multi-modal Infrastructure. The commission, however, may by rules and regulations authorize such other licensees to provide emergency wrecker service at those times, to the extent and under those circumstances as it shall by rules and regulations provide. (Ord. BL2023-2006 § 2, 2023; Ord. 96-612 § 1 (part), 1996)
