@@ -1,0 +1,3 @@
+# 6.26.090 Adjoining property owners.
+
+All of grantee's system shall be so installed and located so as to cause minimum interference with the rights and appearance and reasonable convenience of adjoining property owners and at all times shall be kept and maintained in a safe, adequate and substantial condition, and in good order and repair. Grantee shall at all times employ reasonable care, and shall install and maintain in use commonly accepted methods and devices for preventing failures and accidents which are likely to cause damage, injuries or nuisances to the public. (Ord. 94-1103 § 9, 1994)
