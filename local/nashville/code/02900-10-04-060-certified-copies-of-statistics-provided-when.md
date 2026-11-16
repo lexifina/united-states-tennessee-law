@@ -1,0 +1,5 @@
+# 10.04.060 Certified copies of statistics—Provided when.
+
+A. The board of health is authorized to furnish to any person, upon application therefor, a certified copy of any statistic on file with the board of health, and the director of health is authorized to certify on behalf of the board of health that the copy of such statistic is a true and exact copy of the statistic on file with the board of health of the metropolitan government.
+
+B. If the director of health is not satisfied that a person making application for a certified copy of any statistic has a legal or other vital interest in the statistic, he may refuse to issue a certified copy of the statistic until satisfactory evidence has been furnished to the director of health that the applicant has a legal or other vital interest in such statistic. Any person aggrieved by the findings and determinations of the director of health may appeal the actions of the director of health to the board of health, and the board of health may affirm, modify and affirm, as modified, or overrule the actions of the director of health. (Prior code § 20-1-222)
