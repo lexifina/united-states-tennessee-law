@@ -1,0 +1,3 @@
+# 13.20.070 Utility manholes—Testing for flammable or toxic gases required.
+
+No person engaged in working in and around any utility manhole shall enter any such utility manhole until testing by instrument or other acceptable method has been performed to determine whether or not such manhole is free from toxic or flammable gases and liquids. When tests indicate the presence of toxic or flammable gases or liquids, the manhole shall be properly ventilated prior to the entering of the manhole by any person. Tests shall be repeated at such intervals as are necessary to make certain that toxic or flammable gases or liquids do not recur in hazardous quantities. (Ord. 97-785 § 1 (part), 1997)
