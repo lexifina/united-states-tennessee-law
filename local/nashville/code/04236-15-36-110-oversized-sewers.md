@@ -1,0 +1,3 @@
+# 15.36.110 Oversized sewers.
+
+The foregoing provisions are based on an eight-inch sewer, which size is generally accepted as the minimum size required to supply sewerage service. However, in the case of subdivisions which may be located in a relatively isolated section or of large industrial plants or other similar types of applicants, it may become necessary to install, or extend sewers larger than eight inches in size to take care of the needs for such a particular user or future upland users. Therefore, the director is authorized to negotiate and enter into an equitable agreement with such prospective customer and subsequent customers of this classification. (Prior code § 40-1-108)
