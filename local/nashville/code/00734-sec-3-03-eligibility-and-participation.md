@@ -1,0 +1,3 @@
+# Sec. 3.03. Eligibility and participation.
+
+Each employee, including any employee who was on authorized leave of absence from the employer as of the effective date, who was covered by the Davidson County Employees’ Pension and Insurance Fund as of June 30, 1961 shall become a member of Division B on the effective date. Each employee who was not covered by the Davidson County Employees’ Pension and Insurance Fund as of June 30, 1961 shall not be eligible to become a member of Division B. Each person who becomes an employee on or after the effective date shall not be eligible to become a member of Division B.
