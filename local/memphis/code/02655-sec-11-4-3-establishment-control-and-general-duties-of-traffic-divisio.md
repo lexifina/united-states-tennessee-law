@@ -1,0 +1,5 @@
+# Sec. 11-4-3. Establishment, control and general duties of traffic division of police division.
+
+There is established in the police division of the city a traffic division to be under the control of an officer of police directly responsible to the director of police. It shall be the primary duty of the traffic division, with such aid as may be rendered by other members of the police division, to enforce the street traffic regulations of the city and all of the state vehicle laws applicable to street traffic in the city, to make arrests for traffic violations, to investigate traffic accidents and to arrest and to assist in the prosecution of those persons charged with violations causing or contributing to such accidents, to cooperate with the director of public works and other officials of the city in the administration of the traffic laws and in developing ways and means to improve traffic conditions, and to carry out those duties specially imposed upon such division by this title and other traffic ordinances of the city.
+
+(Code 1967, § 23-3; Code 1985, § 21-3)
