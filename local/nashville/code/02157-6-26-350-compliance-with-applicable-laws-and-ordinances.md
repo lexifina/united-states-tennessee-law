@@ -1,0 +1,3 @@
+# 6.26.350 Compliance with applicable laws and ordinances.
+
+Grantee shall, at all times during the term of its franchise, be subject to the provisions of the present Charter of the Metropolitan Government, the present ordinances, resolutions, rules, regulations and laws of the metropolitan government and the State of Tennessee, and to the provisions of any further charter, ordinance, resolution, rule, regulation or law of the metropolitan government or of the State of Tennessee, so far as they may be applicable, including but not limited to the provisions of the Zoning Code codified in Title 17 hereof, especially Chapter 17.16 and Section 17.16.080 thereof. (Ord. BL2016-415 § 8, 2016; Ord. 94-1103 § 35, 1994)
