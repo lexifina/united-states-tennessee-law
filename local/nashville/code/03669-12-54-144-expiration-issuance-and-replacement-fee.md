@@ -1,0 +1,5 @@
+# 12.54.144 Expiration—Issuance and replacement fee.
+
+A. Each driver’s permit shall be issued for a period of one year. All permits issued under the provisions of this chapter shall expire March 1st of the year following the date on which the permit was issued. All certificates may be renewed by the MTLC director for each successive year. A renewal fee for each approved certificate and other licensing fees shall be charged at the annual renewal of the certificate.
+
+B. A permit may be issued to qualified applicants for driver permits upon the payment of an amount to be established by the commission to cover the costs of investigation and of a random sampling of the permit applications by the commission director. A fee in an amount to be established by the commission shall be charged for all replacement driver permits. Every driver shall at all times conspicuously display a permit on the clothing of the driver’s upper body. A driver shall allow a customer, MTLC staff or a police officer to examine the permit upon request. (Ord. BL2019-1657 § 18, 2019)
