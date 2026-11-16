@@ -1,0 +1,3 @@
+# 13.24.420 Commercial fishing.
+
+No person shall take or attempt to take for commercial purposes any eels, fish or other forms of marine life in any park by using hand or power operated equipment, including but not limited to trawls, nets, dredges or eel combs. No person shall have in his possession in any park any hand or power operated equipment designed for or customarily used for the taking, for commercial purposes, of any form of marine life, nor, shall any person have in his possession in any park eels, fish or other form of marine life in quantities more than sufficient for personal use of the possessor, or which would violate limits set by the state game and fish commission. (Prior code § 30A-1-12)
