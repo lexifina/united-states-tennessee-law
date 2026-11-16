@@ -1,0 +1,3 @@
+# 17.40.430 Moratorium for proposed historic overlay districts.
+
+There shall be a moratorium period on the granting of permits for demolition, relocation, new construction, exterior alterations, additions to structures or improvements on land recommended for designation as a historic overlay district. The moratorium period shall begin with the filing of an ordinance to designate an historic overlay district and end once the ordinance establishing the overlay district has been approved, rejected, withdrawn, deferred for a total amount of time equaling ninety days, or indefinitely deferred by the metropolitan council. (Ord. BL2021-842 § 3, 2021; Ord. 96-555 § 10.9(D), 1997)
