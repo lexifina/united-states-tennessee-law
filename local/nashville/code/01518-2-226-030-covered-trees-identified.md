@@ -1,0 +1,3 @@
+# 2.226.030 Covered trees identified.
+
+These tree replacement and protection regulations apply to trees within the metro government’s rights-of-way and to trees on the properties of the departments of water and sewerage services, parks and recreation, NDOT, general services, the Nashville Public Library (collectively, “covered trees”). Trees that are less than two inches in diameter at breast height, dead, diseased, listed as invasive by the Tennessee Invasive Plants Council, structurally damaged, potentially hazardous, Bradford Pear (Pyrus calleryana), or Ash (Fraxinus) species are not covered trees. (Ord. BL2021-829 § 1, 2021)
