@@ -1,0 +1,15 @@
+# Sec. 19.03. Amendment by petition.
+
+(a) The registered voters of Nashville-Davidson County may initiate an amendment to this Charter by petition. No more than one referendum initiated by petition to amend the Charter shall be placed on a ballot within any two-year period.
+
+(b) Before a petition may be circulated, at least one registered voter of Nashville-Davidson County shall file the petition with the metropolitan clerk: (1) the title of the proposed amendment; (2) an explanatory summary of the proposed amendment not to exceed two hundred (200) words; (3) the text of the proposed amendment; and (4) a statement of the financial impact of the proposed amendment.
+
+(c) The charter revision commission shall certify whether the petition satisfied the requirements of this Section 19.03(c) within thirty (30) days after the filing of the documentation required by Section 19.03(b). The petition shall not be certified if: (1) controlling legal authority establishes that the proposed amendment is unconstitutional; (2) the proposed amendment facially conflicts with or is inconsistent with federal or state law; (3) the substance of the proposed amendment is not subject to a referendum under state law or this Charter; (4) the proposed amendment fails to convey a reasonable certainty of meaning; (5) the proposed amendment contains more than one subject as determined using the standard provided in Article 2, Section 17 of the Tennessee Constitution; (6) the subject of the proposed amendment is not clearly expressed in its title; or (7) the petition or amendment fails to satisfy other requirements under this Charter or the Metropolitan Code.
+
+The individual or individuals filing the petition shall have fifteen (15) days to cure any defects in the petition or amendment identified by the charter revision commission by filing the revised petition in proper form with the metropolitan clerk. The commission shall determine within fifteen (15) days whether or not to certify the revised petition.
+
+(d) A decision by the charter revision commission to certify or not certify a petition may be appealed to the Chancery Court for Davidson County upon the filing by any affected party of petition for common-law writ of certiorari within thirty (30) days after the decision of the charter revision commission.
+
+If no timely action has been filed challenging its decision to certify a petition, the charter revision commission shall notify the individual or individuals filing the petition and file the petition with the metropolitan clerk, at which time the petition may be circulated for signatures.
+
+(e) Petitions shall be signed by at least ten percent (10%) of those registered to vote in Nashville-Davidson County as of the date on which the charter revision commission files the certification of the petition with the metropolitan clerk. The disqualification of one (1) or more signatures shall not render a petition invalid, but shall disqualify such signatures from being counted towards the minimum number of signatures required.
