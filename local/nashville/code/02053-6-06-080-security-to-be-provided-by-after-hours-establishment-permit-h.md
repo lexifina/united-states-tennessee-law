@@ -1,0 +1,8 @@
+# 6.06.080 Security to be provided by after hours establishment permit holders.
+
+A. All after hours establishment permit holders shall be responsible for providing an adequate number of security officers licensed pursuant to chapter 35 of Title 62 of the Tennessee Code Annotated to effectively
+
+Met. Nashville Davidson Co., (7/16) CD6.06:2
+patrol the premises, including any parking facilities owned or maintained by the establishment for use of its patrons, and maintain order based on the maximum occupancy of the premises as determined by the metropolitan fire marshal.
+
+B. The applicant shall submit a security plan at the time the application is filed. No after hours permit shall be issued until the chief of police or his designee approves the security plan submitted by the applicant. Further, the metropolitan police department shall monitor the security plans for after hours establishments on an on-going basis. In the event the chief of police or his designee determines that a security plan for a particular after hours establishment is no longer sufficient, the police department shall notify the department of codes administration. Upon receiving notice by the police department that a security plan is no longer sufficient, the department of codes administration shall notify the permit holder that a revised security plan must be submitted. If such revised security plan is not received by the department of codes administration within seven days from the date the department sends a notice to the permit holder, the director of the department of codes administration or his designee shall proceed with revocation of the permit pursuant to Section 6.06.090 of this chapter. (Ord. BL2007-1546 § 1, 2007)
