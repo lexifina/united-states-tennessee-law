@@ -1,0 +1,13 @@
+# 4.46.010 Policy and objectives.
+
+A. Policy Statement. It is the policy of the Metropolitan Government of Nashville and Davidson County to promote full and equal business opportunities for all persons doing business with the Metropolitan Government by increasing the purchase of goods and services from minority and women owned businesses within the area of the Metropolitan Government. It is
+
+*Editor’s note—This Chapter has more than one version. This version applies to any contract entered into and executed by the Metropolitan Government, or any formal solicitation issued, prior to the applicability date of Ordinance BL2018-1419. Ordinance BL2018-1419 is applicable on July 3, 2019 (or upon the earlier certification by the Director of Finance to the Metropolitan Council that the offices and processes contemplated by Ordinance BL2018-1419 have been established). This program remains valid pursuant to Public Chapter 458 (2025)’s definition allowing preferences for lawful eligibility criteria. Here the criteria is lawful because *City of Richmond v. J.A. Croson Co.*, 488 U.S. 469 (1989) permits these types of programs, which are supported by a disparity study establishing a factual predicate.
+
+further the policy of the Metropolitan Government that firms seeking to participate in contracting and procurement activities with the Metropolitan Government are not prevented from doing so on the basis of the race or gender of their owners and that the Metropolitan Government not be a passive participant in any private scheme of discrimination.
+
+B. Promotion of Equal Opportunity. The Metropolitan Government strictly prohibits discrimination against businesses based on the race, color, national origin, or gender of their owners or employees in the conduct of any Metropolitan Government affairs. No person shall be denied the benefit of, or otherwise discriminated against, on the grounds of race, color, national origin or gender in connection with the award or performance of any contract paid for, in whole or in part, with funds of the Metropolitan Government.
+
+C. Program Objectives. The objective of the Procurement Nondiscrimination Program ("the Program") is to promote and encourage full and open competition in all Metropolitan Government procurement and purchasing; encourage all Metropolitan Government personnel involved in procurement and contracting activities to utilize appropriate purchasing procedures; to prevent the Metropolitan Government from becoming a passive participant in any unlawful discrimination; to spur economic development in the public and private sectors of the local economy; and, to rectify that participation in such unlawful discrimination. (Ord. BL2008-161 § 1, 2008)
+
+---
