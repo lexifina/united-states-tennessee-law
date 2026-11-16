@@ -1,0 +1,5 @@
+# 6.100.110 Plumbing material—Daily reports—Inspection.
+
+A. All licensed peddlers buying and selling lead pipe, fixtures, grates, grate fronts, fenders, boilers, old iron, copper and other metal house furnishings and plumbing material, doing business in the urban services district, shall furnish to the chief of police daily reports, at his office, showing fully the name, age, sex, color, residence and other description of each person who has sold, pawned or pledged any secondhand metal, lead pipe, fixtures, grates, grate fronts, fenders, boilers, old iron, copper and other metal house furnishings and plumbing material during the preceding day to such licensed peddler, together with a full description of the article so sold, pawned or pledged and the day and hour of the purchase, so as to enable the chief of police to identify the articles as well as the person selling such junk to such licensed peddler.
+
+B. In addition to furnishing the chief of police daily reports, such licensed peddler shall keep a duplicate of the reports in a well-bound book, which book shall be subject to inspection by any member of the police department. (Prior code § 31-2-4)
