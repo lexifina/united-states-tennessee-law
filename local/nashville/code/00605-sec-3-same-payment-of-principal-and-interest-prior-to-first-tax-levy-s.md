@@ -1,0 +1,3 @@
+# Sec. 3. Same—Payment of principal and interest prior to first tax levy; special tax levy for payment of principal and interest.
+
+The principal and interest of any such bonds falling due before the proceeds of the first tax levy becomes available shall be paid from the ordinary or general funds of the county, and in each year during the life of said bonds the said Quarterly County Court of Davidson County is required mandatorily to include in the annual tax levy over and above all other taxes authorized by law a special tax levy of sufficient size on all property in Davidson County to meet the principal and interest thereof falling due in the ensuing year, and a sum sufficient to reimburse the ordinary or general fund for the payment of any such interest or principal.
