@@ -1,0 +1,11 @@
+# 13.24.290 Restrictions on certain vehicles.
+
+A. Commercial Vehicles. Vehicles constructed or adapted for or engaged in the carrying of merchandise, including samples of merchandise, trucks and trailers are prohibited from using any park except where necessary to make deliveries in such park. Whenever service roads adjoin the main roadway to a park, such vehicles shall use the service roads set apart for such use. In all cases, such vehicles shall enter such parks from the nearest street intersection or entrance, in the direction of traffic, and leave by the nearest intersecting street or exit in the direction of traffic.
+
+B. Vehicles With Signs. Vehicles having any name, insignia or sign painted or displayed thereon for businesses or advertising purposes are prohibited in parks, except as provided in subsection A of this section. For purposes of identification, name and address only of the owner of the vehicles on the sides thereof in letters not more than two inches in height shall not be construed as being displayed for business or advertising purposes.
+
+C. Vehicles Carrying Garbage. No garbage, ashes, manure or other offensive material shall be carried through any park. When such refuse is to be removed from premises fronting on any park, the vehicle collecting the same shall leave the park as soon as the collection has been accomplished, and by the shortest available route.
+
+D. Omnibuses. No person shall drive or operate within any park any omnibus adapted for more than seven passengers, except under a permit. Omnibuses known as outing buses will be permitted to operate between the shortest possible routes from outside a park to deliver to or pick up its passengers from a picnic, bathing or other recreation area only if a permit to enter the park has been issued to the person sponsoring the outing, picnic, etc. Buses shall proceed over the route and to the parking space designated in the permit. Parking in the designated parking space will be limited to the time prescribed in the permit.
+
+E. Hearses. No hearse or other vehicles carrying or used for carrying the body of a dead person shall enter or be allowed in any park, except by permit or in case of emergency. (Prior code § 30A-1-33)
