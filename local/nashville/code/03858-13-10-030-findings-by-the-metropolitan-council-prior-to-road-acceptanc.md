@@ -1,0 +1,3 @@
+# 13.10.030 Findings by the metropolitan council prior to road acceptance.
+
+Satisfaction of the criteria herein established shall not create a right to have a private road accepted as a public road by the metropolitan government. Acceptance shall require an affirmative finding by the metropolitan council that (1) it is in the best interest of the metropolitan government to accept the road and (2) that the requirements of Section 13.10.010(A) through (K) of this chapter have been satisfied. The criteria set forth in Section 13.10.010 do not constitute a design standard for new roads and do not replace existing department of public works road standards. (Ord. 98-1120 § 1 (part), 1998)
