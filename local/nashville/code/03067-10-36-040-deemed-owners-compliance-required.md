@@ -1,0 +1,3 @@
+# 10.36.040 Deemed owners—Compliance required.
+
+Whenever any person shall be in actual possession or have charge, care or control of any property within the metropolitan government area as executor, administrator, trustee, guardian or agent, such person shall be deemed and taken to be the owner of such property within the true intent and meaning of this chapter, and shall be bound to comply with the provisions of this chapter to the same extent as the owner, and notice to any such person of any order or decision of the chief medical director or the board of health shall be deemed to be a good and sufficient notice, as if such person were actually the owner of such property. (Prior code § 20-1-143)
