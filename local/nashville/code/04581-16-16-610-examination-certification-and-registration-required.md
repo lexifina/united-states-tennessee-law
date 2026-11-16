@@ -1,0 +1,3 @@
+# 16.16.610 Examination, certification and registration required.
+
+It is unlawful for any person to engage in the business of gas/mechanical contracting without first having been examined and certified. An application shall not be accepted by the board within twelve months after any notification of the board of a person, firm or corporation engaging in the business of gas/mechanical or performing any gas or mechanical work or making any gas or mechanical installation without having been first examined, certified and registered as such by the board of gas/mechanical examiners and appeals. (Ord. 90-1253 § 1 (part), 1990; prior code § 19-1-92)
