@@ -1,0 +1,3 @@
+# 2.36.070 Inspection—Charitable institutions, jails and other metropolitan institutions confining persons.
+
+Without limitation of the department of health’s general power to inspect pursuant to Section 2.36.020, the department of health shall inspect all charitable institutions and all jails and other institutions of the metropolitan government where sick, insane, destitute or other persons are confined. The department of health may cause any person convicted of violating any law or ordinance and who is confined or who is on parole to be examined as to the causes contributing to the delinquency, and shall make and keep a record of such examinations. (Prior code § 20-1-6)
