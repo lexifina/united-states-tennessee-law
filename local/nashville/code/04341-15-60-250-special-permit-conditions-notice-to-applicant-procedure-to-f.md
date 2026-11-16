@@ -1,0 +1,6 @@
+# 15.60.250 Special permit conditions—Notice to applicant—Procedure to file objections.
+
+A. Upon completion of his evaluation, the director shall notify the applicant of any special permit conditions which he proposed be included in the wastewater discharge permit.
+
+B. The applicant shall have forty-five days from and after the date of the director's recommendations for special permit conditions to review same and file written objections with the director in regard to any special permit conditions recommended by the director. The director or his representative may but shall not be required to schedule a meeting with the applicant's authorized representative within fifteen days following receipt of the applicant's objections and attempt to resolve disputed issues concerning special permit conditions.
+C. If the applicant files no objection to special permit conditions proposed by the director, or a subsequent agreement is reached concerning same, the director shall issue a wastewater discharge permit to the applicant with such special conditions incorporated therein. Otherwise, the director shall submit the disputed matters to the authority for resolution as hereinafter provided. (Ord. BL2010-678 § 2, 2010; Prior code § 40-1-187, Part I (f)).
