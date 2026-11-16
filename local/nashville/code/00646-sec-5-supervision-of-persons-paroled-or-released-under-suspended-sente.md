@@ -1,0 +1,3 @@
+# Sec. 5. Supervision of persons paroled or released under suspended sentences.
+
+Said parole officer shall interview and visit, from time to time, persons paroled or released under suspended sentences by the criminal judges; shall supervise, investigate, check on and report to said judges and the district attorney general the actions, conduct, behavior and progress of said persons; and may require the parolee to report to said parole officers at regular intervals; shall aid all such persons in the amendment of their ways and in rehabilitating them; shall assist in securing employment for them; and shall aid and assist them in every possible way, to the end that said persons shall become and remain law-abiding citizens.
