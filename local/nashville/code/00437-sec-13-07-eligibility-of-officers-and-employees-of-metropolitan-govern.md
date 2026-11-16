@@ -1,0 +1,5 @@
+# Sec. 13.07. Eligibility of officers and employees of metropolitan government.
+
+Wherever used in this article, the term "officers and employees of the metropolitan government" shall mean all officers, including metropolitan judicial officers, and all employees, including classified and unclassified employees, who are regularly employed by the metropolitan government, who are not excluded in accordance with the provisions of section 13.08 of this article, or any other provision of this Charter, and who meet any other eligibility and participation requirements of the system of employee benefit plans adopted by the metropolitan government, but said term shall not include teachers whose benefits system is administered by the metropolitan board of education, as provided in section 13.09 hereof.
+
+Such officers and employees of the metropolitan government shall be members of the system of employee benefit plans established by the metropolitan government and shall not be members of an of the retirement plans listed in section 13.09 (a)—(c) of this article, or in any teachers' benefits system.
