@@ -1,0 +1,5 @@
+# Sec. 4-32-4. Transfers.
+
+Under the circumstances described in this section a participant may be credited with additional service and/or have service under this plan credited as additional service under certain other retirement plans.
+
+A. Involuntary transfer from the city or county. Each involuntary transfer employee shall present to the board a certificate stating the amount of his or her city or county transfer service. The board shall have the authority to review and accept such transfer service certificate and shall approve crediting of such transfer service as credited service, provided such service has been calculated in accordance with the city or county retirement system, as applicable, all conditions regarding the transfer of the participant as specified in this fulfilled, and the person transferred reports for employment with the city or county on the date required by authorized designee of the city or county. Transfer service shall be added to the participant's credited service for purposes of determining the participant's eligibility for a retirement allowance;
