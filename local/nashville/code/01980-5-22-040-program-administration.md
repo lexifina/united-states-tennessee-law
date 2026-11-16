@@ -1,0 +1,3 @@
+# 5.22.040 Program administration.
+
+The metropolitan government designates the office of the metropolitan trustee as the program administrator. The program administrator shall review and approve applications to the program submitted in accordance with the program guidelines; collect any fees for the program; develop, execute, acknowledge and deliver, on behalf of the metropolitan government, all documents necessary to carry out the purposes of the program and this chapter; record with the Davidson County Register of Deeds requisite documents for the program; and collect and remit to the capital provider payments made to the metropolitan government for the assessment. (Ord. BL2022-1633 § 1, 2023)
