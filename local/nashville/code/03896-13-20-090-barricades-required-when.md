@@ -1,0 +1,3 @@
+# 13.20.090 Barricades required when.
+
+Any person who shall dig or cause to be dug any excavation or cause obstruction to be placed in, on, under, across or adjoining any street, alley, road, sidewalk or other public way or shall perform work in and around any utility manhole in or adjoining any public way within the jurisdiction of the metropolitan government shall have the same guarded at all times with a substantial barricade complying with the requirements of MUTCD and approved by the director, sufficient and suitable to warn persons traveling on or using such street, road, alley, sidewalk or other public way of the presence of such excavation or utility manhole and against danger therefrom. (Ord. 97-785 § 1 (part), 1997)
