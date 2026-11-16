@@ -1,0 +1,3 @@
+# 5.32.160 Delinquent license fees.
+
+The motor vehicle regulatory license fee levied under this article shall become delinquent on the date printed on the decal, plate or tag as the date of expiration. The finance director, or his duly authorized representative, shall issue distress warrants against the owners of passenger automobiles and motorcycles subject to the provisions of this article who have failed to pay such fee by such date and shall have such warrants levied as provided by law. The cost of such levy shall be paid by the owner of the vehicle on which such license fee is delinquent. (Prior code § 24-1-130)
