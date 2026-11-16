@@ -1,0 +1,3 @@
+# B. Failure to comply with reporting requirements.
+
+1. If a registered lobbyist fails to file all required lobbying and expenses report with the metropolitan clerk by the prescribed deadline and attempts to register as a lobbyist for the subsequent year, the board of ethical conduct shall call for a hearing pursuant to the procedures in Section 2.196.120. After the hearing, the board of ethical conduct shall determine if the lobbyist should be permitted to register and whether any other actions, penalties, sanctions, or enforcements, pursuant to Section 2.196.130, are appropriate. (Ord. BL2024-290 §§ 6, 7, 2024; Ord. BL2020-147 § 1, 2020)
