@@ -1,0 +1,3 @@
+# 10.16.070 Notification of authorities—By private diagnostic laboratories.
+
+It shall be the duty of the director of each diagnostic laboratory in the metropolitan government area to notify the chief medical director or department of health of persons upon whom a positive specimen has been found for the following diseases by forwarding to the chief medical director or department of health, within twenty-four hours, a copy of the report made to the attending physician: anthrax, brucellosis, cholera, diphtheria, encephalitis, leprosy, leptospirosis, malaria, poliomyelitis, psittacosis, Rocky Mountain spotted fever, salmonellosis (including typhoid fever), shigellosis, gonorrhea, chancroid, syphilis, tuberculosis, tularemia and typhus fever. (Prior code § 20-1-23)
