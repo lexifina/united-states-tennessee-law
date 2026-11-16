@@ -1,0 +1,5 @@
+# B. Subject to police power.
+
+1. The construction, expansion, reconstruction, excavation, use, maintenance and operation of any system shall be subject to all lawful police regulations of the city and performed in accordance with all ordinances, laws, resolutions and regulations of the city for utility location and excavation in public rights-of-way presently in effect or hereafter adopted.
+
+2. Nothing in this chapter shall be construed as preventing the city, whenever it shall be empowered by applicable state and federal law to do so, from fixing or regulating the rates, rentals, charges, services, facilities and equipment of grantee or from exercising general supervision and regulation of, jurisdiction and control over a telecommunication franchise, the grantee, and its property, property rights, facilities and franchises located within the city. It being the intention of this chapter, that the city in no way surrenders such general powers it may now have, or may hereafter have or acquire.
