@@ -1,0 +1,9 @@
+# 2.155.020 Composition, membership, and term of appointment.
+
+A. The committee shall be composed of eleven voting members, to be appointed by the mayor and confirmed by the metropolitan council for a term of two years. All members shall serve without compensation. All members shall be residents of Davidson County. At least two members shall be representatives of environmental, sustainability, and resilience interests from the private, for-profit sector. At least two members shall be representatives of environmental, sustainability, and resilience interests from the non-profit community. At least one member shall be a representative from higher education. At least two members shall be representatives of the general public. At least one member shall be a representative of the mayor. In addition, two representatives from the metropolitan council shall serve as non-voting members. In no event shall the term of the council member extend beyond the council term in which they were elected.
+
+B. The following individuals or their designees shall be invited to attend committee meetings: the director of general services, the director of metro water services, a member of the waste services team, the director of parks and recreation, the director of the Nashville department of transportation and multimodal infrastructure, the executive director of the metropolitan transit authority, the executive director of planning, the director of the office of emergency services, the director of social services, the director of schools, the executive director of the Metropolitan Development and Housing Authority, and the chief executive officer of Nashville Electric Service.
+
+C. In the performance of its staff functions, the committee may utilize the office and clerical staff of the mayor. (Amdt. 1 to Ord. BL2025-811, 2025; Ord. BL2025-811 § 22, 2025; Ord. BL2024-582 §§ 2, 6, 2024; Ord. BL2023-2004 § 1, 2023)
+
+---
