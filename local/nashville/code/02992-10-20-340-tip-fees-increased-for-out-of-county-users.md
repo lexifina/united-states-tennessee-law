@@ -1,0 +1,4 @@
+# 10.20.340 Tip fees—Increased for out-of-county users.
+
+Tip fees and charges imposed in this chapter shall be doubled when waste or refuse is transported to a disposal or collection site in a vehicle bearing a license tag issued by a county other than Davidson County unless the owner of the vehicle presents proof of ownership of single or two-family residential real property in Davidson County. For purposes of this section, proof
+of ownership shall include a copy of a deed to the real property or a property tax bill issued by the metropolitan trustee for the previous tax year in the name of the owner. The provisions of this ordinance shall not apply to any fee charged by the department of waste services for the disposal of used tires. (Ord. BL2025-819 § 2, 2025; Amdt. 1 to Ord. BL2011-859 § 1, 2011; Ord. BL2011-859 § 1, 2011; Ord. BL2010-718 § 1, 2010)
