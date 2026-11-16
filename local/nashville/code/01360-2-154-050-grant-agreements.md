@@ -1,0 +1,3 @@
+# 2.154.050 Grant agreements.
+
+Grant agreements proposed to be entered into by the commission shall be subject to the approval of the metropolitan council by resolution. Where the commission will be the grantor, each grant agreement shall provide that the commission has the right to approve and enforce any contract for the conservation or preservation of property to which the grantee is a party and in connection with which the grant has been made. No metropolitan government bond proceeds shall be used in the making of any grant by the commission unless through such grant the metropolitan government acquires an interest in real property. (Ord. BL2017-725 § 10, 2017)
