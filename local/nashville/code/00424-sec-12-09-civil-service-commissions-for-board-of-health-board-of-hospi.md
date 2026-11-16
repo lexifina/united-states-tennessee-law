@@ -1,0 +1,3 @@
+# Sec. 12.09. Civil service commissions for board of health, board of hospitals and board of education.
+
+With respect to nonprofessional personnel employed by the board of health and the board of hospitals, and with respect to nonteaching employees of the board of education, the employing board shall constitute a civil service commission for its respective employees and in so acting said boards shall, to the extent deemed practicable, conform to the provisions of this article as to the adoption of rules, the discipline or dismissal of employees, the classification of positions and the adoption of a pay plan.
