@@ -1,0 +1,5 @@
+# 2.60.030 Rules and regulations—Adoption and amendment.
+
+A. Rules and regulations, and amendments thereto, will be issued as needed by the executive director of the airport authority, or his designated representative. Proposed rules and regulations, and amendments thereto, shall be issued by posting a copy on the public notice bulletin board in the airport administration offices, and by sending a copy to each airport(s) tenant primarily affected. Upon such posting and notification, any person, within fifteen days, may submit written comments and proposed changes to the executive director.
+
+B. Thirty days from issuing a proposed rulemaking, the executive director or his representative will hold a hearing, at which time persons may appear either in opposition to or in favor of the rulemaking. The date of such hearing shall be established in the notice of proposed rulemaking. Following that hearing, the executive director will either issue a revised rule or amendment, if deemed appropriate, or issue notification that the original rulemaking has been incorporated in the official rules and regulations promulgated by the airport authority. (Prior code § 4A-1-3)
