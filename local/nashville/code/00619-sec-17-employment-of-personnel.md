@@ -1,0 +1,3 @@
+# Sec. 17. Employment of personnel.
+
+The commission, in addition to its authority for the employment of a general manager for the management and operation of such marketing service, shall have the authority to employ such other necessary personnel in the operation of said marketing facilities, with the right to establish the pay scale for such employees; provided, however, that they shall confine themselves within the annual operating revenue of said marketing facilities, and provided, further, that the employees of the Davidson County Farmers' Marketing Commission shall not be subject to the provisions of the Davidson County Civil Service Act, nor of the Davidson County Pension Plan.
