@@ -1,0 +1,3 @@
+# 15.20.080 Intermediate mains—Financed by developer—Reimbursement.
+
+When property is isolated or remotely located from the nearest accessible water main, the director may require the developer or applicant for a main to finance also the necessary run of intermediate or connecting main; however, the person financing such a section of main shall be reimbursed annually at the end of the fiscal year from proceeds from the sale of tapping privileges by the department in accordance with the schedule of fees established herein to subsequent subscribers on such connecting main until such developer or applicant has been reimbursed the actual established cost of such connecting main, or for a period of fifteen years, whichever occurs sooner. (Prior code § 40-1-96)
