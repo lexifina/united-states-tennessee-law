@@ -1,0 +1,3 @@
+# Sec. 6-64-4. Permit application.
+
+Any person desiring a permit required by section 6-64-3 shall file with the board of supervisors an application on a form approved by such board and shall answer, under oath, all of the questions contained in such form and furnish to such board all such information with reference to such public solicitation as may be of assistance to the board in determining whether the permit shall be given to such person. The failure or refusal to file such application and furnish such information shall constitute sufficient grounds for the board of supervisors, or the secretary of such board, to decline the application. (Code 1967, § 33-33; Code 1985, § 30-37)
