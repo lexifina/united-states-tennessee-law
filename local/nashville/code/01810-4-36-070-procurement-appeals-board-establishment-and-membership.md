@@ -1,0 +1,3 @@
+# 4.36.070 Procurement appeals board—Establishment and membership.
+
+There is hereby established a procurement appeals board to be composed of a chairperson and at least two other members, but not more than five members. The chairperson and members of the board shall be appointed by the mayor. The members of the Board may be directors, department heads, or other officials of metropolitan government in similar positions as determined by the mayor. The mayor, by executive order, shall determine the size of the Board and the qualifications and terms of members, if any. (Ord. 92-210 § 1 (9-301), 1992)
