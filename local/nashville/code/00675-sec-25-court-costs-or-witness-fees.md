@@ -1,0 +1,3 @@
+# Sec. 25. Court costs or witness fees.
+
+In proceedings under this Act court costs or witness fees may be taxed against any party to a proceeding, or against the county, within the judicial discretion of the judge, but no salaried officer of the county including the sheriff and his salaried deputies and no salaried officers of any municipality therein shall be entitled to receive any fee for the service of process or for attendance in court in such proceedings, but all other persons acting under orders of the court may be allowed and paid for services or service of process and attendance or serving at witnesses the fee provided by law for like services in cases before the Circuit Court, the same to be paid from the appropriation provided when certified by the judge.
