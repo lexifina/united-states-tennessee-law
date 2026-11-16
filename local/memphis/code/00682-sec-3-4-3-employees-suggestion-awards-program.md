@@ -1,0 +1,23 @@
+# Sec. 3-4-3. Employees' suggestion awards program.
+
+A. Committee and membership. Each division director of the city shall appoint a minimum of three and a maximum of five employees from his or her division to serve on a total quality management suggestion awards committee for that division. Employees of the city shall serve without additional compensation over and above their regular employment compensation. Terms shall be for no more than two years; however, members may serve consecutive terms upon the request of their division director.
+
+B. Alternate members. The division director shall have the right to appoint up to two alternate members who may serve the committee whenever an original appointee can not attend a meeting or can no longer serve as a member of the committee. Such alternate, while acting as a member of the committee, shall have the right to vote and otherwise exercise all other rights which his or her principal would have as a member if he or she were attending a committee meeting. While not acting as a member of the committee, the alternate shall attend committee meetings but may not vote or exercise the rights a principal would have as a member.
+
+C. Quality coordinator. The division director shall choose a quality coordinator from among the employees he or she selects to serve on the suggestion award committee. The quality coordinator shall have the discretion to call the meetings of the committee whenever a meeting is warranted.
+
+D. Recorder. The appointed members shall choose, from among themselves, a member not the quality coordinator, to serve as recorder for the committee. The recorder shall keep a record of all suggestions and shall record the minutes of each committee meeting.
+
+E. Powers, functions, and duties of the committee. Each division committee shall have the powers, functions and duties as are herein authorized and given in this section. Each committee is authorized to act upon such forms, procedures, rules and regulations, as it may deem reasonably necessary to facilitate and exercise its powers, functions and duties.
+
+F. Submission of suggestions. Each and every city employee is invited to offer suggestions through the total quality management improvement process. An employee desiring to offer a suggestion pursuant to the provisions of this section shall address the same to the committee by filing the suggestion on the designated form with the recorder of the division's committee. The recorder shall submit each and every suggestion to the committee using the appropriate quality process. Suggestions are to be made to the particular department or division which would benefit most from the implementation of the suggestion.
+
+G. Investigations of suggestions by committee and division director. Upon receipt of suggestions, each committee shall evaluate. In evaluating suggestions, the committee shall consider any improvement of operations of the city government that might result from implementation of such suggestions.
+
+H. Implementation of suggestions. If, after investigation, the committee determines that a suggestion is worthy of implementation, it shall submit to the division director and the quality council (the administrative body that is responsible for monitoring, recognizing and authorizing the implementing of TQM projects) its recommendation that such suggestion be implemented. No money shall be paid to any person as an award of any suggestion, unless and until such suggestion has been implemented and put into effect and operation. The division director shall give the committee and quality council notice of all suggestions which have been implemented and then put into effect.
+
+I. Rejection of suggestion. If a suggestion is rejected, the committee must give notice and reason for the rejection in writing.
+
+J. Power of division director to overrule decisions of the committee. Before concluding its investigation of any suggestions, the committee shall cause a copy of each suggestion, along with the committee's findings regarding feasibility of implementation of the suggestion, to be given by the committee recorder to the division director. The division director shall have reasonable opportunity to independently investigate the suggestion and to make recommendations with respect to the committee for further consideration of the suggestion, whether the suggestion had been previously approved or rejected by the committee. Should the division director reject the suggestion, this decision should be communicated to the committee and quality council.
+
+K. Awards without implementation. Notwithstanding the above, however, the committee, subject to the appropriation and the availability of money therefor, and
