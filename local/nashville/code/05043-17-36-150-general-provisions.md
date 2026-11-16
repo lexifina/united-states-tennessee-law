@@ -1,0 +1,5 @@
+# 17.36.150 General provisions.
+
+A. Properties encompassed by a mapped greenway overlay district are encouraged to utilize the conservation development option (Section 17.12.090) or planned unit development (Article II of this chapter) provisions of this title, thereby protecting the functional integrity of the adopted greenway master plan.
+
+B. In consideration of a subdivision plat utilizing the conservation development provisions of Section 17.12.090 or a PUD master development plan containing property within a greenway overlay district, the planning commission shall solicit a recommendation from the metropolitan greenways commission staff regarding the objectives of the adopted greenway plan as they relate to the subject property. The planning commission shall base its approval or disapproval on the extent to which a property owner has taken all reasonable measures to orient development in a manner which protects the value of those areas within the district for incorporation into a greenway system. (Ord. BL2022-1121 § 10, 2022; Ord. 96-555 § 9.4(C), 1997)
