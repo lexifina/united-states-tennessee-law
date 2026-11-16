@@ -1,0 +1,5 @@
+# Sec. 2-50-6. Powers and duties.
+
+A. All former powers and duties of the Memphis and Shelby County Planning Commission shall be delegated to the city and county office of planning and development created herein, except as otherwise provided hereafter, and shall include but not be limited to the powers and duties as set forth in the contract between the city and county which is attached hereto and expressly incorporated herein by reference.
+
+B. The recommendation to the respective legislative bodies of zoning studies and regulations, the mapping and revision of zoning districts, special permits, planned unit developments, and regulations for the subdivision of land, recommendation as to subdivisions proposed thereunder, street and alley closings shall be vested in the Memphis and Shelby County Land Use Control Board as created by this chapter; street name change powers shall be vested in the Memphis City Council with regard to City of Memphis streets and other thoroughfares, including streets and other thoroughfares within residential developments. Any conflicts with the Memphis and Shelby County Unified Development Code shall be made in favor of this section.
