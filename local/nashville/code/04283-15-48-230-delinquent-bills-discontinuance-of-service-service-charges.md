@@ -1,0 +1,3 @@
+# 15.48.230 Delinquent bills—Discontinuance of service—Service charges.
+
+The water service of any customer who, despite proper notice, has failed to pay for water or sewer service when and as required under this chapter or the department’s rules and regulations may be disconnected by the department. Such customer shall become liable to pay the reconnection charge specified in section 15.48.220(B) at the time when an employee of the department is dispatched for the purpose of disconnecting the customer’s service, regardless of whether the disconnection is accomplished. (Ord. BL2012-333 § 8, 2013; Ord. 93-567 § 1 (part), 1993; prior code § 40-1-131)
