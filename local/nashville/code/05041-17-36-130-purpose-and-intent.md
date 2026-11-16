@@ -1,0 +1,3 @@
+# 17.36.130 Purpose and intent.
+
+The greenway overlay district is established for the purpose of identifying on the official zoning map those properties which an adopted greenway master plan has determined appropriate for inclusion in a community-wide greenway system. The provisions of the greenway overlay district are intended to facilitate the implementation and ongoing utilization of a countywide greenway system through appropriate design and development of properties within the district, and to encourage active participation in the implementation of an adopted greenway plan through the use of development incentives. (Ord. 96-555 § 9.4(A), 1997)
