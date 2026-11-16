@@ -1,0 +1,3 @@
+# 13.20.130 Refilling excavation sites.
+
+Every person who shall dig or cause to be dug any excavation in, on, under or across any street, road, alley, sidewalk or other public way within the jurisdiction of the metropolitan government shall carefully refill all such excavations by placing and firmly compacting with crushed stone in paved areas and roadway shoulders pending replacement of pavements or other improvements; and shall fill with selected earth materials in unpaved or otherwise unimproved areas. The director may in his discretion require the use of concrete or flowable fill in lieu of crushed stone backfill. (Ord. 97-785 § 1 (part), 1997)
