@@ -1,0 +1,3 @@
+# 6.77.270 Vehicle permit required.
+
+Each entertainment transportation vehicle must have a permit issued by the MTLC. The permit will identify each entertainment transportation vehicle by a unique number in accordance with rules and procedures established by the MTLC, and will be associated with the specific classification and by certificate holder. Permits are not transferable to other entertainment transportation vehicles or other certificate holders. For the purposes of this chapter, a transfer includes a change in control of the permittee or certificate holder. (Ord. BL2022-1089 § 17, 2022; Ord. BL2021-911 § 2, 2021)
