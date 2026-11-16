@@ -1,0 +1,3 @@
+# 11.36.090 Removal or alteration of manufacturer’s identification number.
+
+It is unlawful for any person to obliterate, remove, change or alter the manufacturer’s identification mark or number on any pistol. Whenever, in a trial for a violation of this section, the defendant is shown to have or have had possession of any such pistol, such fact shall be presumptive evidence that the defendant obliterated, removed, changed or altered the manufacturer’s identification mark or number, unless the defendant can produce a bill of sale indicating that the pistol was legally purchased and that the manufacturer’s identification mark or serial number was obliterated or defaced at the time of purchase. (Prior code § 41-2-5)
