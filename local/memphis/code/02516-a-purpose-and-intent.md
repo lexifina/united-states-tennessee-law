@@ -1,0 +1,3 @@
+# A. Purpose and intent.
+
+It is the purpose and intent of the City of Memphis ("city") to establish a process to address the deterioration and blight of city neighborhoods caused by an increasing amount of abandoned, foreclosed or distressed real property located within the city, and to identify, regulate, and reduce the number of abandoned properties located within the city. It is the city's further intent to establish vacant property registration requirements as a mechanism to protect neighborhoods from becoming blighted due to the lack of adequate maintenance and security of abandoned and foreclosed real property.
