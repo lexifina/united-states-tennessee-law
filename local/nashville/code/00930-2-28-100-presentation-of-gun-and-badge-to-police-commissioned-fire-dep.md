@@ -1,0 +1,3 @@
+# 2.28.100 Presentation of gun and badge to police-commissioned fire department retirees.
+
+The metropolitan fire department shall make a gift of a gun and badge to all retiring police-commissioned fire department employees who have at least twenty-five years of service upon their retirement. To be eligible to receive the gun and badge, the police-commissioned fire department employee must retire from active service, be in good standing, be eligible to receive a service pension, and have a minimum of five years of such service in a position in the fire department requiring a police commission. (Prior code § 16-1-6)
