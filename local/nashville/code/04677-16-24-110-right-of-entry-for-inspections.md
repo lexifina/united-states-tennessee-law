@@ -1,0 +1,5 @@
+# 16.24.110 Right of entry for inspections.
+
+A. The director shall enforce the provisions of this chapter and may enter, upon presentation of proper identification to the owner, occupant, or person in control thereof, any building, structure, or premises within the area of jurisdiction of the metropolitan government to perform any duty imposed upon him by this chapter, except in cases of vacant structures, where emergency circumstances do not exist. Such entry for the purpose of making any inspection required in this chapter shall be made during reasonable hours, so as to cause the least inconvenience to the occupants thereof, unless emergency circumstances exist.
+
+B. It is unlawful for any person, whether owner, occupant, or party in control of the building, structure, or premises, to refuse the entry of the director or any of the director’s duly authorized representatives or to interfere in any manner in the performance of the duties imposed upon the director by this chapter. (Ord. BL2001-585 § 1 (part), 2001)
