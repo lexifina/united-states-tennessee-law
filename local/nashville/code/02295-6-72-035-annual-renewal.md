@@ -1,0 +1,3 @@
+# 6.72.035 Annual renewal.
+
+All certificates of public convenience and necessity shall expire on August 31st of the year following the date on which the certificate was issued. All certificates may be renewed by the director for each successive year between August 1st and August 31st of each year. A renewal fee in an amount to be established by the commission based upon the cost of processing the application for each approved permit to operate a taxicab shall be charged at the annual renewal of the certificate of public convenience and necessity. Failure to renew a certificate by August 31st shall result in forfeiture of the certificate. (Ord. BL2016-329 § 5, 2016; Ord. BL2000-325 § 1 (part), 2000)
