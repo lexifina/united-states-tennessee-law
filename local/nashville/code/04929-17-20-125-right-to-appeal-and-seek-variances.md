@@ -1,0 +1,3 @@
+# 17.20.125 Right to appeal and seek variances.
+
+The provisions of Section 17.20.120 may be varied or interpretations appealed in conformance with Chapter 17.40, Administration and Procedures. The board of zoning appeals may require a contribution to the pedestrian network consistent with subsection 17.20.120.D., an alternative sidewalk design, or other appropriate mitigation for the loss of the public improvement as a condition to a variance. The board of zoning appeals shall not accept an application until the zoning administrator has made a determination on the requirement as set forth in this chapter. (Ord. BL2019-1659 § 2, 2019; Ord. BL2016-493 § 2, 2017; Amdt. 1 with Ord. BL2004-289 § 2, 2004)
