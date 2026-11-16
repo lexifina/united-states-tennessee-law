@@ -1,0 +1,3 @@
+# 12.76.030 Flashing signals—Required at grade crossings—Specifications.
+
+There shall be erected at all grade crossings on main lines of railroads over which road trains are operated, except as expressly excepted by ordinance, flashing lights showing a red light and the word "Stop" when a train, engine or cars are approaching. These lights shall be erected on each side of the railroad crossings, and on the right of a person approaching the crossing. The lights shall be affixed to a metal post, at the top of which shall be a warning gong. The gong shall be approximately ten feet above the sidewalk level and the lights shall be approximately eight and one-half feet above the sidewalk level. (Prior code § 35-1-6)
