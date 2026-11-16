@@ -1,0 +1,3 @@
+# 12.44.030 Method of parking in metered spaces.
+
+No person shall park a vehicle in any designated parking meter space during the restricted and/or regulated time applicable to the parking meter zone in which such meter is located so that any part of such vehicle occupies more than one such space or protrudes beyond the markings designated by such space, except that a vehicle which is of a size too large to be parked within a single designated parking meter zone shall be permitted to occupy two adjoining parking meter spaces when coins shall have been deposited in the parking meter for each space so occupied as is required in this section for the parking of other vehicles in such space. (Prior code § 27-1-174)
