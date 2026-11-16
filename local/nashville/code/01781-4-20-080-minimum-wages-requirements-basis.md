@@ -1,0 +1,3 @@
+# 4.20.080 Minimum wages requirements—Basis.
+
+Any person entering into any contractual agreement with the metropolitan government for any type of building or construction work wherein any funds of the metropolitan government may be appropriated or expended for such building or construction work shall pay not less than the minimum wage rates for all types and occupations of such work as established under the "construction and extraction occupations" listed in the most recent Tennessee Occupational Wages Report published by the Tennessee Department of Labor and Workforce Development, Employment Security Division. (Ord. BL2014-991 § 1, 2015; Ord. 92-210 § 1 (5-502), 1992)
