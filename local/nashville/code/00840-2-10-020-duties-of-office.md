@@ -1,0 +1,3 @@
+# 2.10.020 Duties of office.
+
+The duties of the office of emergency management shall include, but shall not be limited to, the following: (1) to promote, coordinate, and direct a comprehensive emergency management program which addresses mitigation, preparedness, response and recovery relative to disasters and major emergencies; (2) to develop a basic emergency management plan, which shall be exercised and updated annually, in compliance with all applicable state and federal laws and regulations; (3) to provide public information, education, and promotion of mitigation activities; (4) responsible for water activities; (5) and other activities related to the establishment of a comprehensive emergency management program. (Ord. 97-927 § 1, 1997; Ord. 94-1074 § 2, 1994)
