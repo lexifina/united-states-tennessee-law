@@ -1,0 +1,5 @@
+# Sec. 2. Same—Approval by resolution and by voters.
+
+Said bonds shall not issue until and unless authorized by resolution of the county court and the proposition of the issuance of such bonds shall have been approved by a majority of the qualified voters of Davidson County voting on that proposition at an election called for that purpose. At any election called for this purpose those voters desiring the issuance of said bonds shall vote in said election: "For Farmers' Market Building Bonds," and those opposing the issuance of said bonds shall vote "Against Farmers' Market Building Bonds."
+
+Such election or elections shall be held in conformity with the laws controlling elections in said Davidson County. Should a majority of the qualified voters upon said proposition in such election or elections vote "For Farmers' Market Building Bonds," then said bonds shall be issued as herein provided in this Act. Should a majority of such voters vote "Against Farmers' Market Building Bonds," then such bonds shall not be issued unless and until they shall have been presented by the quarterly county court and approved by a majority of the legal voters as herein provided.
