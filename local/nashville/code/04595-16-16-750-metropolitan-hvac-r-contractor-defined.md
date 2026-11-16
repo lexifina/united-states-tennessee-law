@@ -1,0 +1,9 @@
+# 16.16.750 Metropolitan HVAC&R contractor defined.
+
+For the purposes of this chapter, a metropolitan HVAC&R contractor who installs, repairs, services or alters HVAC&R appliances including gas appliances and equipment, ductwork and piping required to make a complete and operating system shall be limited to installations not to exceed the following rated (input) thirty tons, or one and one-half million Btuh, or gas piping systems not to exceed five psi pressure for the total system, shall be defined as one of the following:
+
+A. An individual holding a current and valid metropolitan HVAC&R certificate duly issued by the board of gas/mechanical examiners and appeals, who holds a current and valid contractors' license issued by the Tennessee State Board for Licensing Contractors when required, who has been duly registered as a metropolitan HVAC&R contractor by the department of codes administration and has secured the required contrac-
+
+tors' privilege license from the proper licensing authority of the metropolitan government and has provided proper bond and certificate of insurance;
+
+B. A person, firm, association or corporation established to do business as a metropolitan HVAC&R contractor, employing the full-time services of an individual holding a current and valid HVAC&R certificate duly issued by the board of gas/mechanical examiners and appeals, who holds a current and valid contractors' license issued by the Tennessee State Board for Licensing Contractors when required, who has been duly registered as a metropolitan HVAC&R contractor by the department of codes administration and has secured the required contractors' privilege license from the proper licensing authority of the metropolitan government and has provided proper bond and certificate of insurance. (Ord. 90-1253 § 1 (part), 1990; prior code § 19-1-109)
