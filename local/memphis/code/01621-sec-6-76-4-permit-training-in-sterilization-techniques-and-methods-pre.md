@@ -1,0 +1,4 @@
+# Sec. 6-76-4. Permit—Training in sterilization techniques and methods prerequisite to issuance.
+
+Each tattoo operator or tattoo artist shall, before receiving a health permit to operate a tattoo establishment, undergo a training program approved by the health officer in methods and techniques for the proper sterilization of instruments and materials used in tattooing, or present acceptable evidence of having satisfactorily completed a course of instruction in sterilization techniques and methods. The tattoo operator and/or tattoo artist shall be required to take and pass an examination in the manner prescribed by the health officer before a permit shall be issued, regarding the provisions of this chapter, including aseptic technique to ensure that infectious and contagious diseases shall not be spread by the tattooing practice.
+(Code 1985, § 35-4)
