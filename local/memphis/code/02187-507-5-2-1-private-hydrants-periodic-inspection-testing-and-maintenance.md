@@ -1,0 +1,3 @@
+# 507.5.2.1 Private hydrants periodic inspection, testing, and maintenance.
+
+Hydrants shall be checked monthly to make sure they are not obstructed by storage, weeds, etc., conveniently accessible, visible and with outlet caps in place. At least once a year, they shall be opened and closed to ensure proper operation and drainage in compliance with the International Fire Code, as amended, and shall be properly lubricated. All such inspections, tests and maintenance shall be performed by a fire protection company licensed by the State of Tennessee. Records of all such inspections, tests, and maintenance activities shall be submitted to the fire code official. Such records shall also be kept on the premises and shall be available to the fire code official upon request.
