@@ -1,0 +1,3 @@
+# Sec. 11.1202. Public library board—Term and selection of members.
+
+There shall be a public library board, which shall consist of seven (7) members, to be appointed by the mayor and confirmed by a majority of the whole membership of the council. Members of the board shall serve for terms of seven (7) years each; except, that the members first appointed shall be so appointed and designated that the term of one of them shall expire each year in each of the seven ensuing years. Any vacancy occurring during a term shall be filled for the unexpired term. Members of the board shall serve without compensation.
