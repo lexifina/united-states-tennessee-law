@@ -1,0 +1,3 @@
+# 5.12.020 Tax imposed—Amount.
+
+There is levied a privilege tax upon the privilege of occupancy in any hotel of each transient in an amount of six percent of the consideration charged by the operator. The tax so imposed is a privilege tax upon the transient occupying such room and is to be collected and distributed as provided in this chapter. The proceeds from such tax shall be retained by the metropolitan government and distributed in accordance with T.C.A. § 7-4-110(b). The tax so imposed is a privilege tax upon the transient occupying the room of a hotel located within the territory of the metropolitan government. (Ord. BL2007-1557 § 1, 2007; Ord. 2002-1049 § 1, 2002; Amdt. 1 with Ord. 99-1678 § 2, 1999; prior code § 15-1-46)
