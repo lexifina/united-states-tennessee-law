@@ -1,0 +1,4 @@
+# 15.24.150 Readiness to serve charge.
+
+Notwithstanding any other provision of the Metropolitan Code of Laws, the department shall bill and collect from any customer with a private fire protection service connection a monthly readiness-to-serve charge. The charge shall reflect the department's actual costs incurred in providing such service. A written statement of the charge as determined by the department shall be filed with the metropolitan clerk, furnished to each member of the metropolitan council and made available on request to any citizen of Davidson County. The charge may be increased or decreased from time to time upon written notice to the metropolitan clerk and each member of the metropolitan council to reflect changes in the department's actual costs of providing the service contemplated herein.
+(Ord. BL2007-1457 § 4, 2007)
