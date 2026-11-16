@@ -1,0 +1,4 @@
+# 5.04.080 Monthly revenue collection reports.
+
+The department of finance shall provide each member of the metropolitan council on a monthly basis a copy of the latest revenue collections for the metropolitan government for the current fiscal year. Such report shall contain the current year's budgeted revenues, year-to-date revenues for the most recently completed month, year-to-date revenues for the same month in the previous year, and the differences between these two years' revenues. The object account combinations shall be the same as those used in the financial pages of the final budget book for
+the current fiscal year. The above revenue information to be provided in the report shall be provided for each department in the general fund of the general services district and the general fund of the urban services district. (Amdt. 1 of Ord. BL2005-730, 2005; Ord. BL2005-730 § 1, 2005)
