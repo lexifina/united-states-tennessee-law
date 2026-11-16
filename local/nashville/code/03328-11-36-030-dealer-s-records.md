@@ -1,0 +1,3 @@
+# 11.36.030 Dealer’s records.
+
+A true record shall be made by each licensed manufacturer or dealer in firearms within the urban services district, on the form prescribed by the chief of police, of each firearm sold, pledged as security for a loan, transferred or otherwise disposed of at wholesale or retail. This record shall contain the date of sale or the dates of pledge and redemption for a loan, the caliber, make, model and manufacturer’s number of the firearm and the name and address of the purchaser or person depositing the firearm as security for a loan. Such record shall be retained by the manufacturer or dealer for a period of not less than three years following the date of such sale. (Prior code § 41-2-7)
