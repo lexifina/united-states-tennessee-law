@@ -1,0 +1,4 @@
+# 16.24.310 Responsibility.
+
+The owner of the premises shall fully maintain the buildings, structures and premises in compliance with these requirements, except as otherwise provided for in this chapter. An owner shall not occupy or permit another person to occupy a building, structure, or premises which is not in a safe, clean, and sanitary condition and or which does not comply with the requirements of this chapter. Any occupant of a building, structure, or premises, or part thereof, and any person or entity that operates in,
+on, or otherwise controls any building, structure, premises, or part thereof, is responsible for keeping that part of the building, structure, or premises, which they occupy, operate in or on, or otherwise control, in a safe, clean, and sanitary condition in compliance with this chapter. (Ord. BL2001-585 § 1 (part), 2001)
