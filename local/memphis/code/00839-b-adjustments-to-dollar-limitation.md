@@ -1,0 +1,3 @@
+# B. Adjustments to dollar limitation.
+
+The dollar limitation under subsection A of this section shall be automatically adjusted annually to reflect any cost-of-living adjustments made by the secretary of the treasury or his or her delegate, and shall be effective as of January 1 of each calendar year and shall apply to the limitation year ending with or within that calendar year. Anticipated future increases in such dollar limitation beyond the current limitation year shall not be taken into account by the actuary for purposes of determining the funding requirements of the plan under article 6 of this chapter.
