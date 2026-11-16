@@ -1,0 +1,3 @@
+# 6.77.210 Revocation of a valid driver’s license.
+
+An entertainment transportation vehicle driver’s permit issued under this chapter shall be coterminous with the permittee’s valid driver’s license issued by one of the fifty states in the United States of America for the type/classification of entertainment transportation vehicle to be operated. Any time that a permittee’s driver’s license is suspended, revoked, or cancelled, their entertainment transportation vehicle driver’s permit shall likewise be immediately suspended, revoked, or cancelled. The entertainment transportation vehicle driver’s permit shall immediately be surrendered to the MTLC until such time as their driver’s license is reinstated. (Ord. BL2021-911 § 2, 2021)
