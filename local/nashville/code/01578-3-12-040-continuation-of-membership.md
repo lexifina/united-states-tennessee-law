@@ -1,0 +1,3 @@
+# 3.12.040 Continuation of membership.
+
+Once a metropolitan employee becomes a member, he shall continue to be a member as long as he is a metropolitan employee, and he cannot cease to be a member while he is a metropolitan employee. No member shall be eligible to receive any benefits provided under Chapters 3.32, 3.33, 3.36, 3.37 or 3.40 during the time that he is a metropolitan employee. This section shall not apply to any employee who becomes eligible to participate in the state retirement for county paid judges pension plan and elects to do so. (Ord. 95-1452 § 33, 1995; prior code § 32-1-24)
