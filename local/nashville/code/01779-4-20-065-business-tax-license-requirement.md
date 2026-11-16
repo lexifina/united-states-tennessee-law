@@ -1,0 +1,3 @@
+# 4.20.065 Business tax license requirement.
+
+Any person entering into any contractual agreement with the metropolitan government for any type of building or construction work wherein any funds of the metropolitan government are appropriated or expended for such building or construction work, other than those persons domiciled or located outside of Davidson County that are exempt from paying the minimum privilege tax pursuant to T.C.A. § 67-4-709(a)(4), shall obtain a business tax license from the Davidson County clerk as required by T.C.A. § 67-4-706 prior to commencing any work on the project. (Ord. BL2006-1207 § 1, 2006)
