@@ -1,0 +1,5 @@
+# 2.177.090 Dissolution of the district management corporation.
+
+The metropolitan council may dissolve the Downtown CBID upon receipt of a written petition filed either: (a) by the owners of seventy-five percent of the assessed value of the taxable real property in the Downtown CBID based on the most recent certified city property tax rolls; or (b) by fifty percent of the owners of record within the Downtown CBID.
+
+The Downtown CBID may not be dissolved if the metropolitan government has outstanding any bonds, notes, or other obligations payable solely from the special assessment revenues levied on the real property within the Downtown CBID in which case such dissolution may occur only at such time as such bonded indebtedness has been repaid in full or the metropolitan government pledges to the payment of such indebtedness its full faith and credit and unlimited taxing power. Upon dissolution of the Downtown CBID, any unencumbered assessment proceeds remaining under the control of the Downtown CBID shall be disbursed to the owners of the Downtown CBID real property pro rata based upon the amounts of the respective assessments. (Ord. BL2025-846 § 1, 2025)
