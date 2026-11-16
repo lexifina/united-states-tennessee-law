@@ -1,0 +1,3 @@
+# 16.24.190 Prosecution of repeat violation.
+
+Whenever the director determines that there has been a repeat violation of the same regulation, or any other regulation, within this chapter or has grounds to believe that such a repeat violation has occurred, the director shall forego the issuance of a notice of violation and immediately institute the appropriate proceeding at law or in equity to restrain, enjoin, correct or abate such violation, or to require the removal or termination of the unlawful occupancy of the building, structure or premises in violation of this chapter. (Ord. BL2017-868 § 1, 2017; Ord. BL2006-1067 § 1, 2006; Ord. BL2001-585 § 1 (part), 2001)
