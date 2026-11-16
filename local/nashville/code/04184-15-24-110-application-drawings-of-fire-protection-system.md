@@ -1,0 +1,3 @@
+# 15.24.110 Application—Drawings of fire protection system.
+
+The applicant for private fire protection service shall furnish the department with the application for such service, a complete and correct drawing, or set of drawings, showing the location of the premises to be supplied, together with the location of all valves, pipes, hydrants, tanks, sprinkler heads and other appurtenances on the premises to be supplied. Such plans shall remain the property of the department. The applicant shall also furnish the department with drawings showing revisions to piping or appurtenances whenever same are made. (Prior code § 40-1-89)
