@@ -1,0 +1,3 @@
+# 17.36.220 Report to stormwater management commission.
+
+A request for a variance to the requirements of Chapter 15.64, Stormwater Management, shall be considered by the stormwater management commission according to the provisions of Chapter 15.64 of the Metropolitan Code of Laws. Prior to consideration of a variance, the stormwater management commission shall solicit a report from the zoning administrator and the planning department regarding the applicability of Chapter 17.28, Article I, or any other provision of this title. (Ord. BL2023-1888 §§ 26, 27, 2023; Ord. BL2016-513 § 38, 2017; Ord. 96-555 § 9.5(F), 1997)
