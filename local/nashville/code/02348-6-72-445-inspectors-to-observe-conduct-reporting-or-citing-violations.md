@@ -1,0 +1,3 @@
+# 6.72.445 Inspectors to observe conduct—Reporting or citing violations.
+
+The taxicab inspectors of the metropolitan government are authorized and shall observe and evaluate the conduct of holders of certificates of public convenience and necessity and drivers operating under this chapter. Upon discovering a violation of the provisions of this chapter, the inspector shall either report the same to the metropolitan transportation licensing commission or its director which shall order or take appropriate action, or issue a citation as authorized under [Section] 6.72.500. (Ord. BL2016-329 § 60, 2016)
