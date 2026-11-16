@@ -1,0 +1,3 @@
+# Sec. 2-28-4. Appointment of other officers and employees of division.
+
+The director of police services is authorized and empowered to appoint one deputy director, four deputy chiefs and as many chief inspectors, inspectors, captains, lieutenants, sergeants, detectives and patrol officers, together with such emergency police, secretaries, clerks, stenographers, operators, janitors, turnkeys, desk lieutenants, desk sergeants, mechanics, matrons, women police officers and such other help as may be needed to efficiently police the city and to efficiently conduct the police division of the city. (Code 1967, § 30-4; Code 1985, § 28-4)
