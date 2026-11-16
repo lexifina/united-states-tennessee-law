@@ -1,0 +1,5 @@
+# Sec. 11. Same—Employment and powers of general manager.
+
+The commission may employ a building manager who shall supervise the construction of the farmers' market and other marketing facilities. Upon the completion of the construction of such farmers' market and other marketing facilities, the commission is authorized to employ a general manager who shall be in charge of the management and operation of such farmers' market and marketing facilities when constructed and established under the direction and supervision of the commission as may be provided from time to time by rules and regulations.
+
+Said general manager shall be chargeable with the enforcement and execution of all rules and regulations, programs, plans and decisions made or adopted by the commission. He shall make and keep full and complete books and records which shall at all times adequately reflect the affairs of the commission, which books shall at all times be subject to the supervision, direction and control of the commission.
