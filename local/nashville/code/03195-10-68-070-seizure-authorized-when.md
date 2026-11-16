@@ -1,0 +1,3 @@
+# 10.68.070 Seizure authorized when.
+
+The fire marshal shall seize, take, remove or cause to be removed at the expense of the owner all stocks of fireworks or combustibles offered or exposed for sale, stored or held in violation of this chapter. The fire marshal shall store and maintain seized fireworks and dispose of them as ordered by a court of competent jurisdiction. Seized fireworks shall in no event be returned to the person from whom seized until all appellate remedies are exhausted. The confiscation and forfeiture of fireworks being an action "in rem," the Metropolitan Government of Nashville and Davidson County shall have the right to appeal an order restoring the seized fireworks to the person from whom seized. (Prior code § 17-1-37)
