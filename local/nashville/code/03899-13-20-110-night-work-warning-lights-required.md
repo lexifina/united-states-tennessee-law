@@ -1,0 +1,6 @@
+# 13.20.110 Night work—Warning lights required.
+
+A. Any person who shall dig or cause to be dug any excavation or cause any obstruction to be constructed in, on, under, across or adjoining any street, road, alley,
+sidewalk or other public way or shall perform work in and around any utility manhole in or adjoining any public way within the jurisdiction of the metropolitan government shall, in addition to the barricades required by Section 13.20.090, post or otherwise place red or amber lights at the ends and sides of each excavation, utility manhole or other obstruction during the entire night, and if such excavation or other obstruction shall extend more than fifty feet along such street, road, alley, sidewalk or other public way, then additional red or amber lights shall be placed each twenty-five feet or fraction thereof. Where excavations or obstructions shall extend across any street, road, alley, sidewalk or other public way, red or amber lights shall be placed at six-foot intervals along such excavation or other obstructions.
+
+B. All such lights shall be of a type approved by the director of public works and shall be secured in such manner as not to be displaced by winds or storms. (Ord. 97-785 § 1 (part), 1997)
