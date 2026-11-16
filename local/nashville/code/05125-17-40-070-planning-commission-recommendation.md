@@ -1,0 +1,3 @@
+# 17.40.070 Planning commission recommendation.
+
+The planning commission shall review and make recommendations to the metropolitan council on proposed amendments to this Zoning Code and the official zoning map as provided in Section 18.02 of the Metropolitan Government Charter. A recommendation by the planning commission shall become null and void after a period of two years, unless superseded earlier by a subsequent recommendation. In its recommendation to the council, the planning commission shall provide an assessment of what effects a proposed zone change could have on the public school system and any street expected to carry twenty-five percent or more of the projected traffic in either the a.m. or p.m. peaks. (Ord. 96-555 § 10.3(C), 1997)
